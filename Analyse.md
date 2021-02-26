@@ -1,4 +1,8 @@
-# Analyse du service <Nom service>
+# Analyse du service [Nom service]
+
+Responsable : [nom de l'étudiant]
+
+Statut de l'étape : Pas commencée / en cours de réalisation / en cours d'évaluation / validée
 
 ## Besoins techniques 
 
