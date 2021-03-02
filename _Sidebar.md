@@ -3,10 +3,10 @@
 * [[Schéma WoodyToys]]
 
 # Service A
-* [[Analyse]]
-* [[Configuration]]
-* [[Documentation]]
-* [[Sécurisation]]
+* [[Analyse service A]]
+* [[Configuration service A]]
+* [[Documentation service A]]
+* [[Sécurisation service A]]
 
 # Service B 
 * Analyse
