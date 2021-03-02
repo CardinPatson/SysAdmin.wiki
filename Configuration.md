@@ -14,6 +14,10 @@ Configuré et testé, documentation encore à faire
 
 ## Service 2 : 
 
+Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.  
+
+## Service 3 : 
+
 En cours de configuration
 
 Etc. 
