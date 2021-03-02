@@ -1,7 +1,6 @@
 # Schémas réseaux
 
 * [[Schéma WoodyToys]]
-* [[Schéma du prototype]]
 
 # Service A
 * [[Analyse]]
@@ -17,7 +16,7 @@
 
 # Prototype
 
-* [[Analyse]]
+* [[Analyse et schéma]]
 * [[Configuration]]
 * [[Documentation]]
 * [[Sécurisation]]
