@@ -1,5 +1,3 @@
-# Schémas réseaux
-
 * [[Schéma WoodyToys]]
 
 # Service A
