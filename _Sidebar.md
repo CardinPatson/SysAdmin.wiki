@@ -2,7 +2,7 @@
 
 # Service A
 * [[Analyse service A]]
-* [[Configuration service A]]
+* [[Etat des configuration du service A]]
 * [[Documentation service A]]
 * [[Sécurisation service A]]
 
