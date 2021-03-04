@@ -2,15 +2,15 @@
 
 # Service A
 * [[Analyse service A]]
-* [[Etat des configuration du service A]]
-* [[Documentation service A]]
-* [[Sécurisation service A]]
+* [[Etat des configurations du service A]]
+* [[Documentation du service A]]
+* [[Sécurisation du service A]]
 
 # Service B 
-* Analyse
-* Configuration
-* Documentation
-* Sécurisation
+* Analyse service B
+* Etat des configurations du service B
+* Documentation du service B
+* Sécurisation du service B
 
 # Prototype
 
