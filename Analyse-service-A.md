@@ -35,9 +35,9 @@ Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> 
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-1. Installer les disques durs dans les slots prévus. 
-2. Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-3. Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-4. ... 
-5. ... 
+[x] Installer les disques durs dans les slots prévus. 
+[x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
+[] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
+[] ... 
+[] ... 
 
