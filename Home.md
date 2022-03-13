@@ -5,7 +5,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 ## Informations sur le groupe
 
 * Membres du groupe
-* Lien vers le Docker Hub
+* [Lien vers le Docker Hub](https://hub.docker.com/u/ephecadmingr3)
 
 ## Répartition des tâches
 
