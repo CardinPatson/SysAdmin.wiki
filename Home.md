@@ -4,7 +4,9 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 ## Informations sur le groupe
 
-* Membres du groupe
+* Arous Ikram
+* Quadu Marina
+* Tiako Ngouadje cardin patson
 * [Lien vers le Docker Hub](https://hub.docker.com/u/ephecadmingr3)
 
 ## Répartition des tâches
@@ -13,10 +15,10 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  |
-| **Configuration**  |   |   |   |   |   |   |
-| **Documentation**  |   |   |   |   |   |   |
-| **Sécurisation**  |   |   |   |   |   |   |
+| **Analyse**  |  QUADU Marina | TIAKO NGOUADJE CARDIN Patson  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  |
+| **Configuration**  |  TIAKO NGOUADJE CARDIN Patson  | AROUS Ikram  |   |   |   |   |
+| **Documentation**  |  AROUS Ikram |   |   |   |   |   |
+| **Sécurisation**  | TIAKO NGOUADJE CARDIN Patson|   |   |   |   |   |
 
 
 ## Plan de travail
