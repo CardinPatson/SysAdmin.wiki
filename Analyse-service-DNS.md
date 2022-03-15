@@ -1,15 +1,14 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
-
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+Le client souhaite que ses clients et ses revendeurs puissent accéder aux sites web mises en ligne par la société: le portail public et le site de vente en ligne. Les employés du client doivent être en mesure d'utiliser leur mail à l'extérieure du réseau de l'entreprise. Pour répondre aux besoins du client, il faut mettre en place un serveur de noms (NS) qui fera office de serveur ayant autorité sur la zone M1-1.ephec-ti.be. Ce serveur devra être accessible depuis internet. Il faut prévoir un serveur accessible à partir d'internet et un logiciel DNS. Ce serveur sera le DNS externe du client. 
 
 # Identification et comparaison des solutions possibles
 
 Par ex : 
 
 ## Descriptif des solutions possibles
+
+
 - A. Solution Google Cloud : 2To pour 100 euros / an
 - B. Solution Cloud X : x To pour xx euros/an
 - C. Disque dur 1To + système backup : x euros
