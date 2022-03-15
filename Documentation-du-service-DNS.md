@@ -1,6 +1,6 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service DNS se trouvent [ici](https://github.com/CardinPatson/SysAdmin/tree/master/dns_container). 
 
 Ils ont organisés de la manière suivante : 
 
