@@ -1,16 +1,16 @@
 * [[Schéma WoodyToys]]
 
 # Service DNS
-* [[Analyse service A]]
-* [[Etat des configurations du service A]]
-* [[Documentation du service A]]
-* [[Sécurisation du service A]]
+* [[Analyse service DNS]]
+* [[Etat des configurations du service DNS]]
+* [[Documentation du service DNS]]
+* [[Sécurisation du service DNS]]
 
 # Service WEB
-* Analyse service B
-* Etat des configurations du service B
-* Documentation du service B
-* Sécurisation du service B
+* Analyse service WEB
+* Etat des configurations du service WEB
+* Documentation du service WEB
+* Sécurisation du service WEB
 
 # Prototype
 
