@@ -18,13 +18,13 @@
 * [[Documentation du service Mail]]
 * [[Sécurisation du service Mail]]
 
-# Service WEB
-* [[Analyse service WEB]]
-* [[Etat des configurations du service WEB]]
-* [[Documentation du service WEB]]
-* [[Sécurisation du service WEB]]
-# Prototype
+# Service VoIp
+* [[Analyse service VoIp]]
+* [[Etat des configurations du service VoIp]]
+* [[Documentation du service VoIp]]
+* [[Sécurisation du service VoIp]]
 
+# Prototype
 * [[Analyse et schéma]]
 * [[Configuration]]
 * [[Documentation]]
