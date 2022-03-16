@@ -4,7 +4,24 @@ Le client souhaite que ses clients et ses revendeurs puissent accéder aux sites
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
+|Server	| BSD |	Solaris	| Linux | Mac OS X | Windows |
+|:-----------------------|:----:|:----:|:----:|:----:|:----:|
+Microsoft DNS |	No |	No |	No |	No |	Included |
+PowerDNS |	Yes|	Yes |	Yes|	Beta|	No|
+Secure64 DNS Authority |	No|	No|	Yes|	No|	No|
+Secure64 DNS Cache|	No|	No|	Yes|	No|	No|
+Knot DNS|	Yes|	No|	Yes|	Yes|	No|
+pdnsd|	|Yes|	Partial|	Yes|	Yes|	No|
+djbdns	|Yes|	Yes|	Yes|	Yes|	No|
+Dnsmasq	|Yes|	Yes|	Yes	|Yes|	No|
+NSD	|Yes|	Yes|	Yes|	Yes|	No|
+YADIFA	|Yes|	Yes|	Yes	|Yes|	No|
+MaraDNS	|Yes|	Yes |	Yes|	Yes|	Partial|
+Simple DNS Plus	|No	|No|	No|	No|	Yes|
+Cisco Network Registrar|	No|	Yes|	Yes|	No|	Yes|
+BIND	|Yes|	Yes|	Yes|	Yes|	Yes|
+Unbound	|Yes|	Yes|	Yes|	Yes|	Yes|
+Posadis	|Yes|	Yes|	Yes|	Yes|	Yes|
 
 ## Descriptif des solutions possibles
 
