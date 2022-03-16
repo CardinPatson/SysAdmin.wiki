@@ -11,7 +11,7 @@ PowerDNS |	Yes|	Yes |	Yes|	Beta|	No|
 Secure64 DNS Authority |	No|	No|	Yes|	No|	No|
 Secure64 DNS Cache|	No|	No|	Yes|	No|	No|
 Knot DNS|	Yes|	No|	Yes|	Yes|	No|
-pdnsd|	|Yes|	Partial|	Yes|	Yes|	No|
+pdnsd	|Yes|	Partial|	Yes|	Yes|	No|
 djbdns	|Yes|	Yes|	Yes|	Yes|	No|
 Dnsmasq	|Yes|	Yes|	Yes	|Yes|	No|
 NSD	|Yes|	Yes|	Yes|	Yes|	No|
