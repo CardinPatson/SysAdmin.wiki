@@ -15,10 +15,10 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  |  Ikram Arous |  TIAKO NGOUADJE CARDIN Patson  |  Marina Quadu  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  |
-| **Configuration**  |  Marina Quadu  | AROUS Ikram  |    |   |   |   |
-| **Documentation**  |  TIAKO NGOUADJE CARDIN Patson | Marina Quadu |   |   |   |   |
-| **Sécurisation**  | TIAKO NGOUADJE CARDIN Patson| Marina Quadu  |   |   |   |   |
+| **Analyse**  |  Ikram Arous 2*|  TIAKO NGOUADJE CARDIN Patson  3*|  Marina Quadu  2*| <nom étudiant>  3*| <nom étudiant>  2*| <nom étudiant>  3*|
+| **Configuration**  |  Marina Quadu  2*| AROUS Ikram  2*|    3*|   3*|   3*|   2*|
+| **Documentation**  |  TIAKO NGOUADJE CARDIN Patson 2*| Marina Quadu 3*|   3*|   3*|   2*|   2*|
+| **Sécurisation**  | TIAKO NGOUADJE CARDIN Patson 2*| Marina Quadu  3*|   2*|   3*|   2*|   3*|
 
 
 ## Plan de travail
