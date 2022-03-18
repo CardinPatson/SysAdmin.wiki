@@ -5,7 +5,16 @@ Le client souhaite que ses clients et ses revendeurs puissent accéder aux sites
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
 
-1. Solution 1 : Bind
+Afin de répondre aux besoins du client, nous installerons un logiciel permettant de répondre aux requêtes DNS sur le serveur web de l’entreprise. La zone gérée par ce logiciel contiendra les ressources records des serveurs Web, Mail et VoIP. 
+
+Pour assurer la sécurité de la solution, nous utiliserons la version sécurisée du DNS soit DNSSEC.
+
+Un large panel de logiciels DNS est disponible :  Power DNS, Bind, Dnsmasq, NSD,Knot DNS, YADIFA, Unbound, djbdn, dbndn, pdnsd, MaraDNS, Posadis...
+
+Deux solutions de déploiement sont envisageables : 
+1)	Installation dans un conteneur via Docker.
+2)	Installation directement sur le serveur VPS.
+
 
 
 ## Comparatif
