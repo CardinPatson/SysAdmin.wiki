@@ -8,9 +8,9 @@ Le client souhaite que ses clients et ses revendeurs puissent accéder aux sites
 1. Solution 1 : Bind
 
 
-## Comparatif (non finalisé)
+## Comparatif
 
-![image](https://user-images.githubusercontent.com/71373221/158996439-7fef8436-9224-48ab-acc1-da28472e624f.png)
+![image](https://user-images.githubusercontent.com/71373221/159001391-de0a0345-dafe-46c5-bce9-5c378a2dcb03.png)
 
 
 ## Choix, descriptif précis et justification de la solution
