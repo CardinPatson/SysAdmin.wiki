@@ -24,16 +24,27 @@ Deux solutions de déploiement sont envisageables :
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Suite à l'analyse, nous préconisons la solution DNS en utilisant Bind dans un container Docker. En effet, Bind est un logiciel très flexible et complet qui s’adapte aux besoins client tel que la possibilité de répondre aux requêtes IPV6. Il répond également aux besoins de sécurités grâce au module DNSSEC, sans oublier qu’il fait SOA et Résolveur tout en étant gratuit et bien documenté. 
 
 
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
+- [x] Installer Docker sur un serveur dans le DMZ. 
+- [x] Création de l'image avec le serveur Bind9 . 
+- [X] Démarrage du conteneur avec l'image précédemment créée. 
+- [X] Création des fichiers de configuration de la zone du NS.
+- [X] Démarrage du service named.
+- [X] Communiquer les ressources records à l'administrateur de la zone parente ephec-ti.be.
+- [X] Sécurisation de l’accès vers le serveur DNS (il doit être accessible que par le port 53).
 
+## Sources
+
+https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software 
+
+https://stackshare.io/stackups/bind9-vs-powerdns
+
+https://help.ubuntu.com/community/BIND9ServerHowto
+
+https://doc.ubuntu-fr.org/bind9
