@@ -49,7 +49,7 @@ Ajouter les RR dans db.m1-3.ephec-ti.be
 
 Exemple:
 
-`www             A       172.96.231.201   ; Changer le nom et l'@IP`
+`www             A       176.96.231.201   ; Changer le nom et l'@IP`
 
 ## Procédure de suppression d'un serveur
 
@@ -59,7 +59,7 @@ Se connecter avec un shell interactif :
 
 Supprimer les RR de db.m1-3.ephec-ti.be
 
-`www             A       172.96.231.201  `
+`www             A       176.96.231.201  `
 
 # Troubleshooting
 
