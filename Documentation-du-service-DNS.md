@@ -9,7 +9,7 @@ Ils sont organisés de la manière suivante :
 
 # Maintenance
 
-## Procédure pour mettre à jour le(s) logiciel(s) serveur
+## Procédure pour mettre à jour le conteneur
 
 Pour mettre à niveau vers des versions plus récentes :
 
