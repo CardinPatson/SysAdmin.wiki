@@ -13,6 +13,8 @@ Ils sont organisés de la manière suivante :
 |------------:|:------------|
 | `listen-on-v6 { none; };`      |  permet de bloquer l'écoute d'adresse ipv6           |
 | `listen-on port 53 { any; };`         |       Permettre à tout le monde d'écouter sur le port 53    | 
+| ` allow-transfer {none;};`         |       Permet d'empêcher le transfert de zone car on à qu'un serveur pour la zone   | 
+| ` allow-recursion { none; };`       |            Car on ne veut pas rediriger les requêtes vers une autre zone        |
 | `recursion no; `       |            Car on veut éviter les attaques DDOS        |
 | `dnssec-enable yes;dnssec-validation yes;`      |            Activer la sécurisation pour les requêtes dns        |
 
