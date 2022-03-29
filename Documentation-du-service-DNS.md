@@ -22,7 +22,6 @@ Ils sont organisés de la manière suivante :
 | `$ORIGIN m1-3.ephec-ti.be.`      |  permet de configurer l'origine de la zone           |
 | `@           IN      NS      ns.m1-3.ephec-ti.be.`         |       Permet de définir le ns de la zone   | 
 | `@           IN      A       176.96.231.203`       |           Permet de configurer l'ip de l'origine de la zone        |
-
 | `ns          IN      A       176.96.231.203`      |            Permet de configurer l'ip du ns de la zone        |
 
 
