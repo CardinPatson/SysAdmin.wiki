@@ -64,12 +64,16 @@ Supprimer les RR de db.m1-3.ephec-ti.be
 ```
 dig @ns110.ovh.net m1-3.ephec-ti.be
 nslookup m1-3.ephec-ti.be
+
+netstat -tulnp
 ```
 
 2. Tester la connectivité au nom de domaine
 ```
 ping m1-3.ephec-ti.be
 ```
+
+3. Analyse de réseau : Utilisation du logiciel wireshark pour analyser les connexions 
 
 ## Procédures et collecte d'information
 
