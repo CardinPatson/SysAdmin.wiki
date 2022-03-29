@@ -7,6 +7,28 @@ Ils sont organisés de la manière suivante :
 - [named.conf](https://github.com/CardinPatson/SysAdmin/blob/master/SOA_externe/named.conf) qui reprend la configuration principale avec les options de bind et les différentes zones où les requêtes seront redirigées.
 - [db.m1-3.ephec-ti.be](https://github.com/CardinPatson/SysAdmin/blob/master/SOA_externe/exemple_zone.ephec-ti.be) Le fichier de configuration de la zone m1-3.ephec-ti.be
 
+## Dans le fichier named.conf
+
+| commande             |   Description |
+|------------:|:------------|
+| `listen-on-v6 { none; };`      |  permet de bloquer l'écoute d'adresse ipv6           |
+| `listen-on port 53 { any; };`         |       Permettre à tout le monde d'écouter sur le port 53    | 
+| `recursion no; `       |            Car on veut éviter les attaques DDOS        |
+| `dnssec-enable yes;dnssec-validation yes;`      |            Activer la sécurisation pour les requêtes dns        |
+
+## Dans le fichier db.m1-3.ephec-ti.be
+| commande             |   Description |
+|------------:|:------------|
+| `$ORIGIN m1-3.ephec-ti.be.`      |  permet de configurer l'origine de la zone           |
+| `@           IN      NS      ns.m1-3.ephec-ti.be.`         |       Permet de définir le ns de la zone   | 
+| `@           IN      A       176.96.231.203`       |           Permet de configurer l'ip de l'origine de la zone        |
+
+| `ns          IN      A       176.96.231.203`      |            Permet de configurer l'ip du ns de la zone        |
+
+
+
+***
+
 # Maintenance
 
 ## Procédure pour mettre à jour le conteneur
