@@ -28,6 +28,11 @@ options {
         dnssec-validation yes;
 };
 ```
+## Renommez le fichier db.local en db.m1-3.ephec-ti.be
+
+```
+mv db.local db.m1-3.ephec-ti.be 
+```
 
 ## Dans votre fichier named.conf rajouter la zone m1-3.ephec-ti.be
 ```
