@@ -1,4 +1,4 @@
-Ce wiki est un template qui vous est proposé afin de réaliser le wiki documentant votre projet pour le cours Admin II.  
+Projet D'administration Système II.  
 
 # Accueil
 
@@ -7,7 +7,8 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 * Arous Ikram
 * Quadu Marina
 * Tiako Ngouadje cardin patson
-* [Lien vers le Docker Hub](https://hub.docker.com/u/ephecadmingr3)
+
+[Lien vers le Docker Hub](https://hub.docker.com/u/ephecadmingr3)
 
 ## Répartition des tâches
 
