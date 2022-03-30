@@ -27,8 +27,8 @@ options {
         dnssec-enable yes;
         dnssec-validation yes;
 };
-
-2. Rajouter les log pour un eventuelle débugage de la configuration
+```
+2. Rajouter les log pour un eventuelle débug de la configuration
 ```
 logging {
         channel "misc" {
@@ -69,7 +69,7 @@ nano db.m1-3.ephec-ti.be
 ```
 
 ## Dans votre fichier db.<votre_zone>
-**1. Rajouter les lignes suivantes en remplaçant à chaque fois m1-3.ephec-ti.be par <votre_domain_name>**
+1. Rajouter les lignes suivantes en remplaçant à chaque fois m1-3.ephec-ti.be par <votre_domain_name>
 
 ```
 $ORIGIN m1-3.ephec-ti.be.
