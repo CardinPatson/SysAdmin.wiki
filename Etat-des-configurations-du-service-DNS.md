@@ -6,9 +6,9 @@
 
 ```
 options {
-        directory "/var/cache/bind";
+        directory "/etc/bind";
         # Configuration des Ip qui vont ecouter
-        listen-on-v6 { none; };   #Bloquer l'écoute en ipv6
+        listen-on-v6 { any; };   #Autoriser l'écoute en ipv6
         listen-on port 53 { any; };  #Pour faire écouter tout le monde sur le port 53 
         allow-query { any; };  
 
@@ -32,6 +32,7 @@ options {
 
 ```
 mv db.local db.m1-3.ephec-ti.be 
+nano db.m1-3.ephec-ti.be
 ```
 
 ## Dans votre fichier named.conf rajouter la zone m1-3.ephec-ti.be
@@ -58,13 +59,13 @@ $TTL 86400      ; 1 day
                                 )
 ;
 @           IN      NS      ns.m1-3.ephec-ti.be.
-@           IN      A       176.96.231.203          #remplacer par l'ip de votre domaine
-ns          IN      A       176.96.231.203
+@           IN      A       <ip domain name>          #remplacer par l'ip de votre domaine
+ns          IN      A       <ip name server>
 ```
 
 ## Construire l'image à partir du Dockerfile
 
-** Se déplacer dans le dossier contenant le Dockerfile**
+**Se déplacer dans le dossier contenant le Dockerfile**
 
 `docker build -t image_soa .`
 
@@ -76,8 +77,6 @@ ns          IN      A       176.96.231.203
 
 `docker start container_name`
 
-## Tester le nom de domaine
 
-`dig @ns110.ovh.net m1-3.ephec-ti.be`
 
 
