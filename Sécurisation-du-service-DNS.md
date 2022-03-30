@@ -1,9 +1,65 @@
-* Identification des risques
-- DNS Spoofing (Usurpation de dns)
-- DNS cache poisonning (empoisonnement du cache dns)
+# Identification des risques
+### 1. DNS Spoofing (Usurpation de dns)
+L'attaque consite à se faire passer pour quelqu'un d'autre sur le réseau. Le pirate peut récupérer le numéro d'identification du dns en:
 
-* Contre-mesures contrant les risques identifiés
+1. Sniffant le réseau
+2. Prédisant le numéro (faille présente sur les OS et les serveurs DNS)
 
-* Choix des contre-mesures et justification.
+Une fois le numéro trouvé, le pirate peut répondre à la requête dns du client en falsifiant la réponse, avant l'arrivé de la réponse du serveur. Le client utilisera alors l'ip du pirate qu'il croira être celle du serveur primaire. On a donc un risque de vol de donnée et d'infection du système par malware
 
-* Identification des risques résiduels (non-couverts par des contre-mesures)
+### 2. DNS cache poisonning (empoisonnement du cache dns)
+
+Le pirate ici utilise une vulnérabilité du serveur DNS qui est de transmettre des informations sans contrôle à celui ci.Il fait alors accepter au serveur DNS des informations incorrectes qu'il va stocker dans son cache.
+
+Lorsque le serveur dns repond à ses clients, il le fait avec des données incorrectes et redirige alors les clients vers la machine du pirate ou des faux site web pour un eventuel **phishing**. Avec un serveur DNS pollué, un attaquant redirige les clients vers bon lui semble.
+
+### 3. Attaque par deni de service (DDoS)
+L'attaquant rend le service de résolution de noms inopérant ou inaccessible en le saturant de requêtes afin de l’immobiliser. Il peut utiliser un réseau d'ordinateur infecté par des logiciels malveillants pour envoyer une grande quantité de trafic vers le serveur
+
+[Source](https://www.it-connect.fr/chapitres/dns-et-securite-quels-sont-les-risques/)
+# Contre-mesures contrant les risques identifiés
+
+### 1. DNS cache poisonning (empoisonnement du cache dns)
+
+La meilleur façon de contrer les attaque par empoisonnement du cache est:
+
+* La Mise à jour régulière du programme
+* La réduction des temps TTL (Time To Live) durée de validité d'une requête DNS mise en cache
+* La suppression régulière des caches DNS des machines locales et des systèmes réseau
+* La mise en place d'un DNSSEC pour signer les noms de domaine.
+
+### 2. Attaque par deni de service (DDoS)
+
+* Autoriser uniquement les ordinateurs locaux à accéder a votre server DNS
+* Mettre en place un serveur secondaire dans le cas ou le primaire tombe
+* Mettre en place des mesures de sauvegarde afin de prévenir et de réduire les effets de l'attaque
+* Utilisation du protocole DNSSEC pour signer chaque requête DNS
+[source](https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/)
+
+### 3. DNS Spoofing (Usurpation de dns)
+
+L'utilisation d'un chiffrement est la meilleur façon de se protéger contre le DNS Spoofing:
+* Utilisation d'un chiffrement HTTPS sur votre navigateur pour protéger les connexions car l'hôte malveillant ne dispose pas d'un certificat de sécurité
+* Chiffre le trafic DNS ([DNSCrypt](https://www.dnscrypt.org/) , [DNSover](https://www.ionos.fr/digitalguide/serveur/know-how/dns-over-https/) [DNS over TLS(DoT)](https://www.ionos.fr/digitalguide/serveur/securite/dns-over-tls/)) qui offre une protection contre l'attaque de l'homme du milieu
+
+**NB** :  le serveur DNS doit également supporter la technologie de sécurité correspondante pour que le chiffrement du DNS fonctionne
+* Utilisation d'un résolveur DNS public
+
+## Identification des risques résiduels (non-couverts par des contre-mesures)
+
+* DNS Tunneling
+* Intrusion de code malveillant dans les entrées TXT du serveur DNS 
+* Malware
+
+## Choix des contre-mesures et justification.
+
+1. Utilisation d'un chiffrement pour signer les connexion DNS ([DNSSEC](https://www.icann.org/resources/pages/dnssec-what-is-it-why-important-2019-03-20-fr#:~:text=Les%20DNSSEC%20renforcent%20l'authentification,par%20le%20propri%C3%A9taire%20des%20donn%C3%A9es.))
+2. Utilisation d'un résolveur public
+
+* Mise en place simple 
+* Une vitesse élevée des réponses DNS
+* Un haut degré de protection des données et d’anonymat
+* Un blocage des domaines malveillants
+[Source](https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/)
+
+
