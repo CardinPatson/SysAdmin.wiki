@@ -1,34 +1,31 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
+Le client a besoin d'un site web accessible au pubic afin de présenter ses produit => Une page web statique HTML/CSS pour www.woodytoys.be qui devra être accessible au grand public donc on va avoir un serveur web pour www.woodytoys.be qui doit contenir la page web pour www.woodytoys.be: ce serveur sera accessible à tous. Le client souhaite également un site de vente en ligne réservé aux revendeurs => un site dynamique en PHP/MySQL qui devra également être accessible depuis un serveur web mais cette fois si uniquement accessible au revendeurs sur le domaine b2b.woodytoys.be 
 
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
-
 ## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+- A. Apache Web Server  : Serveur web disponible gratuitement et distribué sous une licence open source
+- B. NGINX: x To pour xx euros/an
+- C. Microsoft IIS : x euros 
+- D. Node JS : 0 e Essaie gratuit , pro :Prix sur demande
+- E. SUSE Linux Entreprise
 
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+| Solution               |Prix   	|Sécurite	|  Backup 	|   Autre	|
+|---                     |---	|---	|---	|---	|
+| A    |   Gratuit/OpenSource	|   Elevé : Apache assure non seulement que tous les sites web sont protégés des menaces de piratages	|   BackUp possible grâce a une personnalisation assez facile de son serveur	|    Flexible, Léger et performant Apache supporte des modules dynamiques et peut être personnalisé comme bon le semble	|
+| B  	|   	|  Elevé : offre une sécurité optimale grâce a leurs base de code C	|   	|  Pas assez flexible, Pour supporter des modules dynamiques mais joue également le rôle de Reverse-Proxy	|
+| C  	|   Sur la demande	|   Elevé : Fourni avec un support du framework .NET Mais pas aussi sécuriaire à cause de son architecture qui repose uniquement sur window	|   	|   Pas assez flexible, difficile à configurer car logiel propriétaire et s'execute que sur les OS Windows	|
+| D  	|   Gratuit	|   Elevé: Basé sur le langage javascript il dispose d'une fiabilité assez élevée|   	|   Architecture qui permet de la prise en charge de toutes les principales plate-formes matérielles	|
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Suite à l'analyse, nous préconisons la solution du Apache parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
 
 
 ## Eléments de configuration
