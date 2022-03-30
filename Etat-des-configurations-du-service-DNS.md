@@ -27,26 +27,50 @@ options {
         dnssec-enable yes;
         dnssec-validation yes;
 };
-```
-## Renommez le fichier db.local en db.m1-3.ephec-ti.be
 
+2. Rajouter les log pour un eventuelle débugage de la configuration
+```
+logging {
+        channel "misc" {
+            file "/var/log/named/misc.log" versions 4 size 4m;
+            print-severity YES;
+            print-category YES;
+        };
+        channel "query" {
+            file "/var/log/named/query.log" versions 4 size 4m;
+            print-time YES;
+            print-severity NO;
+            print-category NO;
+        };
+        category default {
+            "misc";
+        };
+        category queries {
+            "query";
+        };
+};
+```
+## Rajouter votre zone  
+
+**Exemple pour la zone m1-3.ephec-ti.be**
+```
+zone "m1-3.ephec-ti.be" IN {
+    type master;
+    file "/etc/bind/db.m1-3.ephec-ti.be";   #Chemin vers le fichier de zone /path/to/your/db.m1-3.ephec-ti.be
+};
+
+```
+## Renommez le fichier db.local en en db.<votre_zone> 
+
+**Exemple pour la zone db.m1-3.ephec-ti.be**
 ```
 mv db.local db.m1-3.ephec-ti.be 
 nano db.m1-3.ephec-ti.be
 ```
 
-## Dans votre fichier named.conf rajouter la zone m1-3.ephec-ti.be
-```
-zone "m1-3.ephec-ti.be" IN {
-    type master;
-    file "/etc/bind/db.m1-3.ephec-ti.be";   #Chemin vers le fichier de zone
-};
+## Dans votre fichier db.<votre_zone>
+**1. Rajouter les lignes suivantes en remplaçant à chaque fois m1-3.ephec-ti.be par <votre_domain_name>**
 
-```
-
-## Dans le fichier db.m1-3.ephec-ti.be
-
-1. Rajouter les lignes suivantes pour configurer le domaine m1-3.ephec-ti.be
 ```
 $ORIGIN m1-3.ephec-ti.be.
 $TTL 86400      ; 1 day
@@ -59,19 +83,31 @@ $TTL 86400      ; 1 day
                                 )
 ;
 @           IN      NS      ns.m1-3.ephec-ti.be.
+            IN      MX  10  mail.<votre_domain_name>
 @           IN      A       <ip domain name>          #remplacer par l'ip de votre domaine
-ns          IN      A       <ip name server>
+ns          IN      A       <ip name server>          #remplacer par l'ip de votre name server
+```
+
+2. Rajouter les lignes suivantes pour configurer vos cname
+```
+www         IN      A       <ip de www.<votre_domaine>>
+b2b         IN      A       176
+mail        IN      A       179.96.231.203
 ```
 
 ## Construire l'image à partir du Dockerfile
 
 **Se déplacer dans le dossier contenant le Dockerfile**
 
-`docker build -t image_soa .`
+`docker build -t image_soa .`   
+
+## Créer un volume docker
+
+`docker volume create volume_soa`
 
 ## Construire le conteneur à partir de l'image précédente
 
-`docker run -d -p 53:53/tcp -p 53:/udp --name container_soa image_soa`
+`docker run -d -p 53:53/tcp -p 53:/udp -v volume_soa:/chemin/vers/votre/application --name container_soa image_soa`
 
 ## Lancer le conteneur si pas encore lancé
 
