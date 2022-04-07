@@ -16,10 +16,10 @@ Projet D'administration Système II.
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  |  Ikram Arous 2*|  TIAKO NGOUADJE CARDIN Patson  3*|  Marina Quadu  2*| <nom étudiant>  3*| <nom étudiant>  2*| <nom étudiant>  3*|
-| **Configuration**  |  TIAKO NGOUADJE CARDIN Patson  2*| AROUS Ikram  2*|    3*|  TIAKO NGOUADJE CARDIN Patson 3*|   3*|   2*|
-| **Documentation**  |  Marina Quadu 2*| Marina Quadu 3*|   3*| TIAKO NGOUADJE CARDIN Patson  3*|   2*|   2*|
-| **Sécurisation**  | TIAKO NGOUADJE CARDIN Patson 2*| Marina Quadu  3*|   2*|   3*|   2*|   3*|
+| **Analyse**  |  Ikram Arous 2*|  TIAKO NGOUADJE CARDIN Patson  3*|  Marina Quadu  2*| Marina Quadu  3*|  TIAKO NGOUADJE CARDIN Patson 2*| Ikram Arous  3*|
+| **Configuration**  |  TIAKO NGOUADJE CARDIN Patson  2*| AROUS Ikram  2*|  Marina Quadu  3*|  TIAKO NGOUADJE CARDIN Patson 3*| AROUS Ikram  3*| Marina Quadu  2*|
+| **Documentation**  |  Marina Quadu 2*| Marina Quadu 3*| AROUS Ikram 3*| TIAKO NGOUADJE CARDIN Patson  3*| AROUS Ikram  2*| TIAKO NGOUADJE CARDIN Patson  2*|
+| **Sécurisation**  | TIAKO NGOUADJE CARDIN Patson 2*| Marina Quadu  3*|  AROUS Ikram 2*| AROUS Ikram 3*|  Marina Quadu 2*|  TIAKO NGOUADJE CARDIN Patson 3*|
 
 
 ## Plan de travail
