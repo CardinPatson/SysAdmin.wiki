@@ -1,8 +1,8 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service WEB se trouvent ici (lien vers le répertoire github correspondant). 
 
-Ils ont organisés de la manière suivante : 
+Ils sont organisés de la manière suivante : 
 
 - Les utilisateurs sont définis dans le fichier xxx.cfg
 - Le service principal est configuré dans le fichier yyy.cfg
@@ -12,14 +12,6 @@ Ils ont organisés de la manière suivante :
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
-
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'un nouvel utilisateur
-
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas de départ d'un employé
 
 <Liste des commandes avec explication de chaque étape>
 
