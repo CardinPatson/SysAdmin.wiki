@@ -1,11 +1,11 @@
 * Identification des risques
-Le serveur Web a accès à internet. Dès lors, il est exposé à toutes sortes de menaces.
-Il est également sensible aux erreurs de configuration typique.
+>Le serveur Web a accès à internet. Dès lors, il est exposé à toutes sortes de menaces.
+>Il est également sensible aux erreurs de configuration typique.
 
 * Contre-mesures contrant les risques identifiés
 
 # Installer un pare-feu
-De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il fonctionne comme un antivirus et un antimalware.
+>De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il >fonctionne comme un antivirus et un antimalware.
 
 #  Désactiver les modules nginx inutilisés
 > Cela minimise le risques d'attaques potentielles en limitant les opérations autorisées.
