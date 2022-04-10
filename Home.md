@@ -18,7 +18,7 @@ Projet D'administration Système II.
 |---|---|---|---|---|---|---|
 | **Analyse**  |  Ikram Arous 2*|  TIAKO NGOUADJE CARDIN Patson  3*|  Marina Quadu  2*| Marina Quadu  3*|  TIAKO NGOUADJE CARDIN Patson 2*| Ikram Arous  3*|
 | **Configuration**  |  TIAKO NGOUADJE CARDIN Patson  2*| AROUS Ikram  2*|  Marina Quadu  3*|  TIAKO NGOUADJE CARDIN Patson 3*| AROUS Ikram  3*| Marina Quadu  2*|
-| **Documentation**  |  Marina Quadu 2*| Marina Quadu 3*| AROUS Ikram 3*| TIAKO NGOUADJE CARDIN Patson  3*| AROUS Ikram  2*| TIAKO NGOUADJE CARDIN Patson  2*|
+| **Documentation**  |  Marina Quadu 2*| Marina Quadu 3*| TIAKO NGOUADJE CARDIN Patson 3*| AROUS Ikram  3*| AROUS Ikram  2*| TIAKO NGOUADJE CARDIN Patson  2*|
 | **Sécurisation**  | TIAKO NGOUADJE CARDIN Patson 2*| Marina Quadu  3*|  AROUS Ikram 2*| AROUS Ikram 3*|  Marina Quadu 2*|  TIAKO NGOUADJE CARDIN Patson 3*|
 
 
