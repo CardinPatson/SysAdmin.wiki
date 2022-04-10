@@ -13,7 +13,7 @@ Ils sont organisés de la manière suivante :
 |------------:|:------------|
 | `listen-on-v6 { any; };`      |  Autorise l'écoute pour les adresses ipv6          |
 | `listen-on port 53 { any; };`         |       Permettre à tout le monde d'écouter sur le port 53    | 
-| ` allow-transfer {none;};`         |       Permet d'empêcher le transfert de zone car on à qu'un serveur pour la zone   | 
+| ` allow-transfer {none;};`         |       Permet d'empêcher le transfert de zone car on n'a qu'un serveur pour la zone   | 
 | ` allow-recursion { none; };`       |            Car on ne veut pas rediriger les requêtes vers une autre zone        |
 | `recursion no; `       |            Car on veut éviter les attaques DDOS        |
 | `dnssec-enable yes;dnssec-validation yes;`      |            Activer la sécurisation pour les requêtes dns        |
@@ -112,7 +112,7 @@ Pour obtenir un shell interactif :
 
 - Logs : Fichiers /var/log/named/misc.log
 - Procédure de test 1 : Taper la commande `dig @ns110.ovh.net m1-3.ephec-ti.be` pour tester la joignabilité du NS.  Si résultat pas de serveur trouvé: Le problème vient d'une mauvaise configuration des ressources records, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+  
 
 ## Erreurs fréquentes
 
