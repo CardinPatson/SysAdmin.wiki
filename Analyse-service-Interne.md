@@ -7,12 +7,14 @@ Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut u
 
 L'entreprise WoodyToys comporte un atelier où sont fabriqués les jouets, un hangar de
 stockage d’où partent les produits vers les revendeurs, le bureau du directeur
-et les bureaux où travaillent les employés. Parmi ceux-ci, il y a des comptables,
-des commerciaux et une secrétaire. L’usine dispose d’une connexion
-à Internet.
-L’atelier, le hangar et le bureau sont reliés via une infrastructure IP. Un
-réseau Wifi permet aux employés d’utiliser des appareils portables (laptops et
-smartphones). 
+et les bureaux où travaillent les employés parmi lesquels on retrouve des comptables,
+des commerciaux et une secrétaire, principaux utilisateurs des services internes.
+L'entreprise souhaite être autonome pour la résolution de noms.
+Les employés doivent pouvoir communiquer au sein de l'entreprise grâce aux services internes mais ont également un accès à internet.
+
+Afin de réaliser ces objectifs, il faut
+* Mettre en place d'un SOA interne qui sera responsable de la zone interne M1-3.ephec-ti.be
+ 
 
 # Identification et comparaison des solutions possibles
 
