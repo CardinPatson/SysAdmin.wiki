@@ -13,7 +13,7 @@ Il est également sensible aux erreurs de configuration typique.
 
 ## Contre-mesures contrant les risques identifiés
 
-#### Sécuriser le site internet avec HTTPS
+#### _Sécuriser le site internet avec HTTPS_
 
 Le protocole HTTPS utilise le protocole SSL/TLS pour le cryptage et l'authentification.
 
