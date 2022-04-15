@@ -13,8 +13,13 @@ L'entreprise souhaite être autonome pour la résolution de noms.
 Les employés doivent pouvoir communiquer au sein de l'entreprise grâce aux services internes mais ont également un accès à internet.
 
 Afin de réaliser ces objectifs, il faut
-* Mettre en place d'un SOA interne qui sera responsable de la zone interne M1-3.ephec-ti.be
- 
+
+* Mettre en place un SOA interne, responsable de la zone interne M1-3.ephec-ti.be
+* Mettre en place un resolver, responsable des requêtes des employés
+
+Ces 2 serveurs seront placés en zone sécurisée et n'ont pas accès à internet pour des raisons de sécurité. 
+Les requêtes des employés vers internet seront gérées par un forwarder placé en zone DMZ.
+
 
 # Identification et comparaison des solutions possibles
 
