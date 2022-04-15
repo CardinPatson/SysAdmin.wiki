@@ -5,14 +5,14 @@
 ## Contre-mesures contrant les risques identifiés
 
 * Installer un pare-feu
-> De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il - - - 
+> De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il
 > fonctionne comme un antivirus et un antimalware.
 
 *  Désactiver les modules nginx inutilisés
 > Cela minimise le risques d'attaques potentielles en limitant les opérations autorisées.
 
 * Désactiver les server_token nginx
-> server_tokens off; dans le fichier /etc/nginx/nginx.conf
+> server_tokens off, à spécifier dans le fichier /etc/nginx/nginx.conf
 
 * Contrôler les ressources et les limites
 > client_body_buffer_size : spécifie la taille du tampon d'en-tête
@@ -23,7 +23,7 @@
 * Etablir une politique de mot de passe
 > Authentification à deux facteurs, mots de passe complexes, date d'expiration, générateur de mot de passe...
 
-# Sécuriser le site internet avec HTTPS
+* Sécuriser le site internet avec HTTPS
 > Le protocole HTTPS utilise le protocole SSL/TLS pour le cryptage et l'authentification.
 
 * Mettre à jour le serveur régulièrement
@@ -52,6 +52,6 @@ Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus plus séc
 
 //* Choix des contre-mesures et justification.//
 
-* Identification des risques résiduels (non-couverts par des contre-mesures)
+
 
 
