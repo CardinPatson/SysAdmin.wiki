@@ -1,10 +1,5 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
-
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
-
 L'entreprise WoodyToys comporte un atelier où sont fabriqués les jouets, un hangar de
 stockage d’où partent les produits vers les revendeurs, le bureau du directeur
 et les bureaux où travaillent les employés parmi lesquels on retrouve des comptables,
