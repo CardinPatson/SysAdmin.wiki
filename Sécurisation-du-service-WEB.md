@@ -7,7 +7,7 @@ Le serveur Web a accès à internet. Dès lors, il est exposé à toutes les men
  - Injection SQL
  - DNS poisoning
  - Falsification de requêtes intersites (CSRF)
-Liste non-exhaustive
+(Liste non-exhaustive)
  
 Il est également sensible aux erreurs de configuration typique.
 
@@ -45,7 +45,7 @@ Authentification à deux facteurs, mots de passe complexes, date d'expiration, g
 
 Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles > fonctionnalités et améliorations de sécurité.
 
-#### Désactiver les ports inutilisés
+#### *Désactiver les ports inutilisés*
 
 Cela minimise les risques d'attaques potentielles en réduisant les points d'accès.
 
@@ -72,7 +72,9 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
 Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus sécurisée.
 
 
+
 //* Choix des contre-mesures et justification.//
+
 
 ## Sources
 https://info.iweb.com/blog/understanding-distributed-denial-of-service-ddos-attacks
