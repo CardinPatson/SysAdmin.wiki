@@ -1,44 +1,51 @@
 ## Identification des risques
->Le serveur Web a accès à internet. Dès lors, il est exposé à toutes les menaces courantes.
->Il est également sensible aux erreurs de configuration typique.
+> Le serveur Web a accès à internet. Dès lors, il est exposé à toutes les menaces courantes telles que : 
+ - DDos
+ - Defacing
+ - Cross-Site Scripting (XSS)
+ - Injection SQL
+ - DNS poisoning
+ - Falsification de requêtes intersites (CSRF)
+> 
+> Il est également sensible aux erreurs de configuration typique.
 
 ## Contre-mesures contrant les risques identifiés
+
+* Sécuriser le site internet avec HTTPS
+> Le protocole HTTPS utilise le protocole SSL/TLS pour le cryptage et l'authentification.
 
 * Installer un pare-feu
 > De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il
 > fonctionne comme un antivirus et un antimalware.
 
-*  Désactiver les modules nginx inutilisés
+* Désactiver les modules nginx inutilisés
 > Cela minimise le risques d'attaques potentielles en limitant les opérations autorisées.
 
 * Désactiver les server_token nginx
-> server_tokens off, à spécifier dans le fichier /etc/nginx/nginx.conf
+> server_tokens off, à préciser dans le fichier /etc/nginx/nginx.conf
 
 * Contrôler les ressources et les limites
 > client_body_buffer_size : spécifie la taille du tampon d'en-tête
 > client_max_body_size : spécifie la taille de corps maximale acceptée
 > large_client_header_buffers : spécifie le nombre et la taille maximum de tampons à utiliser pour les requêtes clients volumineux
-> dans le fichier /etc/nginx/nginx.conf
+> à préciser dans le fichier /etc/nginx/nginx.conf
 
 * Etablir une politique de mot de passe
 > Authentification à deux facteurs, mots de passe complexes, date d'expiration, générateur de mot de passe...
 
-* Sécuriser le site internet avec HTTPS
-> Le protocole HTTPS utilise le protocole SSL/TLS pour le cryptage et l'authentification.
-
 * Mettre à jour le serveur régulièrement
-Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité.
+> Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles > fonctionnalités et améliorations de sécurité.
 
 * Désactiver les ports inutilisés
-Cela minimise les risques d'attaques potentielles en réduisant les points d'accès.
+> Cela minimise les risques d'attaques potentielles en réduisant les points d'accès.
 
 * Installer un logiciel d'analyse des logiciels malveillants
-> Cela permet le filtrage, le masquage d'identité du serveur et la prévention des attaques par octet nul ainsi qu'une surveillance du trafic en temps réel.
+> Cela permet le filtrage, le masquage d'identité du serveur et la prévention des attaques par octet nul ainsi qu'une surveillance du trafic en temps >réel.
 
 * Sécuriser le serveur contre les attaques par force brute
 > Installation de fail2ban
 > sudo apt-get install fail2ban
->Ce logiciel vérifie les fichiers log, détecte les comportements inhabituels et bloque l'adresse IP des utilisateurs suspects.
+> Ce logiciel vérifie les fichiers log, détecte les comportements inhabituels et bloque l'adresse IP des utilisateurs suspects.
 
 * Vérifier la configuration
 > Gixy est un outil open source qui permet de vérifier le serveur Web nginx pour les erreurs de configuration typiques.
@@ -47,11 +54,18 @@ Cela minimise les risques d'attaques potentielles en réduisant les points d'acc
 > En définissant un port différent (22 par défaut), on minimise le risque d'accès non désiré.
 
 * Utiliser l'authentification par clé publique pour SSH
-> Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus plus sécurisée.
+> Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus sécurisée.
 
 
 //* Choix des contre-mesures et justification.//
 
+## Sources
+https://info.iweb.com/blog/understanding-distributed-denial-of-service-ddos-attacks
+https://info.iweb.com/blog/founders-reading-list-5-security-gaps-in-startups
+https://developer.mozilla.org/fr/docs/Learn/Server-side/First_steps/Website_security
+https://en.wikipedia.org/wiki/DNS_hijacking
+https://en.wikipedia.org/wiki/SQL_injection
+https://www.oracle.com/fr/security/defacement-attaque-site.html
 
 
 
