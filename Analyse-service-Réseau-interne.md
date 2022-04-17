@@ -60,7 +60,7 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 
 
 
-## Sources : 
+## Sources
 
 https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
 https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
