@@ -1,9 +1,19 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
+L'entreprise WoodyToys comporte un atelier où sont fabriqués les jouets, un hangar de
+stockage d’où partent les produits vers les revendeurs, le bureau du directeur
+et les bureaux où travaillent les employés parmi lesquels on retrouve des comptables,
+des commerciaux et une secrétaire, principaux utilisateurs des services internes.
+L'entreprise souhaite être autonome pour la résolution de noms.
+Les employés doivent pouvoir communiquer au sein de l'entreprise grâce aux services internes mais ont également un accès à internet.
 
+Afin de réaliser ces objectifs, il faut
 
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+* Mettre en place un SOA interne, responsable de la zone interne M1-3.ephec-ti.be
+* Mettre en place un resolver, responsable des requêtes des employés
+
+Ces 2 serveurs seront placés en zone sécurisée et n'ont pas accès à internet pour des raisons de sécurité. 
+Les requêtes des employés vers internet seront gérées par un forwarder placé en zone DMZ.  
 
 # Identification et comparaison des solutions possibles
 
