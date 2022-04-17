@@ -40,15 +40,15 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 
 ## Comparatif 
 
-| Solution |  Linux  | MacOS | Windows	|  DNSSEC (1)	| DoH (2) | IPv6  | Prix par an | Logiciel libre |
-|:---     |:---	  |:---     |:---    |:---   |:---   |:---   |:---    |:---    |
-| Bind9         |  oui   | Oui    | Oui	 |  Oui | Oui | Oui  | Gratuit | Oui  |
-| Unbound  	|  Oui   | Oui    | Oui  |  Oui | Oui | Oui  | Gratuit	| Oui  |
-| PowerDNS  	|  Oui   | Beta   | Non  |  Oui | Oui | Oui  | Gratuit	| Oui  |
-| Simple DNS Plus |  Non | Non    | Oui  |  Oui | Oui | Oui  | $79-$379   | Non  |
-| Knot DNS  	|  Oui   | Oui    | Non  |  Oui	| Oui | non renseigné  | Gratuit | Oui  |
-| djbdns        |  Oui   | Oui    | Non  |  Partiel | Partiel | non renseigné | Gratuit | Oui  |
-| dnsmasq       |  Oui   | Oui    | Non  |  Oui | Oui | non renseigné | Gratuit | Oui  |
+| Solution |  Linux  | MacOS | Windows	|  DNSSEC (1)	| DoH (2) | IPv6  | Prix par an | Logiciel libre | Autres
+|:---     |:---	  |:---     |:---    |:---   |:---   |:---   |:---    |:---    |:---       |
+| Bind9         |  oui   | Oui    | Oui	 |  Oui | Oui | Oui  | Gratuit | Oui  | Largement répandu, complet, config aisé |
+| Unbound  	|  Oui   | Oui    | Oui  |  Oui | Oui | Oui  | Gratuit	| Oui  | Rapide, sécurisé, peu de documentation |
+| PowerDNS  	|  Oui   | Beta   | Non  |  Oui | Oui | Oui  | Gratuit	| Oui  | Sécurisé, config facile     |
+| Simple DNS Plus |  Non | Non    | Oui  |  Oui | Oui | Oui  | $79-$379   | Non  | Basé sur le framework Microsoft.NET    |
+| Knot DNS  	|  Oui   | Oui    | Non  |  Oui	| Oui | non renseigné  | Gratuit | Oui  | Chargement très rapide des zones au démarrage  |
+| djbdns        |  Oui   | Oui    | Non  |  Partiel | Partiel | non renseigné | Gratuit | Oui  | Correctifs tiers pour prise en charge de DNSSEC  |
+| dnsmasq       |  Oui   | Oui    | Non  |  Oui | Oui | non renseigné | Gratuit | Oui  | Support faisant autorité limité  |
 
 
 (1) Le DNSSEC ( Domain Name System Security Extensions ) sont une suite de spécifications d'extension de l' Internet Engineering Task Force (IETF) pour sécuriser les données échangées dans le système DNS dans les réseaux de protocole Internet (IP). Le protocole fournit une authentification cryptographique des données, un déni d'existence authentifié et l'intégrité des données, mais pas la disponibilité ou la confidentialité. 
