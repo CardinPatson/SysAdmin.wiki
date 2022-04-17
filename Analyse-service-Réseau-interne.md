@@ -59,17 +59,17 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 
 Bind9 bénéficie de plusieurs avantages importants, qui en font de loin le serveur DNS le plus populaire sur Internet.
 
-> Sa large utilisation vient du fait que Bind est une norme de facto pour le DNS dans les systèmes Linux et est activement pris en charge par une grande communauté open source.
-> Bind est utilisé dans des millions de serveurs DNS de production et est connu pour son fonctionnement stable et prévisible.
-> Bind prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows
-> Bind est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS des base.
+* Sa large utilisation vient du fait que Bind est une norme de facto pour le DNS dans les systèmes Linux et est activement pris en charge par une grande communauté open source.
+* Bind est utilisé dans des millions de serveurs DNS de production et est connu pour son fonctionnement stable et prévisible.
+* Bind prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows
+* Bind est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS des base.
 
 BIND fournit également des outils qui aident à gérer un système DNS, notamment :
 
-> dig - permet aux utilisateurs d'exécuter des requêtes DNS et d'afficher la sortie du serveur.
-> host - convertit les noms d'hôtes en adresses IP.
-> nslookup - interroge les serveurs DNS pour obtenir des informations sur les hôtes et les domaines.
-> Remote Name Daemon Control (rndc) - permet aux administrateurs de contrôler toutes les opérations du serveur de noms via un canal crypté.
+* dig - permet aux utilisateurs d'exécuter des requêtes DNS et d'afficher la sortie du serveur.
+* host - convertit les noms d'hôtes en adresses IP.
+* nslookup - interroge les serveurs DNS pour obtenir des informations sur les hôtes et les domaines.
+* Remote Name Daemon Control (rndc) - permet aux administrateurs de contrôler toutes les opérations du serveur de noms via un canal crypté.
 
 
 
