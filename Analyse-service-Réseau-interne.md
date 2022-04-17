@@ -41,7 +41,7 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 ## Comparatif 
 
 | Solution |  Linux  | MacOS | Windows	|  DNSSEC (1)	| DoH (2) | IPv6  | Prix par an | Logiciel libre | Autres
-|:---     |:---	  |:---     |:---    |:---   |:---   |:---   |:---    |:---    |:---       |
+|:---   |:---   |:---   |:---   |:---   |:---   |:---   |:---   |:---   |:---                |
 | Bind9         |  oui   | Oui    | Oui	 |  Oui | Oui | Oui  | Gratuit | Oui  | Largement répandu, complet, config aisé |
 | Unbound  	|  Oui   | Oui    | Oui  |  Oui | Oui | Oui  | Gratuit	| Oui  | Rapide, sécurisé, peu de documentation |
 | PowerDNS  	|  Oui   | Beta   | Non  |  Oui | Oui | Oui  | Gratuit	| Oui  | Sécurisé, config facile     |
