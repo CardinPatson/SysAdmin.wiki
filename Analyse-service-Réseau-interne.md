@@ -55,8 +55,13 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 
 (2) DoH : Le **DNS sur HTTPS** est un protocole permettant d'effectuer une résolution DNS à distance via le protocole HTTPS . Un objectif de la méthode est d'augmenter la confidentialité et la sécurité des utilisateurs en empêchant l'écoute clandestine et la manipulation des données DNS par des attaques man-in-the-middle en utilisant le protocole HTTPS pour crypter les données entre le client DoH et le résolveur DNS .
 
+## Solution choisie et justification
 
-### Sources : 
+
+
+
+## Sources : 
+
 https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
 https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
