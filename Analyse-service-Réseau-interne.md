@@ -71,6 +71,8 @@ BIND fournit également des outils qui aident à gérer un système DNS, notamme
 * nslookup - interroge les serveurs DNS pour obtenir des informations sur les hôtes et les domaines.
 * Remote Name Daemon Control (rndc) - permet aux administrateurs de contrôler toutes les opérations du serveur de noms via un canal crypté.
 
+## Eléments de configuration
+
 
 
 
