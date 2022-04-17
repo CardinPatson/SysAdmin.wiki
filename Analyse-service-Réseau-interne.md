@@ -20,25 +20,34 @@ Les requêtes des employés vers internet seront gérées par un forwarder plac�
 Par ex : 
 
 ## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+- Bind9 : C'est le serveur le plus largement déployé. Il s'agit d'un produit logiciel gratuit, distribué avec la plupart des plateformes Unix et Linux. Son composant le plus important, nommé named, remplit les deux principaux rôles de serveur DNS, agissant en tant que serveur de noms faisant autorité pour les zones DNS et en tant que résolveur récursif dans le réseau.
+BIND9 est une réécriture complète de BIND avec une prise en charge complète de DNSSEC en plus d'autres fonctionnalités et améliorations. 
+- Unbound : Unbound est un serveur DNS récursif et de mise en cache conçu pour des performances élevées. Il a été publié le 20 mai 2008 (version 1.0.0) en tant que logiciel libre sous licence BSD par NLnet Labs. Unbound a supplanté le Berkeley Internet Name Daemon ( BIND ) en tant que serveur de noms par défaut du système de base dans FreeBSD et OpenBSD , où il est perçu comme plus petit, plus moderne et plus sécurisé pour la plupart des applications.
+- PowerDNS : PowerDNS est un programme de serveur DNS , écrit en C++ et sous licence GPL . Il fonctionne sur la plupart des dérivés d' Unix . PowerDNS propose un grand nombre de backends différents allant des simples fichiers de zone de style BIND aux bases de données relationnelles et aux algorithmes d'équilibrage de charge / basculement . Un récurseur DNS est fourni en tant que programme séparé.
+- Simple DNS Plus : Simple DNS Plus est un produit de serveur DNS commercial qui s'exécute sous Microsoft Windows en mettant l'accent sur une interface graphique simple à utiliser. La maintenance du logiciel semble s'être relâchée ces dernières années.
+Knot DNS : Knot DNS est un serveur DNS faisant autorité et un logiciel libre de CZ.NIC. Knot DNS vise à être un serveur DNS rapide et résilient utilisable pour les services d'infrastructure (racine et TLD) et d'hébergement DNS. Knot DNS prend en charge la signature DNSSEC et héberge entre autres la zone racine (serveurs de noms racine B, K et L), plusieurs domaines de premier niveau.
+- djbdn : Le progiciel djbdns a été créé par Daniel J. Bernstein en réponse à ses frustrations face aux failles de sécurité répétées dans le logiciel DNS BIND largement utilisé. En 2004 , le composant tinydns de djbdns était le deuxième serveur DNS le plus populaire en termes de nombre de domaines pour lesquels il était le serveur faisant autorité, et le troisième en termes de nombre d'hôtes DNS qui l'exécutaient.
+Bien que djbdns ne prenne pas directement en charge DNSSEC , il existe des correctifs tiers pour ajouter la prise en charge de DNSSEC au composant tinydns faisant uniquement autorité de djbdns.
+- dnsmasq : dnsmasq est un logiciel gratuit fournissant la mise en cache du système de noms de domaine (DNS) , un serveur DHCP ( Dynamic Host Configuration Protocol ) , des fonctionnalités d'annonce de routeur et de démarrage réseau, destiné aux petits réseaux informatiques.
+dnsmasq a de faibles exigences en matière de ressources système, peut fonctionner sur Linux , BSD , Android et macOS , et est inclus dans la plupart des distributions Linux . Par conséquent, il est présent dans de nombreux routeurs domestiques et certains gadgets de l'IoT et est inclus dans Android. 
 
 
-## Comparatif (non finalisé)
+## Comparatif (Liste non-exhaustive)
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+| Solution |  Linux  | MacOS | Windows	|  DNSSEC (1)	| DoH (2) | IPv6  | Prix par an | Logiciel libre |
+|---    |---	|---     |---     |---	 |--- 	|---	 |---     |---     |---    |---    |---    |
+| Bind9         |  oui   | Oui    | Oui	 |  Oui | Oui | Oui  | Gratuit | Oui  |
+| Unbound  	|  Oui   | Oui    | Oui  |  Oui | Oui | Oui  | Gratuit	| Oui  |
+| PowerDNS  	|  Oui   | Beta   | Non  |  Oui | Oui | Oui  | Gratuit	| Oui  |
+| Simple DNS Plus |  Non | Non    | Oui  |  Oui | Oui | Oui  | $79-$379   | Non  |
+| Knot DNS  	|  Oui   | Oui    | Non  |  Oui	| Oui | non renseigné  | Gratuit | Oui  |
+| djbdns        |  Oui   | Oui    | Non  |  Partiel | Partiel | non renseigné | Gratuit | Oui  |
+| dnsmasq       |  Oui   | Oui    | Non  |  Oui | Oui | non renseigné | Gratuit | Oui  |
 
 
-## Choix, descriptif précis et justification de la solution
+(1) Le DNSSEC ( Domain Name System Security Extensions ) sont une suite de spécifications d'extension de l' Internet Engineering Task Force (IETF) pour sécuriser les données échangées dans le système DNS dans les réseaux de protocole Internet (IP). Le protocole fournit une authentification cryptographique des données, un déni d'existence authentifié et l'intégrité des données, mais pas la disponibilité ou la confidentialité. 
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+(2) DoH : Le **DNS sur HTTPS** est un protocole permettant d'effectuer une résolution DNS à distance via le protocole HTTPS . Un objectif de la méthode est d'augmenter la confidentialité et la sécurité des utilisateurs en empêchant l'écoute clandestine et la manipulation des données DNS par des attaques man-in-the-middle en utilisant le protocole HTTPS pour crypter les données entre le client DoH et le résolveur DNS .
 
 
 ## Eléments de configuration
@@ -50,3 +59,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
 - [ ] ... 
 - [ ] ... 
+
+
+### Sources : 
+[https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software]
