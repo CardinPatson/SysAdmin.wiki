@@ -38,10 +38,10 @@ dnsmasq est un logiciel gratuit fournissant la mise en cache du système de noms
 dnsmasq a de faibles exigences en matière de ressources système, peut fonctionner sur Linux , BSD , Android et macOS , et est inclus dans la plupart des distributions Linux . Par conséquent, il est présent dans de nombreux routeurs domestiques et certains gadgets de l'IoT et est inclus dans Android. 
 
 
-## Comparatif (Liste non-exhaustive)
+## Comparatif 
 
 | Solution |  Linux  | MacOS | Windows	|  DNSSEC (1)	| DoH (2) | IPv6  | Prix par an | Logiciel libre |
-|---    |---	|---     |---     |---	 |--- 	|---	 |---     |---     |---    |---    |---    |
+|:---     |:---	  |:---     |:---    |:---   |:---   |:---   |:---    |:---    |
 | Bind9         |  oui   | Oui    | Oui	 |  Oui | Oui | Oui  | Gratuit | Oui  |
 | Unbound  	|  Oui   | Oui    | Oui  |  Oui | Oui | Oui  | Gratuit	| Oui  |
 | PowerDNS  	|  Oui   | Beta   | Non  |  Oui | Oui | Oui  | Gratuit	| Oui  |
