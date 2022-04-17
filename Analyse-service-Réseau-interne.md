@@ -56,17 +56,6 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 (2) DoH : Le **DNS sur HTTPS** est un protocole permettant d'effectuer une résolution DNS à distance via le protocole HTTPS . Un objectif de la méthode est d'augmenter la confidentialité et la sécurité des utilisateurs en empêchant l'écoute clandestine et la manipulation des données DNS par des attaques man-in-the-middle en utilisant le protocole HTTPS pour crypter les données entre le client DoH et le résolveur DNS .
 
 
-## Eléments de configuration
-
-Pour installer la solution, voici les étapes qu'il faudra suivre : 
-
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
-
-
 ### Sources : 
 https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
 https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
