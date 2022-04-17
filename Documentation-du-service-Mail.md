@@ -31,11 +31,22 @@ Ils ont organisés de la manière suivante :
 
 ## Procédures et collecte d'information
 
-En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
+En cas de dysfonctionnement du service mail, le premier réflexe est d'aller consulter le fichier des logs dans le dossier **/var/log**
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+Quelques commandes pour collecter des informations : 
+
+* Vérifier le status
+> service <nameservice> status
+* Vérifier si le sous-domaine existe
+> dig smtp.m1-3.ephec-ti.be  (__pour posfix__)
+> dig imap.m1-3.ephec-ti.be  (__pour dovecot__)
+* Vérifier les connexions SMTP (port 25)
+> netstat -ant | grep 25
+* Vérifier les options de configuration de Dovecot
+> dovecot -a
+> dovecot -n __(si modifications par rapport aux valeurs par défaut)__
+* Vérifier la liste d'attente
+> #mailq
 
 ## Erreurs fréquentes
 
