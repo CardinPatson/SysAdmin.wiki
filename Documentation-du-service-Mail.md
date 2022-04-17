@@ -2,7 +2,7 @@
 
 Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
 
-Ils ont organisés de la manière suivante : 
+Ils sont organisés de la manière suivante : 
 
 - Les utilisateurs sont définis dans le fichier xxx.cfg
 - Le service principal est configuré dans le fichier yyy.cfg
@@ -50,9 +50,10 @@ Quelques commandes pour collecter des informations :
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+##### La connexion Internet limite certains ports
+##### Le firewall bloque le service mail
+##### L'authentification pour l'envoi est désactivée
+##### 
 
 
 
