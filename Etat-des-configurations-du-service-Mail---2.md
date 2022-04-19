@@ -247,3 +247,22 @@ cat /etc/opendkim/dkimkey.txt
 ```
 
 - Rajouter les fichiers KeyTable, TrustedHosts et SigningTable dans le `dossier /etc/opendkim`
+
+1. Pour le fichier KeyTable
+```
+default._domainkey.m1-3.ephec-ti.be     m1-3.ephec-ti.be:default:/etc/opendkim/keys/m1-3.ephec-ti.be/default.private
+```
+
+2. Pour le fichier TrustedHosts
+```
+127.0.0.1
+localhost
+::1
+*.m1-3.ephec-ti.be
+```
+
+3. Pour le fichier SigningTable
+```
+*@m1-3.ephec-ti.be default._domainkey.m1-3.ephec-ti.be
+```
+
