@@ -49,6 +49,10 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 Les logs de Nginx:
 
+Pour se connecter sur un container:
+
+`docker exec -it <nom_conteneur> /bin/bash`
+
 Nginx génère deux types de fichiers log, error et access, dans error on peut trouver les erreurs et dans access  l'historique des accès sur les différents site web:
 
 Site b2b:
@@ -71,9 +75,7 @@ Main:
 - Procédure de test 1 : Taper l'URL https://www.m1-3.ephec-ti.be/ dans un navigateur pour test le site client
 - Procédure de test 2 : Taper l'URL https://b2b.m1-3.ephec-ti.be/ dans un navigateur pour test le site des revendeurs
 
-Pour se connecter sur un container:
 
-`docker exec -it <nom_conteneur> /bin/bash`
 
 ## Erreurs fréquentes
 
