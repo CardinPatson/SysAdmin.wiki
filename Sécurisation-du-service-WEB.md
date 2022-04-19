@@ -45,7 +45,7 @@ Authentification à deux facteurs, mots de passe complexes, date d'expiration, g
 
 Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles > fonctionnalités et améliorations de sécurité.
 
-### *Désactiver les ports inutilisés*
+### Désactiver les ports inutilisés
 
 Cela minimise les risques d'attaques potentielles en réduisant les points d'accès.
 
