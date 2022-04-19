@@ -99,6 +99,10 @@ dnssec-signzone -e20221020030000 -t -g -k ./m1-3.ephec-ti.be.ksk.key -o m1-3.eph
 ```
 systemctl restart bind9.service
 ```
+-Tester le dnssec
+```
+dig +short DNSKEY hutit.fr
+```
 
 2. Utilisation d'un résolveur public
 
