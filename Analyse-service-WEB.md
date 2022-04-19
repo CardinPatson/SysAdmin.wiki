@@ -25,7 +25,13 @@ Le client a besoin d'un site web accessible au pubic afin de présenter ses prod
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du Apache parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Nous avons choisi Nginx comme serveur web 
+
+1. Pour sa vitesse de traitement rapide et sa grande prise en charge de connexions simultanées. 
+2. Pour sa large communauté (FAQ, aides, tutoriels bien documentés...), 
+3. Son côté Open source, ses nombreuses fonctionnalités multi-plateformes (windows, Unix, Mac OS...), 
+4. Pour sa gestion de connexion asynchrone, événementielle et non boquante, 
+5. Pour son usage mémoire cohérent même en cas de charge élevée.
 
 
 ## Eléments de configuration
