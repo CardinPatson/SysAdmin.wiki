@@ -4,7 +4,7 @@
 
 Site vitrine clients: www.m1-3.ephec-ti.be
 
-Site dynamique revendeurs: [b2b.m1-3.ephec-ti.be](b2b.m1-3.ephec-ti.be)
+Site dynamique revendeurs: https://b2b.m1-3.ephec-ti.be
 
 Utilisation de Docker compose pour la création de 4 containers : 
 
