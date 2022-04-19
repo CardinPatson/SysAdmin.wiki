@@ -7,9 +7,9 @@ Le client a besoin d'un site web accessible au pubic afin de présenter ses prod
 
 ## Descriptif des solutions possibles
 - A. Apache Web Server  : Serveur web disponible gratuitement et distribué sous une licence open source
-- B. NGINX: x To pour xx euros/an
+- B. NGINX: Open Source pour des fonctionnalité limité, version pro : Prix sur demande 
 - C. Microsoft IIS : x euros 
-- D. Node JS : 0 e Essaie gratuit , pro :Prix sur demande
+- D. Node JS : Essaie gratuit , pro :Prix sur demande
 - E. SUSE Linux Entreprise
 
 
@@ -38,9 +38,10 @@ Nous avons choisi Nginx comme serveur web
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
+- [x] Installer docker dans votre machine
+- [x] Copier les fichiers de configuration web [ici](https://github.com/CardinPatson/SysAdmin/tree/master/web) sur votre machine
+- [x] Créer votre image sur base de [celle ci](https://github.com/CardinPatson/SysAdmin/blob/master/web/docker-compose.yml) avec le serveur web ngnix.  
+- [x] Créer un conteneur avec l'image créer à l'étape précédente
+- [x] Démarrer le service ngnix
+
 
