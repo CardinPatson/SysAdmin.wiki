@@ -101,7 +101,7 @@ systemctl restart bind9.service
 ```
 -Tester le dnssec
 ```
-dig +short DNSKEY hutit.fr
+dig +short DNSKEY m1-3.ephec-ti.be
 ```
 
 2. Utilisation d'un résolveur public
