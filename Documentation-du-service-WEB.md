@@ -35,6 +35,27 @@ Copier les fichiers des nouvelles pages web dans l'un des répertoires ci-dessou
                 `- ./b2b:/srv/www/api`
                 `- ./www:/srv/www/client`
 
+ **Procédure d'ajout d'un nouveau site web**
+ 
+ créer un répertoire pour le nouveau site web:
+ mkdir test
+ 
+ ajouter dans la configuration due serveur web : default.conf la config du nouveau site web : Server { ...
+ 
+ ajouter dans docker-compose.yml une ligne dans volume de nginx ./test:/srv/www/test
+ 
+ 
+ recéer un nouveau certificat: 
+ certonly --webroot --webroot-path=/var/www/certbot --email he201916@domain.com --agree-tos --no-eff-email -d b2b.m1-3.ephec-ti.be -d www.m1-3.ephec-ti.be test.m1-3.ephec-ti.be
+ 
+ copier le nouveau certicat dans web/docker/certbot/conf
+
+arreter les containers 
+
+docker-compose down
+
+demarrer les containers:
+docker-compose up -d
 
 
 # Troubleshooting
