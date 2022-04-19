@@ -18,9 +18,9 @@ Le client a besoin d'un site web accessible au pubic afin de présenter ses prod
 | Solution               |Prix   	|Sécurite	|  Backup 	|   Autre	|
 |---                     |---	|---	|---	|---	|
 | A    |   Gratuit/OpenSource	|   Elevé : Apache assure non seulement que tous les sites web sont protégés des menaces de piratages	|   BackUp possible grâce a une personnalisation assez facile de son serveur	|    Flexible, Léger et performant Apache supporte des modules dynamiques et peut être personnalisé comme bon le semble	|
-| B  	|   	|  Elevé : offre une sécurité optimale grâce a leurs base de code C	|   	|  Pas assez flexible, Pour supporter des modules dynamiques mais joue également le rôle de Reverse-Proxy	|
-| C  	|   Sur la demande	|   Elevé : Fourni avec un support du framework .NET Mais pas aussi sécuriaire à cause de son architecture qui repose uniquement sur window	|   	|   Pas assez flexible, difficile à configurer car logiel propriétaire et s'execute que sur les OS Windows	|
-| D  	|   Gratuit	|   Elevé: Basé sur le langage javascript il dispose d'une fiabilité assez élevée|   	|   Architecture qui permet de la prise en charge de toutes les principales plate-formes matérielles	|
+| B  	|    Gratuit/Sur demande |  Elevé : offre une sécurité optimale grâce a leurs base de code C	|  BackUp possible mais personnalisation assez complexe 	|  Pas assez flexible, Pour supporter des modules dynamiques mais joue également le rôle de Reverse-Proxy	|
+| C  	|   Sur la demande	|   Elevé : Fourni avec un support du framework .NET Mais pas aussi sécuriaire à cause de son architecture qui repose uniquement sur window	|  BackUp possible mais uniquement sur des appareils microsoft 	|   Pas assez flexible, difficile à configurer car logiel propriétaire et s'execute que sur les OS Windows	|
+| D  	|   Gratuit	|   Elevé: Basé sur le langage javascript il dispose d'une fiabilité assez élevée|   BackUp possible grâce a une personnalisation assez facile de son serveur	|   Architecture qui permet de la prise en charge de toutes les principales plate-formes matérielles	|
 
 
 ## Choix, descriptif précis et justification de la solution
