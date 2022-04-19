@@ -89,9 +89,11 @@ ls -la /etc/bind/keys
 $INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.zsk.key" ;
 $INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.ksk.key" ;
 ```
-- Signer votre zone
+- Signer votre zone : Déplacer vous dans le dossier /etc/bind/keys
 ```
-dnssec-signzone -e20221020030000 -t -g -k ./keys/m1-3.ephec-ti.be.ksk.key -o m1-3.ephec-ti.be ./db.m1-3.ephec-ti.be ./keys/m1-3.ephec-ti.be.zsk.key
+mkdir /etc/bind/keys
+cd /etc/bind/keys
+dnssec-signzone -e20221020030000 -t -g -k ./m1-3.ephec-ti.be.ksk.key -o m1-3.ephec-ti.be ./db.m1-3.ephec-ti.be ./m1-3.ephec-ti.be.zsk.key
 ```
 - Redémarrer le service bind
 ```
