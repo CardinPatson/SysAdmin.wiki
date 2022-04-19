@@ -71,7 +71,7 @@ Main:
 - Procédure de test 1 : Taper l'URL https://www.m1-3.ephec-ti.be/ dans un navigateur pour test le site client
 - Procédure de test 2 : Taper l'URL https://b2b.m1-3.ephec-ti.be/ dans un navigateur pour test le site des revendeurs
 
-Pour obtenir un shell interactif :
+Pour se connecter sur un container:
 
 `docker exec -it <nom_conteneur> /bin/bash`
 
