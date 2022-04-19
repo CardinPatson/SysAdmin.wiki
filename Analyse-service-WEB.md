@@ -1,6 +1,6 @@
 # Besoins techniques
 
-Le client a besoin d'un site web accessible au pubic afin de présenter ses produit => Une page web statique HTML/CSS pour www.woodytoys.be qui devra être accessible au grand public donc on va avoir un serveur web pour www.woodytoys.be qui doit contenir la page web pour www.woodytoys.be: ce serveur sera accessible à tous. Le client souhaite également un site de vente en ligne réservé aux revendeurs => un site dynamique en PHP/MySQL qui devra également être accessible depuis un serveur web mais cette fois si uniquement accessible au revendeurs sur le domaine b2b.woodytoys.be 
+Le client a besoin d'un site web accessible au pubic afin de présenter ses produit => Une page web statique HTML/CSS pour www.woodytoys.be qui devra être accessible au grand public donc on va avoir un serveur web pour [www.woodytoys.be](www.m1-3.ephec-ti.be) qui doit contenir la page web pour [www.woodytoys.be](www.m1-3.ephec-ti.be): ce serveur sera accessible à tous. Le client souhaite également un site de vente en ligne réservé aux revendeurs => un site dynamique en PHP/MySQL qui devra également être accessible depuis un serveur web mais cette fois si uniquement accessible au revendeurs sur le domaine [b2b.woodytoys.be](b2b.m1-3.ephec-ti.be)
 
 
 # Identification et comparaison des solutions possibles
