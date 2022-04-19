@@ -78,10 +78,15 @@ Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus sécuris�
 
 ## Sources
 https://info.iweb.com/blog/understanding-distributed-denial-of-service-ddos-attacks
+
 https://info.iweb.com/blog/founders-reading-list-5-security-gaps-in-startups
+
 https://developer.mozilla.org/fr/docs/Learn/Server-side/First_steps/Website_security
+
 https://en.wikipedia.org/wiki/DNS_hijacking
+
 https://en.wikipedia.org/wiki/SQL_injection
+
 https://www.oracle.com/fr/security/defacement-attaque-site.html
 
 
