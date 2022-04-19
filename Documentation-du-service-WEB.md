@@ -1,9 +1,5 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service WEB se trouvent ici (lien vers le répertoire github correspondant). 
-
-Ils sont organisés de la manière suivante : # Organisation des configurations 
-
 Les fichiers de configuration du service WEB se trouvent ici [https://github.com/CardinPatson/SysAdmin/tree/master/web](https://github.com/CardinPatson/SysAdmin/tree/master/web) 
 
 Ils sont organisés de la manière suivante : 
