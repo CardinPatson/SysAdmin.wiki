@@ -181,8 +181,69 @@ ssl_dh = </usr/share/dovecot/dh.pem
 ```
 
 * Dans le fichier `/etc/dovecot/conf.d/auth-sql.conf.ext` configurer l'authentification de utilisateur afin de leur permettre de stocker
+```
+passdb {
+  driver = sql
+  # Path for SQL configuration file, see example-config/dovecot-sql.conf.ext
+  args = /etc/dovecot/dovecot-sql.conf.ext
+}
+userdb {
+  driver = static
+  args = uid=vmail gid=vmail home=/var/mail/%d/%n
+}
+```
+
+## Configuration Opendkim
+### Installation du service 
+```
+apt-get install opendkim opendkim-tools
+```
+
+- Ajouter le user postfix au groupe opendkim
+```
+gpasswd -a postfix opendkim  
+```
+
+### Configuration du service 
+- Copiez les lignes suivantes dans le fichier /etc/opendkim.conf
+```
+# Log to syslog
+Syslog                  yes
+
+UMask                   002
+
+Canonicalization        relaxed/simple
+Mode                    sv
+SubDomains              no
+
+AutoRestart             yes
+AutoRestartRate         10/1M
+SignatureAlgorithm     rsa-sha256
+
+Socket                  inet:12345@127.0.0.1
+
+PidFile               /var/run/opendkim/opendkim.pid
+
+OversignHeaders         From
+
+TrustAnchorFile       /usr/share/dns/root.key
+
+UserID                opendkim:opendkim
 
 
+KeyTable              refile:/etc/opendkim/KeyTable
+SigningTable          refile:/etc/opendkim/SigningTable
 
+ExternalIgnoreList    refile/etc/opendkim/TrustedHosts
 
-- Dans votre conteneur docker, installez le serveur mariadb et demarrer le service mysql
+InternalHosts         refile/etc/opendkim/TrustedHosts
+```
+
+- Générez la clé opendkim pour signer les mails entrant et rajoutez la dans le fichier de zone de votre domaine
+```
+cd /etc/opendkim
+opendkim-genkey -d m1-3.ephec-ti.be -s dkimdey
+cat /etc/opendkim/dkimkey.txt
+```
+
+- Rajouter les fichiers KeyTable, TrustedHosts et SigningTable dans le `dossier /etc/opendkim`
