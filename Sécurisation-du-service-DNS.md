@@ -54,6 +54,45 @@ L'utilisation d'un chiffrement est la meilleur façon de se protéger contre le 
 ## Choix des contre-mesures et justification.
 
 1. Utilisation d'un chiffrement pour signer les connexion DNS ([DNSSEC](https://www.icann.org/resources/pages/dnssec-what-is-it-why-important-2019-03-20-fr#:~:text=Les%20DNSSEC%20renforcent%20l'authentification,par%20le%20propri%C3%A9taire%20des%20donn%C3%A9es.))
+
+### Mise en place 
+- Installer  rng-tools (Hardware Random Generator) 
+```bash 
+apt-get install rng-tools
+```
+- Editer le fichier `/etc/default/rng-tools` et ajouter ces deux lignes :
+```bash 
+HRNGDEVICE=/dev/urandom
+RNGDOPTIONS="-W 80% -t 20"
+```
+- Puis on lance le service :
+```
+/etc/init.d/rng-tools start
+```
+* On peut maintenant générer les clés très rapidement, déplacez-vous avant dans le répertoire /etc/bind/keys/
+* Générer la clé KSK :
+```
+dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be
+```
+* Générer la clé ZSK :
+```
+dnssec-keygen -a RSASHA256 -b 2048 -n ZONE hutit.fr
+```
+* Vérifier les permissions sur les clé privées .private `(chmod 600)` :
+```
+ls -la /etc/bind/keys
+```
+### Importation des clés dans le fichier de zone
+
+- Assurer vous que les lignes suivantes se trouvent dans votre fichier de zone
+```
+$INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.zsk.key" ;
+$INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.ksk.key" ;
+```
+- Redémarrer le service bind
+```
+systemctl restart bind9.service
+```
 2. Utilisation d'un résolveur public
 
 * Mise en place simple 
