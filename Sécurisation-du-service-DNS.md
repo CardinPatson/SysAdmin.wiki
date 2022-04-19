@@ -89,10 +89,15 @@ ls -la /etc/bind/keys
 $INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.zsk.key" ;
 $INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.ksk.key" ;
 ```
+- Signer votre zone
+```
+dnssec-signzone -e20221020030000 -t -g -k ./keys/m1-3.ephec-ti.be.ksk.key -o m1-3.ephec-ti.be ./db.m1-3.ephec-ti.be ./keys/m1-3.ephec-ti.be.zsk.key
+```
 - Redémarrer le service bind
 ```
 systemctl restart bind9.service
 ```
+
 2. Utilisation d'un résolveur public
 
 * Mise en place simple 
