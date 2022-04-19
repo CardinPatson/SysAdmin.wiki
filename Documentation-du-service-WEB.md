@@ -25,36 +25,14 @@ Ce fichier permet de mettre en place les différents sites web, les ports d'éco
 
 1. Choisir dans docker-compose.yml les versions requises (dockerfile pour PHP)
 
-2. Démarrer les containers à l'aide de l'option --build permet recréer les images: 
+2. Démarrer les containers à l'aide de l'option --build permet recréer les images en utilisant les dernières versions: 
 
 `docker-compose up -d --build`
-
-## Procédure pour mettre à jour Nginx:
-
-1. Faire un backup de la config
-
-`$ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup`
-
-2. Installer les dépendances
-
-`$ sudo apt-get install software-properties-common python-software-properties`
-
-3. Ajouter le référentiel pour la version stable de Nginx
-
-`$ sudo add-apt-repository ppa:nginx/stable`
-
-4. Maintenant on upgrade
-
-`$ sudo apt-get update`
-
-5. On installe Nginx
-
-`$ sudo apt-get install nginx`
 
 
 ## Procédure en cas d'ajout d'une nouvelle page web
 
-Copier les fichiers des nouvelles pages web dans l'un des répertoires ci-dessous puis redémarrer le container Nginx
+Copier les fichiers des nouvelles pages web dans l'un des répertoires ci-dessous:
 
 `volumes:`
 
@@ -69,15 +47,43 @@ Copier les fichiers des nouvelles pages web dans l'un des répertoires ci-dessou
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+- Logs : 
+
+`docker-compose logs`
+
+Les logs de Nginx:
+
+Nginx génère deux types de fichiers log, error et access, dans error on peut trouver les erreurs et dans access  l'historique des accès sur les différents site web:
+
+Site b2b:
+
+`/etc/nginx/revendeur_error.log`
+
+`/etc/nginx/revendeur_access.log`
+
+Site Client
+
+`/etc/nginx/www_error.log`
+
+`/etc/nginx/www_access.log`
+
+Main:
+`/etc/nginx/main_error.log`
+
+`/etc/nginx/main_access.log`
+
+- Procédure de test 1 : Taper l'URL https://www.m1-3.ephec-ti.be/ dans un navigateur pour test le site client
+- Procédure de test 2 : Taper l'URL https://b2b.m1-3.ephec-ti.be/ dans un navigateur pour test le site des revendeurs
+
+Pour obtenir un shell interactif :
+
+`docker exec -it <nom_conteneur> /bin/bash`
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+- Oubli de la configuration du SSL au niveau  listen du serveur web:
+
+`listen       443 ssl http2;`
 
 
 
