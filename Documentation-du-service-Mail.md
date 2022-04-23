@@ -35,8 +35,7 @@ Ils sont organisés de la manière suivante :
      - dovecot.conf
 
 - Le répertoire dkim-dmarc, responsable de l'ajout d'une signature cryptographique pour tous les courriers sortant (dkim) ainsi que de l'annonce des
- 
-mécanismes utilisés pour l'authentification (dmarc). Il contient 4 fichiers : 
+ mécanismes utilisés pour l'authentification (dmarc). Il contient 4 fichiers : 
 
      - KeyTable
 
@@ -51,7 +50,14 @@ mécanismes utilisés pour l'authentification (dmarc). Il contient 4 fichiers :
 
 # Maintenance
 
-## Procédure pour mettre à jour le(s) logiciel(s) serveur
+## Mise à jour des services
+
+- postfix
+
+Pour mettre à jour postfix, il faut exécuter les commandes suivantes : 
+
+> sudo apt update                                   # mise à jour du package index
+> sudo apt install -y postfix postfix-mysql         # installation du package postfix-mysql
 
 <Liste des commandes avec explication de chaque étape>
 
