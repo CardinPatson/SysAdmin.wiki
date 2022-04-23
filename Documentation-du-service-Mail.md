@@ -9,10 +9,45 @@ Ils sont organisés de la manière suivante :
 
        C'est à partir de ce fichier que l'on va créer la base de données qui contiendra le nom de domaine ainsi que les données des futurs utilisateurs telles que leur nom d'utilisateur et leur adresse mail
 
-     - le fichier
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+     - le fichier users.sql
+       
+       ......................................
+
+
+- Le service postfix, responsable de l'envoi des mails suivant le protocole SMTP. Il est composé des fichiers suivants : 
+     - main.cf
+
+     - master.cf
+
+     - virtual-domain.cf
+
+     - virtual-email2email.cf
+
+     - virtual-forwardings.cf
+
+     - virtual-users.cf
+
+- Le service dovecot, responsable de la récupération des mails suivant le protocole IMAP. Il est composé des fichiers suivants : 
+     - conf.d
+
+     - dovecot-sql.conf.ext
+
+     - dovecot.conf
+
+- Le répertoire dkim-dmarc, responsable de l'ajout d'une signature cryptographique pour tous les courriers sortant (dkim) ainsi que de l'annonce des
+ 
+mécanismes utilisés pour l'authentification (dmarc). Il contient 4 fichiers : 
+
+     - KeyTable
+
+     - SigningTable
+
+     - TrustedHosts
+
+     - opendkim.conf
+
+- Le répertoire spamassassin, qui va permettre de filtrer le trafic des mails. On y retrouve les fichiers suivants : 
+
 
 # Maintenance
 
