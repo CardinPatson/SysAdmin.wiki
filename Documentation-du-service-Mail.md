@@ -7,7 +7,7 @@ Ils sont organisés de la manière suivante :
 - La DB qui contient : 
      - le fichier db.sql
 
-c'est un script qui contient
+       C'est à partir de ce fichier que l'on va créer la base de données qui contiendra le nom de domaine ainsi que les données des futurs utilisateurs telles que leur nom d'utilisateur et leur adresse mail
 
      - le fichier
 - Le service principal est configuré dans le fichier yyy.cfg
