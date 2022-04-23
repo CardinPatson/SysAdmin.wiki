@@ -52,25 +52,19 @@ Ils sont organisés de la manière suivante :
 
 ## Mise à jour des services
 
-- postfix
-
-Pour mettre à jour postfix, il faut exécuter les commandes suivantes : 
+- Pour mettre à jour postfix, il faut exécuter les commandes suivantes :
 
 > $ sudo apt update                                   # mise à jour du package index
 
 > $ sudo apt install -y postfix postfix-mysql         # mise à jour du package postfix-mysql
 
-- dovecot
-
-Pour mettre à jour dovecot, il faut exécuter les commandes suivantes :
+- Pour mettre à jour dovecot, il faut exécuter les commandes suivantes :
 
 > $ sudo apt update                                                  # mise à jour du package index
 
 > $ sudo apt install -y dovecot-core dovecot-imapd dovecot-mysql     # mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
 
-- base de données
-
-Pour mettre à jour la base de données, il faut exécuter les commandes suivantes : 
+- Pour mettre à jour la base de données, il faut exécuter les commandes suivantes : 
 
 > $ sudo apt update                                                  # mise à jour du package index
 
@@ -101,11 +95,11 @@ En fonction des différents services, on peut utiliser les commandes suivantes :
 
 * Vérifier le status
 
-> service <nameservice> status
+> service _nameservice_ status
 
 * Vérifier si le sous-domaine existe
 
-> dig smtp.m1-3.ephec-ti.be  (__pour posfix__)
+> dig smtp.m1-3.ephec-ti.be  (__pour postfix__)
 
 > dig imap.m1-3.ephec-ti.be  (__pour dovecot__)
 
@@ -119,7 +113,7 @@ En fonction des différents services, on peut utiliser les commandes suivantes :
 
 > dovecot -n __(si modifications par rapport aux valeurs par défaut)__
 
-* Vérifier la liste d'attente
+* Vérifier la liste d'attente de postfix
 
 > #mailq
 
