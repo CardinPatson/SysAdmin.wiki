@@ -4,7 +4,9 @@ Les fichiers de configuration du service mail se trouvent [ici](https://github.c
 
 Ils sont organisés de la manière suivante : 
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
+- La DB qui contient : 
+     - le fichier db.sql
+     - le fichier
 - Le service principal est configuré dans le fichier yyy.cfg
 - ... 
 - ... 
