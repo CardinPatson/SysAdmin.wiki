@@ -6,7 +6,9 @@ Ils sont organisés de la manière suivante :
 
 - La DB qui contient : 
      - le fichier db.sql
+
 c'est un script qui contient
+
      - le fichier
 - Le service principal est configuré dans le fichier yyy.cfg
 - ... 
