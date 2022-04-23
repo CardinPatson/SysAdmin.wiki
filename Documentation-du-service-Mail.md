@@ -71,7 +71,6 @@ Ils sont organisés de la manière suivante :
 > $ sudo apt install mysql-server                                    # mise à jour du package mysql-server
 
 
-<Liste des commandes avec explication de chaque étape>
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
