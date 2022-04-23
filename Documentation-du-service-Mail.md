@@ -1,6 +1,6 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service mail se trouvent (ici)[. 
+Les fichiers de configuration du service mail se trouvent (ici)[https://github.com/CardinPatson/SysAdmin/tree/master/mail]. 
 
 Ils sont organisés de la manière suivante : 
 
