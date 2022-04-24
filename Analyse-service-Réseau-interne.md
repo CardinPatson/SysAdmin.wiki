@@ -91,14 +91,23 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 ## Sources
 
 https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
+
 https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
+
 https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
+
 https://www.nlnetlabs.nl/projects/unbound/about/
+
 https://doc.ubuntu-fr.org/unbound
+
 https://doc.ubuntu-fr.org/pdns
+
 https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux
+
 https://knot.readthedocs.io/en/latest/introduction.html#what-is-knot-dns
+
 https://cr.yp.to/djbdns.html
+
 https://simpledns.plus/
 
 
