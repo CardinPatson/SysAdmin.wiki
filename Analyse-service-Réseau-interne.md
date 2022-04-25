@@ -11,8 +11,9 @@ Afin de réaliser ces objectifs, il faut
 
 * Mettre en place un SOA interne, responsable de la zone interne M1-3.ephec-ti.be
 * Mettre en place un resolver, responsable des requêtes des employés
+* Mettre en place un ERP, responsable de la gestion intégrée de l'entreprise
 
-Ces 2 serveurs seront placés en zone sécurisée et n'ont pas accès à internet pour des raisons de sécurité. 
+Ces 3 serveurs seront placés en zone sécurisée et n'ont pas accès à internet pour des raisons de sécurité. 
 Les requêtes des employés vers internet seront gérées par un forwarder placé en zone DMZ.  
 
 # Identification et comparaison des solutions possibles
@@ -51,7 +52,7 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 | dnsmasq       |  Oui   | Oui    | Non  |  Oui | Oui | non renseigné | Gratuit | Oui  | Support faisant autorité limité  |
 
 
-(1) Le DNSSEC ( Domain Name System Security Extensions ) sont une suite de spécifications d'extension de l' Internet Engineering Task Force (IETF) pour sécuriser les données échangées dans le système DNS dans les réseaux de protocole Internet (IP). Le protocole fournit une authentification cryptographique des données, un déni d'existence authentifié et l'intégrité des données, mais pas la disponibilité ou la confidentialité. 
+(1) Le DNSSEC ( Domain Name System Security Extensions ) est une suite de spécifications d'extension de l' Internet Engineering Task Force (IETF) pour sécuriser les données échangées dans le système DNS dans les réseaux de protocole Internet (IP). Le protocole fournit une authentification cryptographique des données, un déni d'existence authentifié et l'intégrité des données, mais pas la disponibilité ou la confidentialité. 
 
 (2) DoH : Le **DNS sur HTTPS** est un protocole permettant d'effectuer une résolution DNS à distance via le protocole HTTPS . Un objectif de la méthode est d'augmenter la confidentialité et la sécurité des utilisateurs en empêchant l'écoute clandestine et la manipulation des données DNS par des attaques man-in-the-middle en utilisant le protocole HTTPS pour crypter les données entre le client DoH et le résolveur DNS .
 
