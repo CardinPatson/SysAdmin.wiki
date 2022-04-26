@@ -26,9 +26,8 @@ La sécrétaire qui doit avoir un poste qui sera joignable sur l'adresse contact
 | Solution |Prix|Taille	|  Backup 	|   Autre	|
 |---       |---	|---	|---	|---	|
 | VoIP     |   	|   	|   	|   	|
-| B  	   |   	|   	|   	|   	|
-| C  	   |   	|   	|   	|   	|
-| D  	   |   	|   	|   	|   	|
+| Téléphonie classique  	   |   	|   	|   	|   	|
+
 
 
 ## Choix, descriptif précis et justification de la solution
