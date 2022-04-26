@@ -85,7 +85,7 @@ Ils sont organisés de la manière suivante :
 `service mysql start`
 
 3. Dans le fichier user.sql dans le dossier /home, insérer un nouvel utilisateur
-```
+```sql
 INSERT INTO 'mailbox'.'users'
 ('id', 'username', 'password' , 'domain',  'foldermail')
 VALUES
