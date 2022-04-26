@@ -52,29 +52,27 @@ Ils sont organisés de la manière suivante :
 
 ## Mise à jour des services
 
-- Dans un premier temps, mise à jour du conteneur : 
+1. Dans un premier temps, mise à jour du conteneur : 
 
-> $ sudo apt update                                                  
+`$ sudo apt update`                                                  
 
-- Pour mettre à jour postfix, il faut exécuter les commandes suivantes : 
+2. Pour mettre à jour postfix, il faut exécuter les commandes suivantes : 
  
-mise à jour du package postfix-mysql
+* mise à jour du package postfix-mysql
 
-> $ sudo apt update -y postfix postfix-mysql         
+`$ sudo apt update -y postfix postfix-mysql`        
 
-- Pour mettre à jour dovecot, il faut exécuter les commandes suivantes : 
+3. Pour mettre à jour dovecot, il faut exécuter les commandes suivantes : 
 
-mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
+* mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
 
-> $ sudo apt update -y dovecot-core dovecot-imapd dovecot-mysql     
+`$ sudo apt update -y dovecot-core dovecot-imapd dovecot-mysql`     
 
-- Pour mettre à jour la base de données, il faut exécuter les commandes suivantes :
+4. Pour mettre à jour la base de données, il faut exécuter les commandes suivantes :
 
-mise à jour du package mariadb-server 
+* mise à jour du package mariadb-server 
 
-> $ sudo apt update mariadb-server                                    
-
-
+`$ sudo apt update mariadb-server`                                   
 
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
@@ -119,34 +117,37 @@ En fonction des différents services, on peut utiliser les commandes suivantes :
 
 * Vérifier le status
 
-> service _nameservice_ status
+`service _nameservice_ status`
 
-* Vérifier si le sous-domaine existe
+* Vérifier si le sous-domaine existe : 
 
-> dig smtp.m1-3.ephec-ti.be  (__pour postfix__)
+`dig smtp.m1-3.ephec-ti.be`
 
-> dig imap.m1-3.ephec-ti.be  (__pour dovecot__)
+`dig mail.m1-3.ephec-ti.be`
 
-* Vérifier les connexions SMTP (port 25)
+* Vérifier les connexions SMTP (port 25):
+`docker exec -it <nom du conteneur> /bin/bash
 
-> netstat -ant | grep 25
+`netstat -ant | grep 25`
 
-* Vérifier les options de configuration de Dovecot
+* Vérifier les options de configuration de Dovecot: 
+`docker exec -it <nom du conteneur> /bin/bash`
 
-> dovecot -a
+`dovecot -a`
 
-> dovecot -n __(si modifications par rapport aux valeurs par défaut)__
+`dovecot -n`
 
-* Vérifier la liste d'attente de postfix
+* Vérifier la liste d'attente de postfix: 
+`docker exec -it <nom du conteneur> /bin/bash`
 
-> #mailq
+`#mailq`
 
 ## Erreurs fréquentes
 
 ##### La connexion Internet limite certains ports
 ##### Le firewall bloque le service mail
 ##### L'authentification pour l'envoi est désactivée
-##### 
+ 
 
 
 
