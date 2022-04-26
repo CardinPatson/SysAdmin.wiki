@@ -54,21 +54,33 @@ Ils sont organisés de la manière suivante :
 
 - Pour mettre à jour postfix, il faut exécuter les commandes suivantes :
 
-> $ sudo apt update                                   # mise à jour du package index
+> $ sudo apt update                                   
 
-> $ sudo apt install -y postfix postfix-mysql         # mise à jour du package postfix-mysql
+mise à jour du package index
+
+> $ sudo apt update -y postfix postfix-mysql         
+
+mise à jour du package postfix-mysql
 
 - Pour mettre à jour dovecot, il faut exécuter les commandes suivantes :
 
-> $ sudo apt update                                                  # mise à jour du package index
+> $ sudo apt update                                                  
 
-> $ sudo apt install -y dovecot-core dovecot-imapd dovecot-mysql     # mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
+mise à jour du package index
+
+> $ sudo apt update -y dovecot-core dovecot-imapd dovecot-mysql     
+
+mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
 
 - Pour mettre à jour la base de données, il faut exécuter les commandes suivantes : 
 
-> $ sudo apt update                                                  # mise à jour du package index
+> $ sudo apt update                                                  
 
-> $ sudo apt install mysql-server                                    # mise à jour du package mysql-server
+mise à jour du conteneur
+
+> $ sudo apt update mysql-server                                    
+
+mise à jour du package mysql-server
 
 
 
