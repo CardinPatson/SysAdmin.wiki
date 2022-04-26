@@ -78,16 +78,36 @@ mise à jour du package mariadb-server
 
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
+1. Se connecter au conteneur
 
-<Liste des commandes avec explication de chaque étape>
+`docker start <nom_conteneur>`
 
+2. Démarrer le service mysql
+
+`service mysql start`
+
+3. Dans le fichier user.sql dans le dossier /home, insérer un nouvel utilisateur
+```sql
+INSERT INTO 'mailbox'.'users'
+('id', 'username', 'password' , 'domain',  'foldermail')
+VALUES
+('3', 'exemple@m1-3.ephec-ti.be',ENCRYPT('value ', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16))),'m1-3.ephec-ti.be',   'm1-3.ephec-ti.be/exemple/');
+``` 
 ## Procédure en cas de départ d'un employé
 
-<Liste des commandes avec explication de chaque étape>
+1. Se connecter au conteneur
 
-## Procédure en cas d'ajout d'une nouvelle page web
+`docker start <nom_conteneur>`
 
-<Liste des commandes avec explication de chaque étape>
+2. Démarrer le service mysql
+
+`service mysql start`
+
+3. Dans le fichier user.sql dans le dossier /home, supprimer l'utilisateur
+```
+DELETE FROM 'mailbox'.'users'
+WHERE username=exemple@m1-3.ephec-ti.be
+```
 
 # Troubleshooting
 
