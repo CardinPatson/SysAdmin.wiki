@@ -126,11 +126,13 @@ En fonction des différents services, on peut utiliser les commandes suivantes :
 `dig mail.m1-3.ephec-ti.be`
 
 * Vérifier les connexions SMTP (port 25):
+
 `docker exec -it <nom du conteneur> /bin/bash
 
 `netstat -ant | grep 25`
 
 * Vérifier les options de configuration de Dovecot: 
+
 `docker exec -it <nom du conteneur> /bin/bash`
 
 `dovecot -a`
