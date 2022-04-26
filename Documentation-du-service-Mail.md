@@ -11,7 +11,7 @@ Ils sont organisés de la manière suivante :
 
      - le fichier users.sql
        
-       ......................................
+       Ce fichier permet d'insérer des adresses mails dans la base de données
 
 
 - Le service postfix, responsable de l'envoi des mails suivant le protocole SMTP. Il est composé des fichiers suivants : 
@@ -52,35 +52,25 @@ Ils sont organisés de la manière suivante :
 
 ## Mise à jour des services
 
-- Pour mettre à jour postfix, il faut exécuter les commandes suivantes :
+- Dans un premier temps, mise à jour du conteneur : 
 
-> $ sudo apt update                                   
+> $ sudo apt update                                                  
 
-mise à jour du package index
+- Pour mettre à jour postfix, il faut exécuter les commandes suivantes : 
+* mise à jour du package postfix-mysql
 
 > $ sudo apt update -y postfix postfix-mysql         
 
-mise à jour du package postfix-mysql
-
 - Pour mettre à jour dovecot, il faut exécuter les commandes suivantes :
-
-> $ sudo apt update                                                  
-
-mise à jour du package index
+* mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
 
 > $ sudo apt update -y dovecot-core dovecot-imapd dovecot-mysql     
 
-mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
+- Pour mettre à jour la base de données, il faut exécuter les commandes suivantes :
+* mise à jour du package mariadb-server 
 
-- Pour mettre à jour la base de données, il faut exécuter les commandes suivantes : 
+> $ sudo apt update mariadb-server                                    
 
-> $ sudo apt update                                                  
-
-mise à jour du conteneur
-
-> $ sudo apt update mysql-server                                    
-
-mise à jour du package mysql-server
 
 
 
