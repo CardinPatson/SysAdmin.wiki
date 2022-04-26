@@ -2,28 +2,33 @@
 
 Traduction du CdC en besoins techniques.  
 
+Le client souhaite que l'entreprise soit accessible depuis internet via VoIP sur l'adresse de contact contact@woodytoys.be. qui doit être redirigé vers la secrétaire.
 
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+Pour ce qui est des postes téléphoniques on a:
+
+Les employés(ouvriers) qui doivent communiquer entre eux uniquement à l'intérieur de l'entreprise donc il faudra un poste dans le hangar afin de joindre les autres départements.
+
+Les commerciaux doivent avoir la possibilité de communiquer depuis l'extérieur et disposer d'une boîte vocale donc il leur faudra un poste qui leur permettent de joindre l'intérieur et l'extérieur à l'éxception du directeur 
+
+Le directeur peut joindre tous les autres postes internes ainsi que l'extérieur et seul la sécrétaire peut joindre son numéro
+
+La sécrétaire qui doit avoir un poste qui sera joignable sur l'adresse contact@woodytoys.be afin de joindre tous le monde l'intérieur comme l'extérieur ainsi que le directeur
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
 
 ## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+
 
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+| Solution |Prix|Taille	|  Backup 	|   Autre	|
+|---       |---	|---	|---	|---	|
+| VoIP     |   	|   	|   	|   	|
+| B  	   |   	|   	|   	|   	|
+| C  	   |   	|   	|   	|   	|
+| D  	   |   	|   	|   	|   	|
 
 
 ## Choix, descriptif précis et justification de la solution
