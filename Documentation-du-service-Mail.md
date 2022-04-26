@@ -57,17 +57,20 @@ Ils sont organisés de la manière suivante :
 > $ sudo apt update                                                  
 
 - Pour mettre à jour postfix, il faut exécuter les commandes suivantes : 
-* mise à jour du package postfix-mysql
+ 
+mise à jour du package postfix-mysql
 
 > $ sudo apt update -y postfix postfix-mysql         
 
-- Pour mettre à jour dovecot, il faut exécuter les commandes suivantes :
-* mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
+- Pour mettre à jour dovecot, il faut exécuter les commandes suivantes : 
+
+mise à jour des packages : dovecot, iMAP daemon et dovecot-mysql
 
 > $ sudo apt update -y dovecot-core dovecot-imapd dovecot-mysql     
 
 - Pour mettre à jour la base de données, il faut exécuter les commandes suivantes :
-* mise à jour du package mariadb-server 
+
+mise à jour du package mariadb-server 
 
 > $ sudo apt update mariadb-server                                    
 
