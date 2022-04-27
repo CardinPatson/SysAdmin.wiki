@@ -2,17 +2,21 @@
 
 Traduction du CdC en besoins techniques.  
 
-Le client souhaite que l'entreprise soit accessible depuis internet via VoIP sur l'adresse de contact contact@woodytoys.be. qui doit être redirigé vers la secrétaire.
+Le client souhaite que l'entreprise soit accessible depuis internet via VoIP sur l'adresse de contact contact@woodytoys.be. qui doit être redirigé vers le poste de la secrétaire.
 
 Pour ce qui est des postes téléphoniques on a:
 
-Les employés(ouvriers) qui doivent communiquer entre eux uniquement à l'intérieur de l'entreprise donc il faudra un poste dans le hangar afin de joindre les autres départements.
+Les ouvriers qui doivent communiquer entre eux uniquement à l'intérieur de l'entreprise donc il faudra un poste dans le hangar et dans l'atelier afin de joindre les autres départements.
 
-Les commerciaux doivent avoir la possibilité de communiquer depuis l'extérieur et disposer d'une boîte vocale donc il leur faudra un poste qui leur permettent de joindre l'intérieur et l'extérieur à l'éxception du directeur 
+Les commerciaux qui doivent avoir la possibilité de communiquer depuis l'extérieur donc il leur faut un poste qui leur permettent de joindre l'extérieur et l'intérieur à l'exception du directeur, ils ont également un smartphone pour leur déplacement
 
-Le directeur peut joindre tous les autres postes internes ainsi que l'extérieur et seul la sécrétaire peut joindre son numéro
+Le service comptable, réparti dans deux bureaux,  qui possède un numéro unique mais également un numéro spécifique par bureau. Ils doivent pouvoir joindre l'extérieur ainsi que l'intérieur sauf le directeur
 
-La sécrétaire qui doit avoir un poste qui sera joignable sur l'adresse contact@woodytoys.be afin de joindre tous le monde l'intérieur comme l'extérieur ainsi que le directeur
+La secrétaire qui doit avoir un poste qui sera joignable sur l'adresse contact@woodytoys.be et doit pouvoir joindre tous le monde à l'intérieur comme à l'extérieur ainsi que le directeur
+
+Le directeur peut joindre tous les autres postes internes ainsi que l'extérieur et seul la secrétaire peut joindre son numéro
+
+
 
 # Identification et comparaison des solutions possibles
 
