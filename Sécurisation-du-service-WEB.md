@@ -27,12 +27,13 @@ fonctionne comme un antivirus et un antimalware.
  
 `./configure --without-module1 --without-module2 --without-module3`
 
-
 Cela minimise le risques d'attaques potentielles en limitant les opérations autorisées.
 
 ### Désactiver les server_token nginx
 
-server_tokens off (à préciser dans le fichier /etc/nginx/nginx.conf)
+`server_tokens off`
+
+(à préciser dans le fichier /etc/nginx/nginx.conf)
 
 ### Contrôler les ressources et les limites
 
