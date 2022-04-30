@@ -125,7 +125,7 @@ Par défaut, la directive server_tokens affiche le numéro de version de Nginx. 
 
 `client_header_buffer_size 1k;`
 
-*On spécifie la taille maximale acceptée pour une requête client.
+* On spécifie la taille maximale acceptée pour une requête client.
 
 `client_max_body_size 1k;`
 
