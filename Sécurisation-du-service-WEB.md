@@ -113,25 +113,24 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
 
 Par défaut, la directive server_tokens affiche le numéro de version de Nginx. C'est directement visible dans les pages d'erreur mais aussi dans les réponses HTTP, dans le header Server.
 
-```
-server {
- ...
- server_tokens off;
- ...
-``` 
+`server_tokens off;` 
 
 ### Définition des limites de la taille de la mémoire tampon afin de contrôler et limiter les ressources
 
-On spécfie la taille du tampon du corps de la requête du client (valeur par défaut : 8k ou 16k).
+On spécifie la taille du tampon du corps de la requête du client (valeur par défaut : 8k ou 16k).
+
 `client_body_buffer_size 1K;`
 
 On spécifie la taille du tampon de l'en-tête de la requête du client.
+
 `client_header_buffer_size 1k;`
 
 On spécifie la taille maximale acceptée pour une requête client.
+
 `client_max_body_size 1k;`
 
 On spécifie le nombre et la taille maximum des tampons à utiliser pour lire les en-têtes des requêtes de clients de grande taille.
+
 `large_client_header_buffers 2 1k;`
 
 À éditer dans le fichier /etc/nginx/default.conf
