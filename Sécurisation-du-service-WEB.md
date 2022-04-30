@@ -10,7 +10,7 @@ Le serveur Web a accès à internet. Dès lors, il est exposé à toutes les men
 
 (Liste non-exhaustive)
  
-Sans oublier les erreurs de configuration typique.
+Sans oublier les erreurs de configuration typiques.
 
 ## Contre-mesures contrant les risques identifiés
 
@@ -84,8 +84,30 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
 À éditer dans /etc/ssh/sshd_config
 
 
-//* Choix des contre-mesures et justification.//
+## Choix des contre-mesures et justification.
 
+### Sécurisation du site du site www et du site b2b avec https
+
+```
+ location / {
+     limit_except GET HEAD { deny all; }
+     return 301 https://$host$request_uri;
+ }
+``` 
+### Désactivation des servers_tokens nginx
+
+```
+ server_tokens off;
+``` 
+
+### Définition des limites de la taille de la mémoire tampon
+
+```
+    client_body_buffer_size 1K;
+    client_header_buffer_size 1k;
+    client_max_body_size 1k;
+    large_client_header_buffers 2 1k;
+```
 
 ## Sources
 
@@ -102,6 +124,8 @@ https://en.wikipedia.org/wiki/SQL_injection
 https://www.oracle.com/fr/security/defacement-attaque-site.html
 
 https://fr.linux-console.net/?p=1196
+
+https://www.linuxtricks.fr/wiki/ssh-installer-et-configurer-un-serveur-ssh
 
 
 
