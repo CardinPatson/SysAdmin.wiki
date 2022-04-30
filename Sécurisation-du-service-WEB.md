@@ -7,9 +7,10 @@ Le serveur Web a accès à internet. Dès lors, il est exposé à toutes les men
  - Injection SQL
  - DNS poisoning
  - Falsification de requêtes intersites (CSRF)
+
 (Liste non-exhaustive)
  
-Il est également sensible aux erreurs de configuration typique.
+Sans oublier les erreurs de configuration typique.
 
 ## Contre-mesures contrant les risques identifiés
 
