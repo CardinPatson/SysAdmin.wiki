@@ -46,7 +46,7 @@ Authentification à deux facteurs, mots de passe complexes, date d'expiration, g
 
 ### Mettre à jour le serveur régulièrement
 
-Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles > fonctionnalités et améliorations de sécurité.
+Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité.
 
 ### Désactiver les ports inutilisés
 
