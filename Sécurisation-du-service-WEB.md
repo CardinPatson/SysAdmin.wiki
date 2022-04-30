@@ -33,7 +33,7 @@ Cela minimise le risques d'attaques potentielles en limitant les opérations aut
 
 `server_tokens off`
 
-À éditer dans le fichier /etc/nginx/nginx.conf
+À éditer dans le fichier /etc/nginx/default.conf
 
 ### Définir les limites de la taille de la mémoire tampon
 
@@ -43,7 +43,7 @@ Cela minimise le risques d'attaques potentielles en limitant les opérations aut
 
 `large_client_header_buffers` : spécifie le nombre et la taille maximum de tampons à utiliser pour les requêtes clients volumineux
 
-À éditer dans le fichier /etc/nginx/nginx.conf
+À éditer dans le fichier /etc/nginx/default.conf
 
 ### Etablir une politique de mot de passe
 
