@@ -24,6 +24,9 @@ De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web
 fonctionne comme un antivirus et un antimalware.
 
 ### Désactiver les modules nginx inutilisés
+´
+./configure --without-module1 --without-module2 --without-module3
+´
 
 Cela minimise le risques d'attaques potentielles en limitant les opérations autorisées.
 
