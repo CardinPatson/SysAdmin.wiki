@@ -33,7 +33,7 @@ Cela minimise le risques d'attaques potentielles en limitant les opérations aut
 
 `server_tokens off`
 
-(à préciser dans le fichier /etc/nginx/nginx.conf)
+À éditer dans le fichier /etc/nginx/nginx.conf
 
 ### Définir les limites de la taille de la mémoire tampon
 
@@ -43,7 +43,7 @@ Cela minimise le risques d'attaques potentielles en limitant les opérations aut
 
 `large_client_header_buffers` : spécifie le nombre et la taille maximum de tampons à utiliser pour les requêtes clients volumineux
 
-(à préciser dans le fichier /etc/nginx/nginx.conf)
+À éditer dans le fichier /etc/nginx/nginx.conf
 
 ### Etablir une politique de mot de passe
 
@@ -59,13 +59,13 @@ Cela minimise les risques d'attaques potentielles en réduisant les points d'acc
 
 ### Installer un logiciel d'analyse des logiciels malveillants
 
-Cela permet le filtrage, le masquage d'identité du serveur et la prévention des attaques par octet nul ainsi qu'une surveillance du trafic en temps >réel.
+Cela permet le filtrage, le masquage d'identité du serveur et la prévention des attaques par octet nul ainsi qu'une surveillance du trafic en temps réel.
 
 ### Sécuriser le serveur contre les attaques par force brute
 
 Installation de fail2ban
 
-sudo apt-get install fail2ban
+`sudo apt-get install fail2ban`
 
 Ce logiciel vérifie les fichiers log, détecte les comportements inhabituels et bloque l'adresse IP des utilisateurs suspects.
 
@@ -73,14 +73,15 @@ Ce logiciel vérifie les fichiers log, détecte les comportements inhabituels et
 
 Gixy est un outil open source qui permet de vérifier le serveur Web nginx pour les erreurs de configuration typiques.
 
-### Changer le port SSH
-
-En définissant un port différent (22 par défaut), on minimise le risque d'accès non désiré.
-
 ### Utiliser l'authentification par clé publique pour SSH
 
 Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus sécurisée.
 
+### Changer le port SSH
+
+En définissant un port différent (22 par défaut), on minimise le risque d'accès non désiré.
+
+À éditer dans /etc/ssh/sshd_config
 
 
 //* Choix des contre-mesures et justification.//
