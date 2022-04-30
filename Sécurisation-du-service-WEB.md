@@ -34,7 +34,9 @@ server_tokens off (à préciser dans le fichier /etc/nginx/nginx.conf)
 ### Contrôler les ressources et les limites
 
 client_body_buffer_size : spécifie la taille du tampon d'en-tête
+
 client_max_body_size : spécifie la taille de corps maximale acceptée
+
 large_client_header_buffers : spécifie le nombre et la taille maximum de tampons à utiliser pour les requêtes clients volumineux
 (à préciser dans le fichier /etc/nginx/nginx.conf)
 
@@ -57,7 +59,9 @@ Cela permet le filtrage, le masquage d'identité du serveur et la prévention de
 ### Sécuriser le serveur contre les attaques par force brute
 
 Installation de fail2ban
+
 sudo apt-get install fail2ban
+
 Ce logiciel vérifie les fichiers log, détecte les comportements inhabituels et bloque l'adresse IP des utilisateurs suspects.
 
 ### Vérifier la configuration
@@ -78,6 +82,7 @@ Une clé ssh comporte plus de bits qu'un mot de passe et est donc plus sécuris�
 
 
 ## Sources
+
 https://info.iweb.com/blog/understanding-distributed-denial-of-service-ddos-attacks
 
 https://info.iweb.com/blog/founders-reading-list-5-security-gaps-in-startups
