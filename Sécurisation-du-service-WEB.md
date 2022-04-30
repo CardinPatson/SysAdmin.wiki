@@ -114,6 +114,8 @@ ssl_protocols TLSv1.2  TLSv1.3 ;
  
 ### Désactivation des servers_tokens nginx
 
+Par défaut, la directive server_tokens affiche le numéro de version de Nginx. C'est directement visible dans les pages d'erreur mais aussi dans les réponses HTTP, dans le header Server.
+
 ```
 server {
  ...
@@ -121,29 +123,29 @@ server {
  ...
 ``` 
 
-Par défaut, la directive server_tokens affiche le numéro de version de Nginx. C'est directement visible dans les pages d'erreur mais aussi dans les réponses HTTP, dans le header Server.
-
 ### Définition des limites de la taille de la mémoire tampon afin de contrôler et limiter les ressources
 
+On spécfie la taille du tampon du corps de la requête du client (valeur par défaut : 8k ou 16k).
 ```
     client_body_buffer_size 1K;
 ```
-On spécfie la taille du tampon du corps de la requête du client (valeur par défaut : 8k ou 16k).
 
+On spécifie la taille du tampon de l'en-tête de la requête du client.
 ```
     client_header_buffer_size 1k;
-```
-On spécifie la taille du tampon de l'en-tête de la requête du client.
 
+```
+On spécifie la taille maximale acceptée pour une requête client.
 ```
     client_max_body_size 1k;
 ```
-On spécifie la taille maximale acceptée pour une requête client.
 
+On spécifie le nombre et la taille maximum des tampons à utiliser pour lire les en-têtes des requêtes de clients de grande taille.
 ```
     large_client_header_buffers 2 1k;
 ```
-On spécifie le nombre et la taille maximum des tampons à utiliser pour lire les en-têtes des requêtes de clients de grande taille.
+
+À éditer dans le fichier /etc/nginx/default.conf
 
 ## Sources
 
