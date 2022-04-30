@@ -6,6 +6,7 @@ Le serveur Web a accès à internet. Dès lors, il est exposé à toutes les men
  - Cross-Site Scripting (XSS)
  - Injection SQL
  - DNS poisoning
+ - BEAST
  - Falsification de requêtes intersites (CSRF)
 
 (Liste non-exhaustive)
@@ -22,6 +23,15 @@ Le protocole HTTPS utilise le protocole SSL/TLS pour le cryptage et l'authentifi
 
 De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il
 fonctionne comme un antivirus et un antimalware.
+
+### Configurer le SSL/TLS
+
+```
+ssl_protocols TLSv1.2 TLSv1.3;
+```
+La configuration par défaut de ngnix permet d'utiliser les anciennes versions non sécurisées du protocole TLS. Pour éviter des attaques telles que BEAST, il est recommandé de modifier la configuration afin de ne prendre en charge que les versions plus récentes et sécurisées.
+
+À éditer dans le fichier /etc/nginx/default.conf
 
 ### Désactiver les modules nginx inutilisés
  
@@ -94,6 +104,14 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
      return 301 https://$host$request_uri;
  }
 ``` 
+### Configuration du SSl afin de ne prendre en charge que les versions plus récentes et sécurisées.
+
+```
+ssl_protocols TLSv1.2  TLSv1.3 ;
+```
+
+À éditer dans le fichier /etc/nginx/default.conf
+ 
 ### Désactivation des servers_tokens nginx
 
 ```
@@ -144,6 +162,8 @@ https://www.oracle.com/fr/security/defacement-attaque-site.html
 https://fr.linux-console.net/?p=1196
 
 https://www.linuxtricks.fr/wiki/ssh-installer-et-configurer-un-serveur-ssh
+
+https://blog.jbriault.fr/security-nginx/
 
 
 
