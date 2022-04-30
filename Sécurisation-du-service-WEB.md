@@ -35,13 +35,14 @@ Cela minimise le risques d'attaques potentielles en limitant les opérations aut
 
 (à préciser dans le fichier /etc/nginx/nginx.conf)
 
-### Contrôler les ressources et les limites
+### Définir les limites de la taille de la mémoire tampon
 
-client_body_buffer_size : spécifie la taille du tampon d'en-tête
+`client_body_buffer_size` : spécifie la taille du tampon d'en-tête
 
-client_max_body_size : spécifie la taille de corps maximale acceptée
+`client_max_body_size` : spécifie la taille de corps maximale acceptée
 
-large_client_header_buffers : spécifie le nombre et la taille maximum de tampons à utiliser pour les requêtes clients volumineux
+`large_client_header_buffers` : spécifie le nombre et la taille maximum de tampons à utiliser pour les requêtes clients volumineux
+
 (à préciser dans le fichier /etc/nginx/nginx.conf)
 
 ### Etablir une politique de mot de passe
@@ -98,6 +99,8 @@ https://en.wikipedia.org/wiki/DNS_hijacking
 https://en.wikipedia.org/wiki/SQL_injection
 
 https://www.oracle.com/fr/security/defacement-attaque-site.html
+
+https://fr.linux-console.net/?p=1196
 
 
 
