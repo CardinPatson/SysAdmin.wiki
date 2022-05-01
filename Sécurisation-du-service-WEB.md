@@ -95,15 +95,13 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
 
 ## Choix des contre-mesures et justification.
 
-### Sécurisation du site du site www et du site b2b avec https
-
+### Sécurisation du site du site www et du site b2b en mettant en place https
+Pour configurer un serveur https, le paramètre SSL doit être activé sur le port 443 et les emplacements du certificat du serveur et des fichiers de clé privée doivent être spécifiés
 ```
- location / {
-     limit_except GET HEAD { deny all; }
-     return 301 https://$host$request_uri;
- }
-``` 
-### Configuration du SSl afin de ne prendre en charge que les versions plus récentes et sécurisées.
+     ssl_certificate /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/fullchain.pem;
+     ssl_certificate_key /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/privkey.pem;
+```
+### Configuration du SSL afin de ne prendre en charge que les versions plus récentes et sécurisées.
 
 `ssl_protocols TLSv1.2  TLSv1.3 ;`
 
