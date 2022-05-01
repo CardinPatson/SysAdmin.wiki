@@ -72,11 +72,7 @@ Cela permet le filtrage, le masquage d'identité du serveur et la prévention de
 
 ### Sécuriser le serveur contre les attaques par force brute
 
-Installation de fail2ban
-
-`sudo apt-get install fail2ban`
-
-Ce logiciel vérifie les fichiers log, détecte les comportements inhabituels et bloque l'adresse IP des utilisateurs suspects.
+Un logiciel comme fail2ban analyse les logs à la recherche de tentatives répétées de connexions afin de bannir l'adresse ip de la source responsable de ces tentatives.
 
 ### Vérifier la configuration
 
@@ -98,6 +94,10 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
 ### Sécurisation du site du site www et du site b2b en mettant en place https
 Pour configurer un serveur https, le paramètre SSL doit être activé sur le port 443 et les emplacements du certificat du serveur et des fichiers de clé privée doivent être spécifiés
 ```
+     listen       443 ssl http2;
+     server_name  wwww.m1-3.ephec-ti.be m1-3.ephec-ti.be;
+```
+```
      ssl_certificate /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/fullchain.pem;
      ssl_certificate_key /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/privkey.pem;
 ```
@@ -112,6 +112,14 @@ Pour configurer un serveur https, le paramètre SSL doit être activé sur le po
 Par défaut, la directive server_tokens affiche le numéro de version de Nginx. C'est directement visible dans les pages d'erreur mais aussi dans les réponses HTTP, dans le header Server.
 
 `server_tokens off;` 
+
+### Sécurisation du serveur contre les attaques par force brute
+
+Installation de fail2ban
+
+`sudo apt-get install fail2ban`
+
+Ce logiciel vérifie les fichiers log, détecte les comportements inhabituels et bloque l'adresse IP des utilisateurs suspects.
 
 ### Définition des limites de la taille de la mémoire tampon afin de contrôler et limiter les ressources
 
