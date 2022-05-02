@@ -1,39 +1,68 @@
 # Besoins techniques
 
-L'entreprise WoodyToys comporte un atelier où sont fabriqués les jouets, un hangar de
-stockage d’où partent les produits vers les revendeurs, le bureau du directeur
-et les bureaux où travaillent les employés parmi lesquels on retrouve des comptables,
-des commerciaux et une secrétaire, principaux utilisateurs des services internes.
-L'entreprise souhaite être autonome pour la résolution de noms.
-Les employés doivent pouvoir communiquer au sein de l'entreprise grâce aux services internes mais ont également un accès à internet.
+L'entreprise WoodyToys comporte plusieurs postes : 
+- un atelier où sont fabriqués les jouets
+- un hangar de stockage d’où partent les produits vers les revendeurs
+- le bureau du directeur
+- le bureau des comptables
+- le bureau des commerciaux
+- le bureau de la secrétaire
 
-Afin de réaliser ces objectifs, il faut
+Tous ces postes doivent être accessibles en interne mais doivent également pouvoir accéder à Internet.
+
+Les répertoires de travail personnels des employés doivent être aisément accessibles ainsi que les répertoires partagés pour les différents départements. Il faut également un répertoire commun à toute l'entreprise. Tous les fichiers ne sont accessibles qu'au sein de l'entreprise et bien entendu, sécurisés de manière adéquate.
+
+L'entreprise souhaite être autonome pour la résolution de noms.
+
+Un contrôle du trafic Web généré par les employés est souhaitable.
+
+Pour ce faire, il faudra donc
 
 * Mettre en place un SOA interne, responsable de la zone interne M1-3.ephec-ti.be
 * Mettre en place un resolver, responsable des requêtes des employés
-* Mettre en place un ERP, responsable de la gestion intégrée de l'entreprise
+* Mettre en place un serveur de fichiers partagés
 
 Ces 3 serveurs seront placés en zone sécurisée et n'ont pas accès à internet pour des raisons de sécurité. 
-Les requêtes des employés vers internet seront gérées par un forwarder placé en zone DMZ.  
+Les requêtes des employés vers internet seront gérées par un forwarder placé en zone DMZ. 
+
+# Qu'est-ce qu'un serveur de fichiers?
+
+Un serveur de fichiers consiste à permettre à plusieurs utilisateurs d'accéder aux fichiers qui y sont stockés et de disposer d'un espace de stockage libre pour y déposer des fichiers. Il permet également la sauvegarde de ces fichiers
+
+# Quels sont les avantages d'un serveur de fichiers? 
+
+- une organisation simple de l’ensemble du stock de fichiers,
+- une visibilité accrue,
+- un partage simple des fichiers,
+- une collaboration sans conflits entre les versions,
+- une décharge de l’ordinateur client (un espace de stockage quasiment illimité),
+- un accès à distance possible via WebDAV, (S)FTP ou SCP,
+- la main sur la protection et la sécurité des données. 
 
 # Identification et comparaison des solutions possibles
 
-## Descriptif des solutions possibles
+## Descriptif des solutions possibles pour le résolver et le SOA interne
 
 #### Bind9 
 C'est le serveur le plus largement déployé. Il s'agit d'un produit logiciel gratuit, distribué avec la plupart des plateformes Unix et Linux. Son composant le plus important, nommé named, remplit les deux principaux rôles de serveur DNS, agissant en tant que serveur de noms faisant autorité pour les zones DNS et en tant que résolveur récursif dans le réseau.
 BIND9 est une réécriture complète de BIND avec une prise en charge complète de DNSSEC en plus d'autres fonctionnalités et améliorations. 
+
 #### Unbound  
 Unbound est un serveur DNS récursif et de mise en cache conçu pour des performances élevées. Il a été publié le 20 mai 2008 (version 1.0.0) en tant que logiciel libre sous licence BSD par NLnet Labs. Unbound a supplanté le Berkeley Internet Name Daemon ( BIND ) en tant que serveur de noms par défaut du système de base dans FreeBSD et OpenBSD , où il est perçu comme plus petit, plus moderne et plus sécurisé pour la plupart des applications.
+
 #### PowerDNS  
 PowerDNS est un programme de serveur DNS , écrit en C++ et sous licence GPL . Il fonctionne sur la plupart des dérivés d' Unix . PowerDNS propose un grand nombre de backends différents allant des simples fichiers de zone de style BIND aux bases de données relationnelles et aux algorithmes d'équilibrage de charge / basculement . Un récurseur DNS est fourni en tant que programme séparé.
+
 #### Simple DNS Plus 
 Simple DNS Plus est un produit de serveur DNS commercial qui s'exécute sous Microsoft Windows en mettant l'accent sur une interface graphique simple à utiliser. La maintenance du logiciel semble s'être relâchée ces dernières années.
+
 #### Knot DNS  
 Knot DNS est un serveur DNS faisant autorité et un logiciel libre de CZ.NIC. Knot DNS vise à être un serveur DNS rapide et résilient utilisable pour les services d'infrastructure (racine et TLD) et d'hébergement DNS. Knot DNS prend en charge la signature DNSSEC et héberge entre autres la zone racine (serveurs de noms racine B, K et L), plusieurs domaines de premier niveau.
+
 #### djbdn  
 Le progiciel djbdns a été créé par Daniel J. Bernstein en réponse à ses frustrations face aux failles de sécurité répétées dans le logiciel DNS BIND largement utilisé. En 2004 , le composant tinydns de djbdns était le deuxième serveur DNS le plus populaire en termes de nombre de domaines pour lesquels il était le serveur faisant autorité, et le troisième en termes de nombre d'hôtes DNS qui l'exécutaient.
 Bien que djbdns ne prenne pas directement en charge DNSSEC , il existe des correctifs tiers pour ajouter la prise en charge de DNSSEC au composant tinydns faisant uniquement autorité de djbdns.
+
 #### dnsmasq  
 dnsmasq est un logiciel gratuit fournissant la mise en cache du système de noms de domaine (DNS) , un serveur DHCP ( Dynamic Host Configuration Protocol ) , des fonctionnalités d'annonce de routeur et de démarrage réseau, destiné aux petits réseaux informatiques.
 dnsmasq a de faibles exigences en matière de ressources système, peut fonctionner sur Linux , BSD , Android et macOS , et est inclus dans la plupart des distributions Linux . Par conséquent, il est présent dans de nombreux routeurs domestiques et certains gadgets de l'IoT et est inclus dans Android. 
@@ -58,7 +87,7 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 
 ## Solution choisie et justification
 
-Bind9 bénéficie de plusieurs avantages importants, qui en font de loin le serveur DNS le plus populaire sur Internet.
+Bind9 bénéficie de plusieurs avantages importants, qui en font de loin le serveur DNS le plus populaire sur Internet. Il bénéficie dès lors d'une documentation très fournie ce qui est loin d'être négligeable dans notre cas.
 
 * Sa large utilisation vient du fait que Bind est une norme de facto pour le DNS dans les systèmes Linux et est activement pris en charge par une grande communauté open source.
 * Bind est utilisé dans des millions de serveurs DNS de production et est connu pour son fonctionnement stable et prévisible.
@@ -71,6 +100,19 @@ BIND fournit également des outils qui aident à gérer un système DNS, notamme
 * host - convertit les noms d'hôtes en adresses IP.
 * nslookup - interroge les serveurs DNS pour obtenir des informations sur les hôtes et les domaines.
 * Remote Name Daemon Control (rndc) - permet aux administrateurs de contrôler toutes les opérations du serveur de noms via un canal crypté.
+
+## Descriptif des solutions possibles pour le serveur de fichiers partagés
+
+# SMB
+Le protocole SMB (Server Message Bloc)
+
+# NFS
+Le protocole NFS (Network File System)
+
+# SAMBA
+Suite de logiciels gratuits permettant l’implantation du protocole SMB dans les systèmes d’exploitation Linux et Unix.
+
+## Comparatif
 
 ## Eléments de configuration
 
@@ -110,6 +152,10 @@ https://knot.readthedocs.io/en/latest/introduction.html#what-is-knot-dns
 https://cr.yp.to/djbdns.html
 
 https://simpledns.plus/
+
+https://www.ionos.fr/digitalguide/serveur/know-how/fileserver/
+
+https://www.ionos.fr/digitalguide/serveur/configuration/samba-server-une-plateforme-dinteroperabilite/
 
 
 
