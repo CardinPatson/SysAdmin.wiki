@@ -55,6 +55,16 @@ Interface utilisateur graphique open source basé sur le web qui gère Astérisq
 
 [source](https://en.wikipedia.org/wiki/Comparison_of_VoIP_software)
 
+### Plan d'adressage
+
+| Solution |Systeme d'exploitation|Encryption	|  Marché cible 	|   Caractéristique	|
+|---       |---	|---	|---	|---	|
+| 3CX Phone Software     |   Window, linux	|   TLS, [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol)	|  <50000 utilisateurs 	|   Permet des apples et conférences Voip ainsi que des messagerie vocale et instantané, Logiciel propriétaire et permet des backup	|
+| Astérisque(PBX)  	   |  Linux, BSD, MacOS, Solaris 	|   TLS, [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol)	|   	Principalement des developpeurs et des utilisateurs d'entreprise|  Permet des Passerelle VoIp, messagerie vocale, des distributions automatisé d'appel et est compatible de base. Open source sur licence GPL-2.0+ 	|
+| Brekeke PBX 	   |  Linux, Window Server 2016, 2019 	|    TLS, [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol)	|   PME, Grande Entreprise,Fournisseur de service hébergé	|   	Appels et conférences VoIP / VideoOverIP , messagerie vocale. Logiciel Propriétaire	|
+| Avaya  	   |  Linux, Window Server 2016, 2019 	|   SSL, TLS, SRTP, SDESC	|  1000-25000 	|   Appels et conférences VoIP / VideoOverIP , messagerie vocale et messagerie instantanée, Logiciel propriétaire	|
+| FreePBX  	   |  	Linux , BSD , Solaris 	|  TLS , SRTP	|  Evolue de raspberry Pi permet plus de 10000 appels simultanés 	|   fournit un remplacement complet d'un ancien système téléphonique non VoIP ; en développement actuel et actif. Logiciel sous Licence GNU	|
+
 ## Comparatif des solutions
 
 | Solution |Systeme d'exploitation|Encryption	|  Marché cible 	|   Caractéristique	|
