@@ -30,7 +30,7 @@ Afin de se protéger contre ces risques, les mesures suivantes doivent être mis
 
 *   Créer une procédure d'authentification des emails pour limiter le spam (**SPF** : Éviter l'usurpation d'identité des adresses sources, **DKIM**:  Authentifier le nom de domaine de l'expéditeur,**DMARK**: Informer les autres domaines des politiques d'authentification  des messages)
 
-
+*   Non open relay actif
 
 #  Choix des contre-mesures et justification.
 
@@ -90,6 +90,10 @@ Installation et configuration de **spamassassin**:
 ![image](https://user-images.githubusercontent.com/71373221/166437261-c290194b-ab0d-47d9-afa6-fd3f91cd250a.png)
 
 [lien vers config spam assassin](https://github.com/CardinPatson/SysAdmin/tree/master/mail/spamassassin)
+
+Le serveur SMTP relaye uniquement les mails de l’entreprise (non open-relay) : 
+
+![image](https://user-images.githubusercontent.com/71373221/166487104-f7cd91f8-a44c-4fed-b1f1-4d2fba5dd93e.png)
 
 Reverse DNS: ajout de RR PTR pour SMTP
 
