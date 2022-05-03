@@ -95,3 +95,5 @@ Reverse DNS: ajout de RR PTR pour SMTP
 
 ![image](https://user-images.githubusercontent.com/71373221/166441199-2ba19cd5-8f1f-4d2d-b64f-cc478d7bffd5.png)
 
+Afin de tester: https://mxtoolbox.com/SuperTool.aspx?action=mx%3am1-3.ephec.ti.be&run=toolpage 
+
