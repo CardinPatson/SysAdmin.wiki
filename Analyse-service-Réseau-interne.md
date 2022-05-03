@@ -125,11 +125,10 @@ Il faudra néanmoins prendre quelques éléments en considération tels que :
 ### Samba
 SMB (Server Message Block) est un protocole permettant l'accès à des fichiers, à des répertoires complets et à d'autres ressources du réseau (imprimantes, routeurs...). Il permet également l'échange d'informations entre les différents processus d'un système. Ce protocole étant initialement utilisé sous windows, Samba permet l’implantation du protocole SMB dans les systèmes d’exploitation Linux et Unix. 
 
-### Syncthing
 ### Onionshare
-### Nitroshare
-### Magic Wormhole
-### Croc
+### Filezilla
+### CyberDuck
+### SmartFTP
 
 ## Comparatif
 
