@@ -19,6 +19,7 @@ Un contrôle du trafic Web généré par les employés est souhaitable.
 Pour ce faire, il faudra donc
 
 * Mettre en place un SOA interne, responsable de la zone interne M1-3.ephec-ti.be
+* Penser à un plan d'adressage adéquat
 * Mettre en place un resolver, responsable des requêtes des employés
 * Mettre en place un serveur de fichiers partagés
 
@@ -27,7 +28,7 @@ Les requêtes des employés vers internet seront gérées par un forwarder plac�
 
 # Qu'est-ce qu'un serveur de fichiers?
 
-Un serveur de fichiers consiste à permettre à plusieurs utilisateurs d'accéder aux fichiers qui y sont stockés et de disposer d'un espace de stockage libre pour y déposer des fichiers. Il permet également la sauvegarde de ces fichiers
+Un serveur de fichiers est un référentiel de stockage central qui permet aux employés d'accéder aux fichiers qui y sont stockés et de collaborer quotidiennement sur le travail lié auxdits fichiers. Il permet également la sauvegarde de ces fichiers
 
 # Quels sont les avantages d'un serveur de fichiers? 
 
@@ -103,13 +104,13 @@ BIND fournit également des outils qui aident à gérer un système DNS, notamme
 
 ## Descriptif des solutions possibles pour le serveur de fichiers partagés
 
-# SMB
+### SMB
 Le protocole SMB (Server Message Bloc)
 
-# NFS
+### NFS
 Le protocole NFS (Network File System)
 
-# SAMBA
+### SAMBA
 Suite de logiciels gratuits permettant l’implantation du protocole SMB dans les systèmes d’exploitation Linux et Unix.
 
 ## Comparatif
