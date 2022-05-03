@@ -28,7 +28,7 @@ Afin de se protéger contre ces risques, les mesures suivantes doivent être mis
 
 *   Vérification du reverse DNS
 
-*   Créer une procédure d'authentification des emails pour limiter le spam (**SPF** : Éviter l'usurpation d'identité des adresses sources, **DKIM**:  Authentifier le nom de domaine de l expéditeur,**DMARK**: Informer les autres domaines des politiques d authentification  des messages)
+*   Créer une procédure d'authentification des emails pour limiter le spam (**SPF** : Éviter l'usurpation d'identité des adresses sources, **DKIM**:  Authentifier le nom de domaine de l'expéditeur,**DMARK**: Informer les autres domaines des politiques d'authentification  des messages)
 
 
 
@@ -66,7 +66,6 @@ _smtpd_tls_session_cache_timeout = 3600s_
 
 
 **SPF** : Ajout des RR dans le DNS
-Nous avons utilisé le site suivant pour tester les RR SPF du DNS : https://www.dmarcanalyzer.com/fr/spf-4/checker/
 
 @       IN      TXT     "v=spf1 include:mail.m1-3.ephec-ti.be ip4:176.96.231.203 -all" 
 
