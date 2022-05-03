@@ -104,14 +104,32 @@ BIND fournit également des outils qui aident à gérer un système DNS, notamme
 
 ## Descriptif des solutions possibles pour le serveur de fichiers partagés
 
-### SMB
-Le protocole SMB (Server Message Bloc)
+Bien que l'entreprise ne souhaite pas devoir dépendre de fournisseurs de services extérieurs, il est intéressant de mentionner le cloud comme alternative au serveur de fichiers dédié en vue d'une éventuelle transition.
 
-### NFS
-Le protocole NFS (Network File System)
+#### Les avantages du cloud
 
-### SAMBA
-Suite de logiciels gratuits permettant l’implantation du protocole SMB dans les systèmes d’exploitation Linux et Unix.
+- Flexibilité et évolutivité
+- Pas d'entretien et peu de connaissances techniques
+- Infrastructure informatique sécurisée
+- Back-up efficace
+
+Il faudra néanmoins prendre quelques éléments en considération tels que : 
+
+- La connexion internet 
+     - Il est indispensable que la connexion soit rapide et fiable
+- Considérations juridiques
+     - Les données d'entreprise seront délocalisées dans le cloud du fournisseur, probablement à l'étranger (ex: RGPD)
+- Solutions standard ou travail sur mesure
+     - Quel type de cloud en fonction des besoins de l'entreprise
+
+### Samba
+SMB (Server Message Block) est un protocole permettant l'accès à des fichiers, à des répertoires complets et à d'autres ressources du réseau (imprimantes, routeurs...). Il permet également l'échange d'informations entre les différents processus d'un système. Ce protocole étant initialement utilisé sous windows, Samba permet l’implantation du protocole SMB dans les systèmes d’exploitation Linux et Unix. 
+
+### Syncthing
+### Onionshare
+### Nitroshare
+### Magic Wormhole
+### Croc
 
 ## Comparatif
 
@@ -157,6 +175,12 @@ https://simpledns.plus/
 https://www.ionos.fr/digitalguide/serveur/know-how/fileserver/
 
 https://www.ionos.fr/digitalguide/serveur/configuration/samba-server-une-plateforme-dinteroperabilite/
+
+https://www.gladinet.com/fr/what-is-file-server/
+
+https://www.techtarget.com/searchstorage/tip/Cloud-storage-advantages-Solving-five-common-IT-problems
+
+https://www.departement-ti.com/2019/10/22/serveur-informatique-ou-cloud-lequel-utiliser/
 
 
 
