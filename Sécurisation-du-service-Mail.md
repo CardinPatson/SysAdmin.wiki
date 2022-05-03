@@ -72,11 +72,6 @@ _smtpd_tls_session_cache_timeout = 3600s_
 
 **DMARC** : Les RR ont été enregistrés dans le DNS.
 
-Nous avons tester les RR DMARc avec le site suivant : https://dmarcian.com/dmarc-inspector/
-
-_dmarc          IN      TXT     "v=DMARC1; p=none; pct=100; rua=mailto:dmarc-reports@m1-3.ephec-ti.be"
-
-
 **DKIM** : Les RR suivants ont été enregistrés dans le DNS.
 
 dkimkey._domainkey      IN      TXT     ( "v=DKIM1; h=sha256; k=rsa; " "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3d5PvPbNq9CWbCpT70Fqxxe58AT/of9PBLPKPfwM6i20FXj48BrDjCpzlkyaErs/aIVCjAuADmCkGUNVedaOVLQE3r2jXBYplwPt0B037o3autKe6+em61weUN0OWqAcsBMgjnjOjjX6gf0F8cj9ZNtmNWzB3Vsb6V0ocSsUQ9dtgmnrJKj16wt5V83QjF2t1WqTVvOD0oLcPx"
