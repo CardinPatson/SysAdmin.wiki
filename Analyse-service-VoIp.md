@@ -78,7 +78,7 @@ Suite à l'analyse, nous préconisons la solution Ast
 
 * L'entreprise souhaitant ne pas dépendre des fournisseurs extérieurs pour chacun de ses services, Astérisk se base sur son protocole natif IAX qui gère entièrement les appels entre les systèmes PBX Astérisque et la majeur partie des autres services VoIp et des téléphone supporte le protocole natif d'astérisque IAX
 
--Astérisque permet un déploiement facile du réseau téléphonique et une migration encore plus simple vers un système existant
+- Astérisque permet un déploiement facile du réseau téléphonique et une migration encore plus simple vers un système existant
 
 - Mise à jour régulière du service: Astérisque bénéficie d'un communauté actif de developeur ce qui permet un maintenance régulière de celui-ci
 
