@@ -32,16 +32,19 @@ Pour ce qui est de la boîte vocale des employés elle pourra être disponible s
 ### 3CX Phone Software
 
 Système téléphonique basé sur le logiciel d'autocommutateur [PBX](https://en.wikipedia.org/wiki/Private_branch_exchange) et la norme SIP (Session initial protocole) il permet de passer des appels via le réseaux téléphonique publique commuté ([PSTN](https://en.wikipedia.org/wiki/Public_switched_telephone_network)) ou via les services VoIp sur site.
+
 [source](https://en.wikipedia.org/wiki/3CX_Phone_System)
 
 ### Astérisque(PBX)
 
-Toujours basé sur le logiciel d'autocommutateur [PBX](https://en.wikipedia.org/wiki/Private_branch_exchange) il est utilisé pour établir et contrôller les appels téléphoniques entre les terminaux de télécommunication tel que les postes téléphonique, les Réseaux téléphonique public commuté RTPC et les appareils ou service sur VoIp. Concu à l'origine pour linux il fonctionne sur plusieurs système d'exploitation
+Toujours basé sur le logiciel d'autocommutateur [PBX](https://en.wikipedia.org/wiki/Private_branch_exchange) il est utilisé pour établir et contrôller les appels téléphoniques entre les terminaux de télécommunication tel que les postes téléphonique, les Réseaux téléphonique public commuté RTPC et les appareils ou service sur VoIp. Concu à l'origine pour linux il fonctionne sur plusieurs système d'exploitation.
+
 [source](https://en.wikipedia.org/wiki/Asterisk_(PBX))
 
 ### Brekeke PBX
 
-Système IP-PBX basé sur [SIP](https://en.wikipedia.org/wiki/Session_Initiation_Protocol) Il permet aux utilisateur d'établir des relations entre plusieurs téléphones ex des groupes d'appels, de partager des lignes entre plusieurs téléphones et fourni des fonctionnalité telles que le renvoie d'appel, [messagerie vocal](https://en.wikipedia.org/wiki/Voicemail), enregistrement d'appel
+Système IP-PBX basé sur [SIP](https://en.wikipedia.org/wiki/Session_Initiation_Protocol) Il permet aux utilisateur d'établir des relations entre plusieurs téléphones ex des groupes d'appels, de partager des lignes entre plusieurs téléphones et fourni des fonctionnalité telles que le renvoie d'appel, [messagerie vocal](https://en.wikipedia.org/wiki/Voicemail), enregistrement d'appel.
+
 [source](https://en.wikipedia.org/wiki/Brekeke_PBX)
 ### Avaya
 
@@ -51,6 +54,7 @@ Spécialisé dans les communications cloud et les solutions de collaboration de 
 ### FreePBX
 
 Interface utilisateur graphique open source basé sur le web qui gère Astérisque, C'est aussi un serveur de VoIP et de téléphonie sous licence GNU. FreePBX est écrit en PHP et JavaScript et est encore en developpement actif
+
 [source](https://en.wikipedia.org/wiki/Comparison_of_VoIP_software)
 
 ## Comparatif (non finalisé)
@@ -72,7 +76,7 @@ Suite à l'analyse, nous préconisons la solution Ast
 
 - Vu que les employés de l'entreprise doivent pouvoir posséder un boite vocale, Astérisque nous permet de facilement configurer les messageries vocales des employés
 
-L'entreprise souhaitant ne pas dépendre des fournisseurs extérieurs pour chacun de ses services, Astérisk se base sur son protocole natif IAX qui gère entièrement les appels entre les systèmes PBX Astérisque et la majeur partie des autres services VoIp et des téléphone supporte le protocole natif d'astérisque IAX
+* L'entreprise souhaitant ne pas dépendre des fournisseurs extérieurs pour chacun de ses services, Astérisk se base sur son protocole natif IAX qui gère entièrement les appels entre les systèmes PBX Astérisque et la majeur partie des autres services VoIp et des téléphone supporte le protocole natif d'astérisque IAX
 
 -Astérisque permet un déploiement facile du réseau téléphonique et une migration encore plus simple vers un système existant
 
