@@ -1,7 +1,5 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
-
 Le client souhaite que l'entreprise soit accessible depuis internet via VoIP sur l'adresse de contact contact@woodytoys.be. qui doit être redirigé vers le poste de la secrétaire.
 
 Pour ce qui est des postes téléphoniques on a:
@@ -57,7 +55,7 @@ Interface utilisateur graphique open source basé sur le web qui gère Astérisq
 
 [source](https://en.wikipedia.org/wiki/Comparison_of_VoIP_software)
 
-## Comparatif (non finalisé)
+## Comparatif des solutions
 
 | Solution |Systeme d'exploitation|Encryption	|  Marché cible 	|   Caractéristique	|
 |---       |---	|---	|---	|---	|
