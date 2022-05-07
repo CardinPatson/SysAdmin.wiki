@@ -1,4 +1,4 @@
-# [^Besoins techniques]
+# Besoins techniques[^1]
 
 Le client souhaite que l'entreprise soit accessible depuis internet via VoIP sur l'adresse de contact contact@woodytoys.be. qui doit être redirigé vers le poste de la secrétaire.
 
@@ -94,7 +94,7 @@ Suite à l'analyse, nous préconisons la solution Ast
 
 ## Eléments de configuration
 
-[^Besoins techniques] Pour installer Astérisk, voici les étapes qu'il faudra suivre : 
+[^1]: Pour installer Astérisk, voici les étapes qu'il faudra suivre : 
 
 - [ ] Installation du service Astérisque. 
 - [ ] Editer les fichiers de configuration du service : voicemail.conf, user.conf, sip.conf. 
