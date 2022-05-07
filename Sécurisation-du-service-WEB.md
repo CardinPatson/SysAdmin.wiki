@@ -128,6 +128,7 @@ Dans le vps :
 - Autorisation d'autres connexions
 
 `$ sudo ufw allow 443` autorisation des connexions https
+
 `$ sudo ufw allow 80` autorisation des connexions http
 
 - Refus de la connexion pour la db MySQl
