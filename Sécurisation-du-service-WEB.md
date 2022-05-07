@@ -13,7 +13,7 @@ Le serveur Web a accès à internet. Dès lors, il est exposé à toutes les men
  
 Sans oublier les erreurs de configuration typiques.
 
-## Contre-mesures contrant les risques identifiés
+# Contre-mesures contrant les risques identifiés
 
 ### Sécuriser le site internet avec HTTPS
 
@@ -89,9 +89,9 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
 À éditer dans /etc/ssh/sshd_config
 
 
-## Choix des contre-mesures et justification.
+# Choix des contre-mesures et justification.
 
-### Sécurisation du site du site www et du site b2b en mettant en place https
+### Sécurisation du site www et du site b2b en mettant en place https
 Pour configurer un serveur https, le paramètre SSL doit être activé sur le port 443 et les emplacements du certificat du serveur et des fichiers de clé privée doivent être spécifiés
 ```
      listen       443 ssl http2;
@@ -101,6 +101,11 @@ Pour configurer un serveur https, le paramètre SSL doit être activé sur le po
      ssl_certificate /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/fullchain.pem;
      ssl_certificate_key /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/privkey.pem;
 ```
+### Installation d'un pare-feu
+Dans le vps : 
+     - Installer UFW
+
+
 ### Configuration du SSL afin de ne prendre en charge que les versions plus récentes et sécurisées.
 
 `ssl_protocols TLSv1.2  TLSv1.3 ;`
