@@ -11,7 +11,7 @@ Les ouvriers qui doivent communiquer entre eux uniquement à l'intérieur de l'e
 
 Les commerciaux qui doivent avoir la possibilité de communiquer depuis l'extérieur donc il leur faut un poste qui leur permettent de joindre l'extérieur et l'intérieur à l'exception du directeur dont ils diposeront d'un numéro fixe ex : 200, ils ont également un smartphone pour leur déplacement dont on mettra à leur disposition des numéros sur mobile (201,202,203,204 etc)
 
-### Comptabilité
+### [Comptabilité](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-VoIp#el%C3%A9ments-de-configuration)
 Le service comptable, réparti dans deux bureaux,  qui possède un numéro unique donc on mettra à leur disposition un poste fixe de numéro 300 mais également un numéro spécifique par bureau donc on aura un poste fixe par bureau de numéro(301 et 302). Ils doivent pouvoir joindre l'extérieur ainsi que l'intérieur sauf le directeur
 
 ### Sécretaire
