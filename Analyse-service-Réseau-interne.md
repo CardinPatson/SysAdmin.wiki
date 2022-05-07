@@ -22,8 +22,9 @@ Pour ce faire, il faudra donc
 * Penser à un plan d'adressage adéquat
 * Mettre en place un resolver, responsable des requêtes des employés
 * Mettre en place un serveur de fichiers partagés
+* Mettre en place un proxy
 
-Ces 3 serveurs seront placés en zone sécurisée et n'ont pas accès à internet pour des raisons de sécurité. 
+Ces 4 serveurs seront placés en zone sécurisée et n'ont pas accès à internet pour des raisons de sécurité. 
 Les requêtes des employés vers internet seront gérées par un forwarder placé en zone DMZ. 
 
 # Qu'est-ce qu'un serveur de fichiers?
@@ -104,9 +105,9 @@ BIND fournit également des outils qui aident à gérer un système DNS, notamme
 
 ## Descriptif des solutions possibles pour le serveur de fichiers partagés
 
-Bien que l'entreprise ne souhaite pas devoir dépendre de fournisseurs de services extérieurs, il est intéressant de mentionner le cloud comme alternative au serveur de fichiers dédié en vue d'une éventuelle transition.
+Bien que l'entreprise ne souhaite pas devoir dépendre de fournisseurs de services extérieurs, il est intéressant de mentionner le cloud public comme alternative au serveur de fichiers dédié en vue d'une éventuelle transition.
 
-#### Les avantages du cloud
+#### Les avantages du cloud public
 
 - Flexibilité et évolutivité
 - Pas d'entretien et peu de connaissances techniques
@@ -122,15 +123,34 @@ Il faudra néanmoins prendre quelques éléments en considération tels que :
 - Solutions standard ou travail sur mesure
      - Quel type de cloud en fonction des besoins de l'entreprise
 
+#### Les avantages du cloud privé
+Les avantages sont similaires au cloud public mais on parle ici d'une architecture propriétaire. 
+- Libre service
+- Évolutivité
+- Modification des ressources à la demande
+- Création de machines multiples pour les tâches complexes (Big Data)
+Lee services du cloud privé sont protégés derrière un pare-feu et offre dès lors une sécurité supplémentaire ainsi qu'un contrôle direct sur ses données.
+
+Malgré ces avantages indéniables, le cloud privé a lui aussi ses limites. 
+- Personnel et maintenance qualifiés requis
+- Dépenses supplémentaires
+- Ressources matérielles supplémentaires
+
 ### Samba
 SMB (Server Message Block) est un protocole permettant l'accès à des fichiers, à des répertoires complets et à d'autres ressources du réseau (imprimantes, routeurs...). Il permet également l'échange d'informations entre les différents processus d'un système. Ce protocole étant initialement utilisé sous windows, Samba permet l’implantation du protocole SMB dans les systèmes d’exploitation Linux et Unix. 
 
 ### Onionshare
+OnionShare est une application d'une quarantaine de Mo, qui s'installe comme n'importe quelle autre, sous Linux, macOS et Windows. Open source, son code est disponible sur GitHub en licence GPL v3.
 ### Filezilla
+FileZilla Server est un serveur FTP. Il est écrit en C++ et est distribué sous la licence publique générale GNU.
 ### CyberDuck
+Cyberduck est un logiciel client FTP et SFTP pour la plateforme Mac OS X – depuis décembre 2010 pour Microsoft Windows – développé par David Kocher et distribué selon les termes de la licence GNU GPL.
 ### SmartFTP
+SmartFTP est un client FTP qui permet de transférer des fichiers entre un ordinateur local et un serveur externe. Parmi les protocoles supportés : FTPS, SFTP, WebDAV, Amazon S3, Blackblaze B2, Google Drive, OneDrive, SSH et Terminal.
 
 ## Comparatif
+
+
 
 ## Eléments de configuration
 
@@ -180,6 +200,14 @@ https://www.gladinet.com/fr/what-is-file-server/
 https://www.techtarget.com/searchstorage/tip/Cloud-storage-advantages-Solving-five-common-IT-problems
 
 https://www.departement-ti.com/2019/10/22/serveur-informatique-ou-cloud-lequel-utiliser/
+
+https://www.nextinpact.com/article/30164/107562-onionshare-partager-fichiers-ou-publier-site-via-tor
+
+https://fr.wikipedia.org/wiki/FileZilla_Server
+
+https://fr.wikipedia.org/wiki/Cyberduck
+
+https://whatis.techtarget.com/fr/definition/Cloud-prive-ou-Cloud-Interne-ou-Cloud-dEntreprise
 
 
 
