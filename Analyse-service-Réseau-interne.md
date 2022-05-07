@@ -107,7 +107,7 @@ BIND fournit également des outils qui aident à gérer un système DNS, notamme
 
 Bien que l'entreprise ne souhaite pas devoir dépendre de fournisseurs de services extérieurs, il est intéressant de mentionner le cloud public comme alternative au serveur de fichiers dédié en vue d'une éventuelle transition.
 
-#### Les avantages du cloud public
+### **Les avantages du cloud public**
 
 - Flexibilité et évolutivité
 - Pas d'entretien et peu de connaissances techniques
@@ -123,7 +123,7 @@ Il faudra néanmoins prendre quelques éléments en considération tels que :
 - Solutions standard ou travail sur mesure
      - Quel type de cloud en fonction des besoins de l'entreprise
 
-#### Les avantages du cloud privé
+### **Les avantages du cloud privé**
 Les avantages sont similaires au cloud public mais on parle ici d'une architecture propriétaire. 
 - Libre service
 - Évolutivité
@@ -136,19 +136,25 @@ Malgré ces avantages indéniables, le cloud privé a lui aussi ses limites.
 - Dépenses supplémentaires
 - Ressources matérielles supplémentaires
 
-### Samba
+### **Samba**
 SMB (Server Message Block) est un protocole permettant l'accès à des fichiers, à des répertoires complets et à d'autres ressources du réseau (imprimantes, routeurs...). Il permet également l'échange d'informations entre les différents processus d'un système. Ce protocole étant initialement utilisé sous windows, Samba permet l’implantation du protocole SMB dans les systèmes d’exploitation Linux et Unix. 
-
-### Onionshare
+### **Onionshare**
 OnionShare est une application d'une quarantaine de Mo, qui s'installe comme n'importe quelle autre, sous Linux, macOS et Windows. Open source, son code est disponible sur GitHub en licence GPL v3.
-### Filezilla
+### **Filezilla**
 FileZilla Server est un serveur FTP. Il est écrit en C++ et est distribué sous la licence publique générale GNU.
-### CyberDuck
+### **CyberDuck**
 Cyberduck est un logiciel client FTP et SFTP pour la plateforme Mac OS X – depuis décembre 2010 pour Microsoft Windows – développé par David Kocher et distribué selon les termes de la licence GNU GPL.
-### SmartFTP
+### **SmartFTP**
 SmartFTP est un client FTP qui permet de transférer des fichiers entre un ordinateur local et un serveur externe. Parmi les protocoles supportés : FTPS, SFTP, WebDAV, Amazon S3, Blackblaze B2, Google Drive, OneDrive, SSH et Terminal.
 
-## Comparatif
+## Comparatif 
+|Solution | Protocole | OS  | OpenSource  | Interface |Documentation | Caractéristique |
+|:---   |:---   |:---   |:---   |:---   |:---   | :---   |
+| Samba | SMB/CIFS | Linux/macOS/Windows | Oui | plusieurs disponibles | Très complète | Interopérabilité entre plateformes et serveur LDAP inclus |
+| OnionShare |  GPG/OTR |Linux/macOS/Windows | Oui  | Simpliste : fenêtre unique + 4 onglets/Navigateur TOR obligatoire | Correcte  | Anonymat garanti |
+| Filezilla  | FTP/FTPS | Windows  | Oui | Assez ergonomique | Correcte  | Possibilité de créer une multitude de comptes |
+| Cyberduck  | FTP/SFTP/WebDAV/... | macOs/Windows | oui | Easy-to-use | Correcte | Un petit canard sympa |
+| SmartFTP  | FTP/SFTP/WebDAV/... | Windows | Non | Très complète | Correcte | Planification de téléchargement de fichiers |
 
 
 
@@ -208,6 +214,8 @@ https://fr.wikipedia.org/wiki/FileZilla_Server
 https://fr.wikipedia.org/wiki/Cyberduck
 
 https://whatis.techtarget.com/fr/definition/Cloud-prive-ou-Cloud-Interne-ou-Cloud-dEntreprise
+
+https://filezilla-project.org/
 
 
 
