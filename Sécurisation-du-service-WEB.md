@@ -103,7 +103,7 @@ Pour configurer un serveur https, le paramètre SSL doit être activé sur le po
 ```
 ### Installation d'un pare-feu
 Dans le vps : 
-     - Installer UFW
+- Installer UFW
 
 
 ### Configuration du SSL afin de ne prendre en charge que les versions plus récentes et sécurisées.
