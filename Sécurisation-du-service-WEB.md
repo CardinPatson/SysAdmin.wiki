@@ -104,6 +104,13 @@ Pour configurer un serveur https, le paramètre SSL doit être activé sur le po
 ### Installation d'un pare-feu
 Dans le vps : 
 - Installer UFW
+`$ sudo apt install ufw`
+- Activation d'IPv6
+`$ sudo nano /etc/default/ufw` s'assurer de la valeur IPv6=Yes
+- Valeurs par défaut des règles UFW
+`$ sudo ufw default deny incoming` refus des connexions entrantes
+`$ sudo ufw default allow outgoing` autorisations des connexions sortantes
+
 
 
 ### Configuration du SSL afin de ne prendre en charge que les versions plus récentes et sécurisées.
