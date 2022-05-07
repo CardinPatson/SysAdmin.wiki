@@ -104,14 +104,41 @@ Pour configurer un serveur https, le paramètre SSL doit être activé sur le po
 ### Installation d'un pare-feu
 Dans le vps : 
 - Installer UFW
+
 `$ sudo apt install ufw`
+
 - Activation d'IPv6
+
 `$ sudo nano /etc/default/ufw` s'assurer de la valeur IPv6=Yes
+
 - Valeurs par défaut des règles UFW
+
 `$ sudo ufw default deny incoming` refus des connexions entrantes
-`$ sudo ufw default allow outgoing` autorisations des connexions sortantes
 
+`$ sudo ufw default allow outgoing` autorisation des connexions sortantes
 
+- Autorisation des connexions SSH
+
+`$ sudo ufw allow 22` crée une règle de pare-feu qui autorise toutes les connexions sur le port 22 
+
+- Activation d'UFW
+
+`$ sudo ufw enable`
+
+- Autorisation d'autres connexions
+
+`$ sudo ufw allow 443` autorisation des connexions https
+`$ sudo ufw allow 80` autorisation des connexions http
+
+- Refus de la connexion pour la db MySQl
+
+`$ sudo ufw deny 3306`
+
+- Vérification de l'état et des règles d'UFW
+
+`$ sudo ufw status verbose`
+
+La configuration peut être modifiée au fur et à mesure pour intégrer les exigences des autres services.
 
 ### Configuration du SSL afin de ne prendre en charge que les versions plus récentes et sécurisées.
 
