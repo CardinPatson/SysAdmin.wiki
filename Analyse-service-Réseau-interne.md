@@ -149,7 +149,7 @@ SmartFTP est un client FTP qui permet de transférer des fichiers entre un ordin
 
 ## Comparatif 
 |Solution | Protocole | OS  | OpenSource  | Interface |Documentation | Caractéristique |
-|:---   |:---   |:---   |:- |:---   |:---  | :---   |
+|:---   |:-- |:-- |:-- |:---   |:---  | :---   |
 | Samba | SMB/CIFS | Linux/macOS/Windows | Oui | plusieurs disponibles | Très complète | Interopérabilité entre plateformes et serveur LDAP inclus |
 | OnionShare |  GPG/OTR |Linux/macOS/Windows | Oui  | Simpliste : fenêtre unique + 4 onglets/Navigateur TOR obligatoire | Correcte  | Anonymat garanti |
 | Filezilla  | FTP/FTPS | Windows  | Oui | Assez ergonomique | Correcte  | Possibilité de créer une multitude de comptes |
