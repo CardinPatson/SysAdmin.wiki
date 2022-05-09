@@ -1,4 +1,4 @@
-# Besoins techniques[^1]
+# Besoins techniques
 
 Le client souhaite que l'entreprise soit accessible depuis internet via VoIP sur l'adresse de contact contact@woodytoys.be. qui doit être redirigé vers le poste de la secrétaire.
 
@@ -9,10 +9,10 @@ Les ouvriers qui doivent communiquer entre eux uniquement à l'intérieur de l'e
 
 ### Commerciaux
 
-Les commerciaux qui doivent avoir la possibilité de communiquer depuis l'extérieur donc il leur faut un poste qui leur permettent de joindre l'extérieur et l'intérieur à l'exception du directeur dont ils diposeront d'un numéro fixe ex : 200, ils ont également un smartphone pour leur déplacement dont on mettra à leur disposition des numéros sur mobile (201,202,203,204 etc)
+Les commerciaux qui doivent avoir la possibilité de communiquer depuis l'extérieur donc il leur faut un poste qui leur permettent de joindre l'extérieur et l'intérieur à l'exception du directeur dont ils diposeront d'un numéro fixe ex : 300, ils ont également un smartphone pour leur déplacement dont on mettra à leur disposition des numéros sur mobile (301,302,303,304 etc)
 
 ### Comptabilité
-Le service comptable, réparti dans deux bureaux,  qui possède un numéro unique donc on mettra à leur disposition un poste fixe de numéro 300 mais également un numéro spécifique par bureau donc on aura un poste fixe par bureau de numéro(301 et 302). Ils doivent pouvoir joindre l'extérieur ainsi que l'intérieur sauf le directeur
+Le service comptable, réparti dans deux bureaux,  qui possède un numéro unique donc on mettra à leur disposition un poste fixe de numéro 300 mais également un numéro spécifique par bureau donc on aura un poste fixe par bureau de numéro(401 et 402). Ils doivent pouvoir joindre l'extérieur ainsi que l'intérieur sauf le directeur
 
 ### Sécretaire
 La secrétaire qui doit avoir un poste qui sera joignable sur l'adresse contact@woodytoys.be et doit pouvoir joindre tous le monde à l'intérieur comme à l'extérieur ainsi que le directeur elle possède également un softphone qui sera joignable sur un numéro 400
@@ -22,8 +22,18 @@ Le directeur peut joindre tous les autres postes internes ainsi que l'extérieur
 
 Pour ce qui est de la boîte vocale des employés elle pourra être disponible sur un numéro spécifique telle que(666)
 
-# Identification et comparaison des solutions possibles
+### Plan d'adressage
 
+| Client  |Plage de numéro de téléphone|
+|---       |---	|
+|Hangar et Atelier    |   100 - 299 (fixe)	|  
+| Commerciaux  	   |  300 - 399 (1 fixe : 300, mobile)	|
+| Comptabilité 	   |  400 - 499 ( 3 fixe : 400, 401, 402)	| 
+| Sécretaire  	   |  500 - 550	|  
+| Direction  	   |  	550 - 600 |  
+| Boite Vocale     |   999 |
+
+# Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
 
@@ -55,15 +65,6 @@ Interface utilisateur graphique open source basé sur le web qui gère Astérisq
 
 [source](https://en.wikipedia.org/wiki/Comparison_of_VoIP_software)
 
-### Plan d'adressage
-
-| Solution |Systeme d'exploitation|Encryption	|  Marché cible 	|   Caractéristique	|
-|---       |---	|---	|---	|---	|
-| 3CX Phone Software     |   Window, linux	|   TLS, [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol)	|  <50000 utilisateurs 	|   Permet des apples et conférences Voip ainsi que des messagerie vocale et instantané, Logiciel propriétaire et permet des backup	|
-| Astérisque(PBX)  	   |  Linux, BSD, MacOS, Solaris 	|   TLS, [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol)	|   	Principalement des developpeurs et des utilisateurs d'entreprise|  Permet des Passerelle VoIp, messagerie vocale, des distributions automatisé d'appel et est compatible de base. Open source sur licence GPL-2.0+ 	|
-| Brekeke PBX 	   |  Linux, Window Server 2016, 2019 	|    TLS, [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol)	|   PME, Grande Entreprise,Fournisseur de service hébergé	|   	Appels et conférences VoIP / VideoOverIP , messagerie vocale. Logiciel Propriétaire	|
-| Avaya  	   |  Linux, Window Server 2016, 2019 	|   SSL, TLS, SRTP, SDESC	|  1000-25000 	|   Appels et conférences VoIP / VideoOverIP , messagerie vocale et messagerie instantanée, Logiciel propriétaire	|
-| FreePBX  	   |  	Linux , BSD , Solaris 	|  TLS , SRTP	|  Evolue de raspberry Pi permet plus de 10000 appels simultanés 	|   fournit un remplacement complet d'un ancien système téléphonique non VoIP ; en développement actuel et actif. Logiciel sous Licence GNU	|
 
 ## Comparatif des solutions
 
