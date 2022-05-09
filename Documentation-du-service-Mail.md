@@ -47,6 +47,10 @@ Ils sont organisés de la manière suivante :
 
 - Le répertoire spamassassin, qui va permettre de filtrer le trafic des mails. On y retrouve les fichiers suivants : 
 
+- local.cf
+
+-spamassassin
+
 
 # Maintenance
 
@@ -127,7 +131,7 @@ En fonction des différents services, on peut utiliser les commandes suivantes :
 
 * Vérifier les connexions SMTP (port 25):
 
-`docker exec -it <nom du conteneur> /bin/bash
+`docker exec -it <nom du conteneur> /bin/bash`
 
 `netstat -ant | grep 25`
 
@@ -140,15 +144,16 @@ En fonction des différents services, on peut utiliser les commandes suivantes :
 `dovecot -n`
 
 * Vérifier la liste d'attente de postfix: 
+
 `docker exec -it <nom du conteneur> /bin/bash`
 
 `#mailq`
 
 ## Erreurs fréquentes
 
-##### La connexion Internet limite certains ports
-##### Le firewall bloque le service mail
-##### L'authentification pour l'envoi est désactivée
+#### La connexion Internet limite certains ports
+#### Le firewall bloque le service mail
+#### L'authentification pour l'envoi est désactivée
  
 
 
