@@ -184,9 +184,14 @@ ping intranet.woody # Devrait echouer pour un hote ne faisant par partie de l'in
 
 ## Tester le fonctionnement du resolver
 
-## Tester le fonctionnement de samba
 
 ## Tester le partage de fichier samba
+
+Vérifier si le port 139 de samba est bien accessible
+```
+nmap <ip server> 
+```
+
 
 - Dans le conteneur
 ## Procédures et collecte d'information
