@@ -163,18 +163,19 @@ Au vu du tableau comparatif et des doléances du client, nous avons choisi d'imp
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
 - Implémenter le SOA interne avec ses différentes fichiers de configuration et ses fichiers de zone.
-     - Aller dans le fichier named.conf.options pour le modifier
+     - Aller dans le fichier named.conf pour le modifier
      - Paramétrer les options
-     - Créer le fichier de zone interne m1-3.ephec-ti.be
-     - Créer le fichier reverse 0.16.172.in-addr.arpa
-     - Rajouter ces deux fichiers de zone dans le fichier named.conf.default-zones 
+     - Créer le fichier de zone interne db.intranet.woody avec ses instructions
+     - Créer le fichier reverse 0.16.172.in-addr.arpa avec ses instructions
 - Implémenter le resolver 
-     - Aller dans le fichier named.conf.local pour le modifier
+     - Aller dans le fichier named.conf pour le modifier
      - Paramétrer les options
-     - Toujours dans le fichier named.conf.local, paramétrer la zone interne m1-3.ephec-ti.be et la zone reverse 
+     - Toujours dans le fichier named.conf, paramétrer la zone interne intranet.woody et la zone reverse 
 - Implémenter Samba
-     - Créer le fichier shares.conf
-     - Créer le fichier smb.conf
+     - Aller dans le fichier smb.conf
+     - Paramétrer les options
+     - Créer le fichier shares.conf avec ses instructions
+
 
 ## Sources
 
