@@ -3,7 +3,7 @@
 Toutes les fonctionnalités ont été configurées [ici](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-R%C3%A9seau-interne#el%C3%A9ments-de-configuration).  
 
 - Dans le fichier named.conf du SOA interne : 
-1- On rajoute les options de configuration suivantes : 
+1. On rajoute les options de configuration suivantes : 
 ```
 options {
         directory "/etc/bind";
@@ -30,7 +30,7 @@ options {
 
 };
 ```
-2- On précise la zone interne : 
+2. On précise la zone interne : 
 ```
 //Interne
 zone "intranet.woody" IN {
@@ -38,7 +38,7 @@ zone "intranet.woody" IN {
             file "/etc/bind/db.intranet.woody";
 };
 ```
-3- Et son fichier de zone dans le fichier db.intranet.woody : 
+3. Et son fichier de zone dans le fichier db.intranet.woody : 
 ```
 $ORIGIN intranet.woody.
 $TTL 86400      ; 1 day
