@@ -158,22 +158,6 @@ SmartFTP est un client FTP qui permet de transférer des fichiers entre un ordin
 
 Au vu du tableau comparatif et des doléances du client, nous avons choisi d'implémenter Samba
 
-## Eléments de configuration
-
-Pour installer la solution, voici les étapes qu'il faudra suivre : 
-
-- [x] Installer Bind9. 
-- [x] Implémenter le SOA interne avec ses différentes fichiers de configuration et ses fichiers de zone.
-* Aller dans le fichier named.conf.options pour le modifier
-* Paramétrer les options
-* Créer le fichier de zone interne m1-3.ephec-ti.be
-* Créer le fichier reverse 0.16.172.in-addr.arpa
-* Rajouter ces deux fichiers de zone dans le fichier named.conf.default-zones 
-- [x] Implémenter le resolver 
-* Aller dans le fichier named.conf.local pour le modifier
-* Paramétrer les options
-* Toujours dans le fichier named.conf.local, paramétrer la zone interne m1-3.ephec-ti.be et la zone reverse 
-
 
 
 ## Sources
