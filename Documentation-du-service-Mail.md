@@ -49,7 +49,7 @@ Ils sont organisés de la manière suivante :
 
 - local.cf
 
--spamassassin
+- spamassassin
 
 
 # Maintenance
