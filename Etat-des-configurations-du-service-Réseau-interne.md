@@ -2,7 +2,7 @@
 
 Toutes les étapes de configuration ont été décrites  [ici](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-R%C3%A9seau-interne#el%C3%A9ments-de-configuration).  
 
-#### Dans le fichier named.conf du SOA interne : 
+## Dans le fichier named.conf du SOA interne : 
 1. On rajoute les options de configuration suivantes : 
 ```
 options {
@@ -74,7 +74,7 @@ $TTL 86400
 2		       PTR		ns.m1-3.ephec-ti.be.
 3		       PTR		db.m1-3.ephec-ti.be.
 ```
-#### Dans le fichier named.conf du resolver : 
+## Dans le fichier named.conf du resolver : 
 1. On rajoute les options de configuration suivantes :
 ```
 options {
@@ -166,7 +166,47 @@ logging {
         };
 };
 ```
-#### Implémentation de Samba : 
-1. Installation du paquet Samba `sudo apt install samba`
+## Implémentation de Samba : 
+1. Installation du paquet Samba 
+
+`sudo apt install samba`
+2. Le fichier /etc/samba/smb/conf permet de configurer Samba : 
+```
+[global]
+        server string = File Server
+        workgroup = SAMBA
+        security = user
+        server role= standalone server
+        map to guest = Bad User
+        include = /etc/samba/shares.conf
+        usershare allow guests = yes
+        hosts allow = 192.168.0.0/16
+        hosts deny = 0.0.0.0/0
+        log file = /var/log/samba/log.%m
+```
+3. Le fichier shares.conf décrit la politique de partage des fichiers : 
+```
+[Public Files]
+path = /share/public_files
+force user = smbuser
+force group = smbgroup
+create mask = 0664
+force create mode = 0664
+directory mask = 0775
+force directory mask = 0775
+public = yes
+writable = yes
+
+[Protected Files]
+path = /share/private_files
+force user = smbuser
+force group = smbgroup
+create mask = 0664
+force create mode = 0664
+directory mask = 0775
+force directory mask = 0775
+public = yes
+writable = no
+```
 
  
