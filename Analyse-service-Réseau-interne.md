@@ -156,7 +156,7 @@ SmartFTP est un client FTP qui permet de transférer des fichiers entre un ordin
 | Cyberduck  | FTP/SFTP/WebDAV/... | macOs/Windows | oui | Easy-to-use | Correcte | Un petit canard sympa |
 | SmartFTP  | FTP/SFTP/WebDAV/... | Windows | Non | Très complète | Correcte | Planification de téléchargement de fichiers |
 
-
+Au vu du tableau comparatif et des doléances du client, nous avons choisi d'implémenter Samba
 
 ## Eléments de configuration
 
@@ -173,6 +173,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 * Aller dans le fichier named.conf.local pour le modifier
 * Paramétrer les options
 * Toujours dans le fichier named.conf.local, paramétrer la zone interne m1-3.ephec-ti.be et la zone reverse 
+
 
 
 ## Sources
