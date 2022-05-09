@@ -170,6 +170,7 @@ logging {
 1. Installation du paquet Samba 
 
 `sudo apt install samba`
+
 2. Le fichier /etc/samba/smb/conf permet de configurer Samba : 
 ```
 [global]
