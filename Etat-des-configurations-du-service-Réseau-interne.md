@@ -1,6 +1,6 @@
 # Etat de fonctionnement
 
-Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse]). 
+Toutes les fonctionnalités ont été configurées [ici](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-R%C3%A9seau-interne#el%C3%A9ments-de-configuration). 
 
 Voici les fonctionnalités qui fonctionnent : 
 
