@@ -210,4 +210,13 @@ public = yes
 writable = no
 ```
 
+## Construire l'image à partir du Dockerfile
+`docker build -t <image>`
+
+## Créer un volume Docker
+`docker volume create <volume>`
+
+## Lancer le conteneur
+`docker start <container_name>`
+
  
