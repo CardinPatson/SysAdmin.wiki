@@ -168,6 +168,16 @@ OUTPUT : Filtre le flux qui contient l'ensemble des paquets sortant du réseau.
 
 FORWARD : Filtre le flux qui contient les paquets qui vont être retransmis à une autre entité. (par exemple un routeur)
 
+exemple d'autorisation des connections en HTTP et HTTPS et SSH sur le serveur web, et refuser tout le reste:
+
+sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+sudo iptables -A INPUT -p tcp --dport ssh -j ACCEPT
+sudo iptables -A INPUT -p tcp --dport 80 -j ACCEPT
+sudo iptables -A INPUT -p tcp --dport 443 -j ACCEPT
+sudo iptables -P INPUT DROP
+
+L’accès à la base de données est autorisé uniquement au serveur web et au serveur mail. 
+L'accès est bloqué à l'aide du firewall iptables.
 
 
 ## Sources
