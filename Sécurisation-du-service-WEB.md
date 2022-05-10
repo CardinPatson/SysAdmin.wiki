@@ -101,6 +101,7 @@ Pour configurer un serveur https, le paramètre SSL doit être activé sur le po
      ssl_certificate /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/fullchain.pem;
      ssl_certificate_key /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/privkey.pem;
 ```
+
 ### Installation d'un pare-feu
 Dans le vps : 
 - Installer UFW
