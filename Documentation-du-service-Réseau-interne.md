@@ -62,7 +62,7 @@ zone "intranet.woody" IN {
 |:------------|:------------|
 | `$ORIGIN intranet.woody.`      |  Permet de définir le domaine de notre zone interne         |
 | `@        IN SOA  ns.intranet.woody. marina.m1-3.ephec-ti.be. ();`        |       Permet de définir les paramètres de notre zone comme le délai d'expiration, le délai de rafraichissement, etc    | 
-|`@               IN      NS      ns.intranet.woody `      |       Permet de définir le name server de notre de notre zone intranet.woody   | 
+|`@               IN      NS      ns.intranet.woody `      |       Permet de définir le name server de notre zone intranet.woody   | 
 |`ns              IN      A       176.96.231.202 `    |          Permet de spécifier l'adresse du name server        |
 |`mail            IN      A       176.96.231.203` <br> `voip            IN      A       176.96.231.201` <br> `www             IN      A       176.96.231.202`|    Préciser les IP des autres enregistrements et CNAME       |
 
