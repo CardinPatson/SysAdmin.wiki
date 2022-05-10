@@ -182,7 +182,20 @@ ping intranet.woody # Devrait echouer pour un hote ne faisant par partie de l'in
 
 - Utilisation de l'outil wireshark qui nous permet d'analyser les requêtes dns pour notre zone interne
 
+
 ## Tester le fonctionnement du resolver
+
+Sur un des conteneurs qui représente un partie de l'entreprise
+```
+dig intranet.woody
+
+dig -x 192.168.0.5
+```
+Utilisez wireshark pour analyser le traffic vers le résolveur.
+
+```
+ping 192.168.0.5
+```
 
 
 ## Tester le partage de fichier samba
