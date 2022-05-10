@@ -60,6 +60,9 @@ L'utilisation d'un chiffrement est la meilleur façon de se protéger contre le 
 
 Le protocole HTTPS utilise le protocole SSL/TLS pour le cryptage et l'authentification.
 
+### 5. Sécurisation du réseau interne
+
+Installation d'un Firewall
 
 ## Choix des contre-mesures et justification.
 
@@ -153,6 +156,18 @@ Un logiciel comme fail2ban analyse les logs à la recherche de tentatives répé
 
 De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il
 fonctionne comme un antivirus et un antimalware.
+
+### Configuration d'un Firewall:
+
+Le firewall « iptables » a été configuré sur nos VPS selon les besoins et les services qui étaient présents sur ceux-ci.
+il existe 3 types de flux :
+
+INPUT : Filtre le flux qui contient l'ensemble des paquets entrant du réseau.
+
+OUTPUT : Filtre le flux qui contient l'ensemble des paquets sortant du réseau.
+
+FORWARD : Filtre le flux qui contient les paquets qui vont être retransmis à une autre entité. (par exemple un routeur)
+
 
 
 ## Sources
