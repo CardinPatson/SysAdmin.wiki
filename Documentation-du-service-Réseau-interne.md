@@ -45,8 +45,8 @@ On a les fichiers qui nous permettent de configurer notre zone:
 | `listen-on-v6 { none; };`      |  N'autorise l'écoute pour les adresses ipv6          |
 | `listen-on port 53 { any; };`         |       Permettre à tout le monde d'écouter sur le port 53    | 
 | ` allow-transfer {none;};`         |       Permet d'empêcher le transfert de zone car on n'a qu'un serveur pour la zone   | 
-|allow-recursion {none };      |            Car on ne veut pas rediriger les requêtes        |
-|recursion no:   |          Bloquer la recursion car notre zone ne doit pas transférer les requêtes        |
+|` allow-recursion {none };`      |            Car on ne veut pas rediriger les requêtes        |
+|`recursion no:`   |          Bloquer la recursion car notre zone ne doit pas transférer les requêtes        |
 
 Configuration de la zone 
 ```bash
