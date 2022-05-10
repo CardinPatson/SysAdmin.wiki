@@ -14,7 +14,7 @@ Qui contient la configuration du resolver situé sur un docker. Dans le named.co
 | `listen-on port 53 { any; };`         |       Permettre à tout le monde d'écouter sur le port 53    | 
 | ` allow-transfer {none;};`         |       Permet d'empêcher le transfert de zone car on n'a qu'un serveur pour la zone   | 
 |allow-recursion {<br>192.168.0.0/24;<br>192.168.1.0/24;<br>192.168.2.0/24;<br>192.168.3.0/24;<br>192.168.4.0/24;<br> 192.168.5.0/24;<br>127.0.0.1/32;<br>};      |            Car on veut  rediriger les requêtes vers les zones        |
-| `forwarders{<br>8.8.8.8<br>192.168.4.1; //secretaire<br>} ``      |           Car on veut utiliser le resolver de google comme serveur secondaire pour les requêtes        |
+| `forwarders{<br>8.8.8.8<br>192.168.4.1; //secretaire<br>} `      |           Car on veut utiliser le resolver de google comme serveur secondaire pour les requêtes        |
 | `dnssec-enable yes;dnssec-validation yes;`      |            Activer la sécurisation pour les requêtes dns        |
 
 Configuration de la zone dans le fichier named.conf
