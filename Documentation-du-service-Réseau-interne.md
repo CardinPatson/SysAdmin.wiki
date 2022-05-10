@@ -1,6 +1,6 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service WEB se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service interne se trouvent [ici](https://github.com/CardinPatson/SysAdmin/tree/master/services_internes). 
 
 Ils sont organisés de la manière suivante : 
 
