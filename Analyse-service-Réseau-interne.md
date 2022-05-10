@@ -219,6 +219,8 @@ https://whatis.techtarget.com/fr/definition/Cloud-prive-ou-Cloud-Interne-ou-Clou
 
 https://filezilla-project.org/
 
+https://doc.ubuntu-fr.org/samba_smb.conf
+
 
 
 
