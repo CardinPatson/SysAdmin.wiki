@@ -231,7 +231,11 @@ dig intranet.woody
 ```
 dig -x 192.168.0.3
 ```
-## Lancer le conteneur
-`docker start <container_name>`
+## Tester le partage de fichier
 
+1. Sur l'interface d'un linux, activer le partage et réseau et entrez la commande
+```
+smb://<ip_samba>
+```
+2. Vous verez les dossiers public et private qui sont partagé sur le réseau intranet.
  
