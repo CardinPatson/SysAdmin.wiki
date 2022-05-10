@@ -209,13 +209,28 @@ force directory mask = 0775
 public = yes
 writable = no
 ```
+## Construire les conteneur et les mettre en relation via le fichier [docker-compose](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/docker-compose.yml)
+```
+docker-compose up -d
+```
 
-## Construire l'image à partir du Dockerfile
-`docker build -t <image>`
+Une fois tous les conteneurs construit, Entrez dans l'un des conteneur représentant soit l'atelier soit le hangar (Une partie de l'entreprise)
 
-## Créer un volume Docker
-`docker volume create <volume>`
+```
+docker exec -it <nom_conteneur> /bin/bash
+```
 
+## Tester l'intranet
+```
+wget intranet.woody
+
+dig intranet.woody
+```
+
+## Tester la résolution inver
+```
+dig -x 192.168.0.3
+```
 ## Lancer le conteneur
 `docker start <container_name>`
 
