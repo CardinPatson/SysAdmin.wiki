@@ -209,12 +209,12 @@ force directory mask = 0775
 public = yes
 writable = no
 ```
-## Construire les conteneur et les mettre en relation via le fichier [docker-compose](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/docker-compose.yml)
+## Construire les conteneurs et les mettre en relation via le fichier [docker-compose](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/docker-compose.yml)
 ```
 docker-compose up -d
 ```
 
-Une fois tous les conteneurs construit, Entrez dans l'un des conteneur représentant soit l'atelier soit le hangar (Une partie de l'entreprise)
+Une fois tous les conteneurs construits, entrez dans l'un des conteneurs représentants soit l'atelier soit le hangar (une partie de l'entreprise)
 
 ```
 docker exec -it <nom_conteneur> /bin/bash
@@ -227,15 +227,15 @@ wget intranet.woody
 dig intranet.woody
 ```
 
-## Tester la résolution inver
+## Tester la résolution inverse
 ```
 dig -x 192.168.0.3
 ```
 ## Tester le partage de fichier
 
-1. Sur l'interface d'un linux, activer le partage et réseau et entrez la commande
+1. Sur l'interface d'un linux, activer le partage réseau et entrez la commande
 ```
 smb://<ip_samba>
 ```
-2. Vous verez les dossiers public et private qui sont partagé sur le réseau intranet.
+2. Vous verrez les dossiers public et private qui sont partagés sur le réseau intranet.
  
