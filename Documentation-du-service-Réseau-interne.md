@@ -20,7 +20,7 @@ Qui contient la configuration du resolver situé sur un docker. Dans le named.co
 Configuration de la zone dans le fichier named.conf
 ```bash
 zone "m1-3.ephec-ti.be." IN {
-        type forward;                     // car notre resolver doit rediriger les requêtes destiné à notre zone interne vers notre domaine 
+        type forward;                     // car notre resolver doit rediriger les requêtes destinées à notre zone interne vers notre domaine 
         forwarders { 176.96.231.203; };
         forward only;
 };
