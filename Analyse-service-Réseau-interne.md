@@ -3,10 +3,10 @@
 L'entreprise WoodyToys comporte plusieurs postes : 
 - un atelier où sont fabriqués les jouets
 - un hangar de stockage d’où partent les produits vers les revendeurs
-- le bureau du directeur
 - le bureau des comptables
 - le bureau des commerciaux
 - le bureau de la secrétaire
+- le bureau du directeur
 
 Tous ces postes doivent être accessibles en interne mais doivent également pouvoir accéder à Internet.
 
@@ -22,7 +22,7 @@ Pour ce faire, il faudra donc
 * Penser à un plan d'adressage adéquat
 * Mettre en place un resolver, responsable des requêtes des employés
 * Mettre en place un serveur de fichiers partagés
-* Mettre en place un proxy
+
 
 Ces 4 serveurs seront placés en zone sécurisée et n'ont pas accès à internet pour des raisons de sécurité. 
 Les requêtes des employés vers internet seront gérées par un forwarder placé en zone DMZ. 
@@ -91,12 +91,12 @@ dnsmasq a de faibles exigences en matière de ressources système, peut fonction
 
 Bind9 bénéficie de plusieurs avantages importants, qui en font de loin le serveur DNS le plus populaire sur Internet. Il bénéficie dès lors d'une documentation très fournie ce qui est loin d'être négligeable dans notre cas.
 
-* Sa large utilisation vient du fait que Bind est une norme de facto pour le DNS dans les systèmes Linux et est activement pris en charge par une grande communauté open source.
-* Bind est utilisé dans des millions de serveurs DNS de production et est connu pour son fonctionnement stable et prévisible.
-* Bind prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows
-* Bind est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS des base.
+* Sa large utilisation vient du fait que Bind9 est une norme de facto pour le DNS dans les systèmes Linux et est activement pris en charge par une grande communauté open source.
+* Bind9 est utilisé dans des millions de serveurs DNS de production et est connu pour son fonctionnement stable et prévisible.
+* Bind9 prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows
+* Bind9 est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS des base.
 
-BIND fournit également des outils qui aident à gérer un système DNS, notamment :
+Bind9 fournit également des outils qui aident à gérer un système DNS, notamment :
 
 * dig - permet aux utilisateurs d'exécuter des requêtes DNS et d'afficher la sortie du serveur.
 * host - convertit les noms d'hôtes en adresses IP.
