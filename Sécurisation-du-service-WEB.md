@@ -99,7 +99,8 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
 ```
 - Pour activer HTTPS il faut obtenir un certificat à partir d'un autorité de certification. Certbot va automatiser la création et l'installation des certificats.
      - Installation de certbot `$ sudo snap install --classic certbot`
-     - Obtenir un certificat et demander à Certbot de modifier automatiquement la configuration nginx en activant HTTPS  `$ sudo certbot --nginx`
+     - Obtenir un certificat et demander à Certbot de modifier automatiquement la configuration nginx en activant HTTPS  
+`$ sudo certbot --nginx`
      - Test du renouvellement automatique `$ sudo certbot renouveler --dry-run` (permet de renouveler automatiquement les certificats avant expiration)
 - Les emplacements du certificat du serveur et des fichiers de clé privée doivent être spécifiés
 ```
