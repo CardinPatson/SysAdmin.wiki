@@ -111,7 +111,7 @@ Pour activer HTTPS il faut obtenir un certificat à partir d'un autorité de cer
 `$ sudo certbot renouveler --dry-run` permet de renouveler automatiquement les certificats avant expiration.
 
 
-les emplacements du certificat du serveur et des fichiers de clé privée doivent être spécifiés
+Les emplacements du certificat du serveur et des fichiers de clé privée doivent être spécifiés
 ```
      ssl_certificate /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/fullchain.pem;
      ssl_certificate_key /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/privkey.pem;
