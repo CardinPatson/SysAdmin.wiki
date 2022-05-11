@@ -92,26 +92,26 @@ En définissant un port différent (22 par défaut), on minimise le risque d'acc
 # Choix des contre-mesures et justification.
 
 ### Sécurisation du site www et du site b2b en mettant en place https
-Pour configurer un serveur https, le paramètre SSL doit être activé sur le port 443.
+- Pour configurer un serveur https, le paramètre SSL doit être activé sur le port 443.
 ```
      listen       443 ssl http2;
      server_name  wwww.m1-3.ephec-ti.be m1-3.ephec-ti.be;
 ```
-Pour activer HTTPS il faut obtenir un certificat à partir d'un autorité de certification. Certbot va automatiser la création et l'installation des certificats.
-- Installation de certbot
+- Pour activer HTTPS il faut obtenir un certificat à partir d'un autorité de certification. Certbot va automatiser la création et l'installation des certificats.
+     - Installation de certbot
 
 `$ sudo snap install --classic certbot`
 
-- Obtenir un certificat et demander à Certbot de modifier automatiquement la configuration nginx en activant HTTPS
+     - Obtenir un certificat et demander à Certbot de modifier automatiquement la configuration nginx en activant HTTPS
 
 `$ sudo certbot --nginx` 
 
-- Test du renouvellement automatique
+     - Test du renouvellement automatique
 
 `$ sudo certbot renouveler --dry-run` permet de renouveler automatiquement les certificats avant expiration.
 
 
-Les emplacements du certificat du serveur et des fichiers de clé privée doivent être spécifiés
+- Les emplacements du certificat du serveur et des fichiers de clé privée doivent être spécifiés
 ```
      ssl_certificate /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/fullchain.pem;
      ssl_certificate_key /etc/nginx/ssl/live/b2b.m1-3.ephec-ti.be/privkey.pem;
