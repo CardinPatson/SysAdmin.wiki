@@ -21,7 +21,7 @@ Il s'agit d'implémenter une infrastructure mail classique avec
 
 ## Comparatif (non finalisé)
 #### SMTP
-| Solution |OS  |IPv6	| Documentation	|  Prix	| Particularités |
+| Solution | OS  | IPv6	| Documentation	|  Prix	| Particularités |
 |---   |---	|---	|---	|---	|---   |
 |Postfix | Unix |  oui 	|  Complète | Gratuit/Opensource | deuxième serveur de messagerie le plus populaire derrière Exim |
 |Exim 	 | Unix|  oui	|  Complète | Gratuit/Opensource |  MTA par défaut de Debian GNU/Linux    |
@@ -29,11 +29,11 @@ Il s'agit d'implémenter une infrastructure mail classique avec
 |SendMail | Unix, Windows|  oui |  Complète | Gratuit/Opensource | Le ver Morris, un des premiers vers informatiques a profité d'une porte dérobée, utilisée en débogage pour se propager |
 
 #### POP/IMAP
-| Solution |OS  |IPv6	| Documentation	|  Prix	| Particularités |
-|---   |---	|---	|---	|---	|---   |---   |
-|Dovecot |   	|   	|   	|   	|Gratuit/Opensource|   |
-|hMail  	|   	|   	|   	|   	|
-|DBMail 	|   	|   	|   	|   	|
+| Solution | OS  | IPv6	| Documentation	|  Prix	| Particularités |
+|---   |---	|---	|---	|---	|---   |
+|Dovecot |   	|   	|   	|   	|Gratuit/Opensource|
+|hMail  	|   	|   	|   	|   	|   |
+|DBMail 	|   	|   	|   	|   	|   |
 
 
 
@@ -54,8 +54,16 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 Sources
 
--https://alternativeto.net/software/postfix/
+https://alternativeto.net/software/postfix/
+
 https://alternativeto.net/software/dovecot/
+
 https://fr.wikipedia.org/wiki/Sendmail
+
 https://fr.wikipedia.org/wiki/Qmail
+
 https://fr-academic.com/dic.nsf/frwiki/1393258
+
+https://en.wikipedia.org/wiki/Postfix_(software)
+
+https://www.dovecot.org/
