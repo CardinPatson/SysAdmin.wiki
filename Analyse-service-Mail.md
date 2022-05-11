@@ -7,20 +7,20 @@ Il s'agit d'implémenter une infrastructure mail classique avec
 - un serveur POP/IMAP pour la récupération des mails
 
 # Identification et comparaison des solutions possibles
-* Serveur SMTP
+#### Serveur SMTP
 - Postfix : Postfix est un MTA, Mail Transfer Agent. Il est rapide, facile à administrer et sécurisé.
 - Mail-in-a-box : Son objectif est de permettre à tout utilisateur de transformer un nouveau système cloud en un serveur de messagerie. Il est donc MTA et MDA à la fois.
 - Exim : Le nom signifie EXperimental Internet Mailer. Basé au départ sur smail, il est l'un des MTA les plus flexibles et robustes.
 - qmail : Il possède une architecture modulaire, efficace et sécurisé grâce à un ensemble de commandes simples.
 - SendMail : Sendmail est très flexible et supporte un large éventail de moyens de transfert et de livraison de mails mais est très critiqué pour sa lenteur, sa complexité et sa maintenance difficile.
 
-* Serveur POP/IMAP
+#### Serveur POP/IMAP
 - Dovecot : Ecrit pour les systèmes de type Linux/UNIX, Dovecot a été conçu avec principalement une politique de sécurité. Aussi bien utilisé pour les petites que pour les grandes installations, il est rapide, simple à mettre en place et ne nécessite que très peu de mémoire et aucune administration particulière.
 - hMail : Gratuit et opensource, c'est un serveur de messagerie complet qui prend en charge IMAP, SMTP et POP3. Il peut se connecter à l'antivirus pour analyser tous les emails entrants et sortants.
 - DBMail : Rapide et évolutif, ce serveur IMAP4 et POP3 stocke les emails et les utilisateurs dans une base de données Postgresql, MySQL ou SQLite.
 
 ## Comparatif (non finalisé)
-* SMTP
+#### SMTP
 | Solution |OS  |IPv6	| Documentation	|  Prix	| Particularités |
 |---   |---	|---	|---	|---	|---   |---   |
 |Postfix | Unix |  oui 	|  Complète |Gratuit/Opensource | deuxième serveur de messagerie le plus populaire derrière Exim |
@@ -28,7 +28,7 @@ Il s'agit d'implémenter une infrastructure mail classique avec
 |qmail  | Unix |   ?	|   Correcte|Lociciel libre | À ce jour, aucune faille de sécurité n'a été trouvée  |
 |SendMail | Unix, Windows|  oui |  Complète | Gratuit/Opensource |Le ver Morris, un des premiers vers informatiques a profité d'une porte dérobée, utilisée en débogage pour se propager |
 
-* POP/IMAP
+####POP/IMAP
 | Solution |OS  | Taille |IPv6	| Documentation	|  Prix	| Particularités |
 |---   |---	|---	|---	|---	|---   |---   |
 |Dovecot |   	|   	|   	|   	|Gratuit/Opensource|   |
