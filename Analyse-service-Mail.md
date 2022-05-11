@@ -8,7 +8,7 @@ Il s'agit d'implémenter une infrastructure mail classique avec
 
 # Identification et comparaison des solutions possibles
 #### Serveur SMTP
-- Postfix : Postfix est un MTA, Mail Transfer Agent. Il est rapide, facile à administrer et sécurisé.
+- Postfix : Postfix est un agent MTA, Mail Transfer Agent. Il est rapide, facile à administrer et sécurisé.
 - Mail-in-a-box : Son objectif est de permettre à tout utilisateur de transformer un nouveau système cloud en un serveur de messagerie. Il est donc MTA et MDA à la fois.
 - Exim : Le nom signifie EXperimental Internet Mailer. Basé au départ sur smail, il est l'un des MTA les plus flexibles et robustes.
 - qmail : Il possède une architecture modulaire, efficace et sécurisé grâce à un ensemble de commandes simples.
@@ -35,24 +35,17 @@ Il s'agit d'implémenter une infrastructure mail classique avec
 |Dovecot | GNU/Linux/BSD/MacOsX | Oui|  Très complète 	|  Gratuit/Opensource	| Capacité d'auto-guérison |
 |hMail  |  Windows | Oui|  Correcte 	|   Gratuit/Opensource	| Anti-Spam intégré  |
 |Cyrus |  Unix |  Oui|  Correcte |  Gratuit/Opensource | Gestion de très grandes quantités de comptes de courrier électronique  |
-|Courier | Linux  |  Oui   |   Pas énorme  |  Version d'essai gratuite   | Sa seule limitation pratique est le réseau disponible et la bande passante.    |
-
-
+|Courier | Linux  |  Oui |  Pas énorme  |  Version d'essai gratuite   | Sa seule limitation pratique est le réseau disponible et la bande passante.    |
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
-
+Pour la partie SMTP, nous avons choisi d'implémenter Postfix. C'est un serveur orienté sécurité, et c'est indispensable de nos jours. De plus, la documentation est très fournie car c'est l'un des serveurs les plus populaires. 
+Postfix ne gère que la partie SMTP, c'est-à-dire l'envoi du courrier, pour la réception, on fera appel à un autre serveur.
+Pour la partie POP/IMAP, c'est-à-dire la réception, nous avons choisi Dovecot. Lui aussi axé sur la sécurité, ses nombreuses fonctionnalités en font le serveur POP/IMAP le plus populaire. Il est également très facile à configurer, sollicite peu la mémoire et ne nécessite pas d'exigences particulières en matière d'administration.
 
 ## Eléments de configuration
 
-Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
 
 Sources
 
@@ -83,3 +76,11 @@ https://www.courier-mta.org/imap/
 http://www.courier-mta.org/
 
 https://www.logiciels.pro/logiciel-saas/courier/
+
+http://irp.nain-t.net/doku.php/200messagerie:010postfix1:start
+
+https://doc.ubuntu-fr.org/postfix
+
+http://www.postfix.org/
+
+https://www.plesk.com/wiki/dovecot/
