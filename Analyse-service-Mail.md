@@ -17,23 +17,25 @@ Il s'agit d'implémenter une infrastructure mail classique avec
 #### Serveur POP/IMAP
 - Dovecot : Ecrit pour les systèmes de type Linux/UNIX, Dovecot a été conçu avec principalement une politique de sécurité. Aussi bien utilisé pour les petites que pour les grandes installations, il est rapide, simple à mettre en place et ne nécessite que très peu de mémoire et aucune administration particulière.
 - hMail : Gratuit et opensource, c'est un serveur de messagerie complet qui prend en charge IMAP, SMTP et POP3. Il peut se connecter à l'antivirus pour analyser tous les emails entrants et sortants.
-- DBMail : Rapide et évolutif, ce serveur IMAP4 et POP3 stocke les emails et les utilisateurs dans une base de données Postgresql, MySQL ou SQLite.
+- Cyrus : Objectif de fiabilité et d'extensibilité optimales
+- Courier : Avec une évolutivité horizontale pratiquement infinie, ce serveur d'entreprise rapide et évolutif utilise Maildir, une structure de répertoires particulière utilisées pour sauvegarder les mails. 
 
 ## Comparatif (non finalisé)
 #### SMTP
 | Solution | OS  | IPv6	| Documentation	|  Prix	| Particularités |
 |---   |---	|---	|---	|---	|---   |
-|Postfix | Unix |  oui 	|  Complète | Gratuit/Opensource | deuxième serveur de messagerie le plus populaire derrière Exim |
-|Exim 	 | Unix|  oui	|  Complète | Gratuit/Opensource |  MTA par défaut de Debian GNU/Linux    |
+|Postfix | Unix |  Oui|  Complète | Gratuit/Opensource | deuxième serveur de messagerie le plus populaire derrière Exim |
+|Exim 	 | Unix|  Oui|  Complète | Gratuit/Opensource |  MTA par défaut de Debian GNU/Linux    |
 |qmail  | Unix |   ?	|   Correcte | Lociciel libre | À ce jour, aucune faille de sécurité n'a été trouvée  |
-|SendMail | Unix, Windows|  oui |  Complète | Gratuit/Opensource | Le ver Morris, un des premiers vers informatiques a profité d'une porte dérobée, utilisée en débogage pour se propager |
+|SendMail | Unix, Windows|  Oui|  Complète | Gratuit/Opensource | Le ver Morris, un des premiers vers informatiques a profité d'une porte dérobée, utilisée en débogage pour se propager |
 
 #### POP/IMAP
 | Solution | OS  | IPv6	| Documentation	|  Prix	| Particularités |
 |---   |---	|---	|---	|---	|---   |
-|Dovecot |   	|   	|   	|   	|Gratuit/Opensource|
-|hMail  	|   	|   	|   	|   	|   |
-|DBMail 	|   	|   	|   	|   	|   |
+|Dovecot | GNU/Linux/BSD/MacOsX | Oui|  Très complète 	|  Gratuit/Opensource	| Capacité d'auto-guérison |
+|hMail  |  Windows | Oui|  Correcte 	|   Gratuit/Opensource	| Anti-Spam intégré  |
+|Cyrus |  Unix |  Oui|  Correcte |  Gratuit/Opensource | Gestion de très grandes quantités de comptes de courrier électronique  |
+|Courier | Linux  |  Oui   |   Pas énorme  |  Version d'essai gratuite   | Sa seule limitation pratique est le réseau disponible et la bande passante.    |
 
 
 
@@ -67,3 +69,17 @@ https://fr-academic.com/dic.nsf/frwiki/1393258
 https://en.wikipedia.org/wiki/Postfix_(software)
 
 https://www.dovecot.org/
+
+https://www.logiciels.pro/logiciel-saas/dovecot/#:~:text=Nous%20avons%20identifi%C3%A9%20pr%C3%A8s%20de,43%20euros%20par%20licence%20utilisateur.
+
+http://fr.softoware.org/apps/download-dovecot-for-linux.html
+
+https://fr.wikipedia.org/wiki/Cyrus_(logiciel)
+
+https://www.courier-mta.org/imap/
+
+https://www.courier-mta.org/imap/
+
+http://www.courier-mta.org/
+
+https://www.logiciels.pro/logiciel-saas/courier/
