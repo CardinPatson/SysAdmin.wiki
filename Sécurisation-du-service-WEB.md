@@ -99,10 +99,15 @@ Pour configurer un serveur https, le paramètre SSL doit être activé sur le po
 ```
 Pour activer HTTPS il faut obtenir un certificat à partir d'un autorité de certification. Certbot va automatiser la création et l'installation des certificats.
 - Installation de certbot
+
 `$ sudo snap install --classic certbot`
+
 - Obtenir un certificat et demander à Certbot de modifier automatiquement la configuration nginx en activant HTTPS
+
 `$ sudo certbot --nginx` 
+
 - Test du renouvellement automatique
+
 `$ sudo certbot renouveler --dry-run` permet de renouveler automatiquement les certificats avant expiration.
 
 
