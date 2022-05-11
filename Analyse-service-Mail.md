@@ -46,6 +46,24 @@ Pour la partie POP/IMAP, c'est-à-dire la réception, nous avons choisi Dovecot.
 
 ## Eléments de configuration
 
+Pour installer la solution, voici les étapes qu'il faudra suivre :
+
+- Création d'une base de données et de ses différentes tables
+     - Insertion du domaine et des utilisateurs tests
+- Installation de Postfix 
+     - Compléter la configuration principale pour préciser les restrictions, la sécurisation (SSL/TLS, DKIM et les logs), SpamAssassin et pour lier l'authentification à Dovecot.
+     - Configuration de mysql avec Postfix
+- Installation et configuration de SpamAssassin
+- Installation de Dovecot
+     - Compléter la configuration principale pour préciser l'authentification, la Mailbox et la sécurisation SSL/TLS.
+- Installation d'OpenDKim
+     - Compléter la configuration principale
+     - Générer la clé OpenDKim 
+     - Rajouter les fichiers KeyTable, TrustedHosts et Signing Table.
+- Configurer le FireWall pour rediriger les mails.
+
+
+
 
 
 Sources
