@@ -41,6 +41,7 @@ Il s'agit d'implémenter une infrastructure mail classique avec
 
 Pour la partie SMTP, nous avons choisi d'implémenter Postfix. C'est un serveur orienté sécurité, et c'est indispensable de nos jours. De plus, la documentation est très fournie car c'est l'un des serveurs les plus populaires. 
 Postfix ne gère que la partie SMTP, c'est-à-dire l'envoi du courrier, pour la réception, on fera appel à un autre serveur.
+
 Pour la partie POP/IMAP, c'est-à-dire la réception, nous avons choisi Dovecot. Lui aussi axé sur la sécurité, ses nombreuses fonctionnalités en font le serveur POP/IMAP le plus populaire. Il est également très facile à configurer, sollicite peu la mémoire et ne nécessite pas d'exigences particulières en matière d'administration.
 
 ## Eléments de configuration
