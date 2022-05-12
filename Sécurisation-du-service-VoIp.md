@@ -3,14 +3,18 @@ Dès lors, le risque de sécurité de la VoIPl est lié à la probabilité de pe
 
 #### Identification des risques
 
-- DDoS
+- DDoS (Distributed Denial of Service)
+Le but d'une attaque de type DDos est de rendre indisponible un service afin d'empêcher les utilisateurs de l'utiliser. Dans ce cadre-ci, un réseau de botnets inonde les services VoiP de demandes de données ou de connexion, les rendant inopérants.
 
 - Détournement d'enregistrement
 
 - Falsification d'appels
 
 - Vishing
+L'usurpation d'identité basé sur la VoiP est un processus par lequel un pirate vous appelle en se faisant 
 
+- Attaques Man-in-the-Middle
+Quelqu'un de mal intentionné s'insère entre le réseau VoiP et la destination prévue de l'appel
 
 - Phreaking
 
@@ -20,11 +24,14 @@ Similaire aux tentatives de Phishing et autres spams dans les emails Ces appels 
 - Trafic lié à Internet
 
 #### Contre-mesures contrant les risques identifiés
-- SPIT
-- VPN
-- DDos :connexion internet distincte et dédiée uniquement à la VoiP
+- DDos 
+     - Connexion internet distincte et dédiée uniquement à la VoiP
+     - Chiffrement
 Mise en place de listes de numéros autorisés et non autorisés. 
 test de Turing
+- SPIT
+- VPN
+
 - Phreaking 
 contrôle d'accès et mot de passe renforcés
 sensibilisation du personnel aux risques
