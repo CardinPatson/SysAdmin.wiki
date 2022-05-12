@@ -4,6 +4,7 @@ Dès lors, le risque de sécurité de la VoIPl est lié à la probabilité de pe
 #### Identification des risques
 
 - DDoS (Distributed Denial of Service)
+
 Le but d'une attaque de type DDos est de rendre indisponible un service afin d'empêcher les utilisateurs de l'utiliser. Dans ce cadre-ci, un réseau de botnets inonde les services VoiP de demandes de données ou de connexion, les rendant inopérants.
 
 - Détournement d'enregistrement
@@ -11,7 +12,7 @@ Le but d'une attaque de type DDos est de rendre indisponible un service afin d'e
 - Falsification d'appels
 
 - Vishing
-L'usurpation d'identité basé sur la VoiP est un processus par lequel un pirate vous appelle en se faisant 
+L'usurpation d'identité basé sur la VoiP est un processus par lequel un pirate vous appelle en se faisant passer pour une source de confiance afin de soutirer des informations sensibles (mots de passe,, numéros de cartes de crédit...)
 
 - Attaques Man-in-the-Middle
 Quelqu'un de mal intentionné s'insère entre le réseau VoiP et la destination prévue de l'appel
@@ -19,7 +20,7 @@ Quelqu'un de mal intentionné s'insère entre le réseau VoiP et la destination 
 - Phreaking
 
 - SPIT (SPam over Internet Telephony)
-Similaire aux tentatives de Phishing et autres spams dans les emails Ces appels SPAM sont des attaques qui effectuent des appels automatiques et lancent un enregistrement lorsque le service concerné décroche.
+Similaire aux tentatives de Phishing et autres spams dans les emails. Ces appels SPAM sont des attaques qui effectuent des appels automatiques et lancent un enregistrement lorsque le service concerné décroche.
 
 - Trafic lié à Internet
 
@@ -29,6 +30,7 @@ Similaire aux tentatives de Phishing et autres spams dans les emails Ces appels 
      - Chiffrement
 Mise en place de listes de numéros autorisés et non autorisés. 
 test de Turing
+
 - SPIT
 - VPN
 
@@ -40,9 +42,9 @@ cryptage des informations transmises
 analyse complète et régulière du trafic
 vérification régulière des factures
 - Vishing
-Eviter de fournir des informations par téléphone à toute personne prétendant appartenir à un organisme sensible (Banque, Mutuelle, Sécurité Sociale...)
-Rejoindre le registre des numéros de téléphone exclus
-ne pas répondre aux invites vocales via des réponses vocales ou des tonalités
+     - Eviter de fournir des informations par téléphone à toute personne prétendant appartenir à un organisme sensible (Banque, Mutuelle, Sécurité Sociale...)
+     - Rejoindre le registre des numéros de téléphone exclus
+     - ne pas répondre aux invites vocales via des réponses vocales ou des tonalités
 * Choix des contre-mesures et justification.
 
 #### Identification des risques résiduels (non-couverts par des contre-mesures)
