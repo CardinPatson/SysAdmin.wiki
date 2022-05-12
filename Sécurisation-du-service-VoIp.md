@@ -3,32 +3,40 @@ Dès lors, le risque de sécurité de la VoIPl est lié à la probabilité de pe
 
 ### Identification des risques
 
-- DDoS (Distributed Denial of Service): Le but d'une attaque de type DDos est de rendre indisponible un service en submergeant toute la bande passante afin d'empêcher les utilisateurs de l'utiliser. Dans ce cadre-ci, un réseau de botnets inonde les services VoiP de demandes de données ou de connexion, les rendant inopérants.
+##### DDoS (Distributed Denial of Service)
+Le but d'une attaque de type DDos est de rendre indisponible un service en submergeant toute la bande passante afin d'empêcher les utilisateurs de l'utiliser. Dans ce cadre-ci, un réseau de botnets inonde les services VoiP de demandes de données ou de connexion, les rendant inopérants.
 
-- Attaques Man-in-the-middle : L'attaquant intercepte le trafic des messages SIP de signalisation d'appel et se fait passer pour l'appelant. Il peut, dès lors, détourner des appels via un serveur de redirection.
+##### Attaques Man-in-the-middle
+L'attaquant intercepte le trafic des messages SIP de signalisation d'appel et se fait passer pour l'appelant. Il peut, dès lors, détourner des appels via un serveur de redirection.
 
-- Call Tracking : Cette attaque traque les terminaux. Elle récupère les messages INVITE et BYE en écoutant le réseau et peut ainsi récolter des informations comme l'heure, le temps de la conversation et les protagonistes.
+##### Call Tracking
+Cette attaque traque les terminaux. Elle récupère les messages INVITE et BYE en écoutant le réseau et peut ainsi récolter des informations comme l'heure, le temps de la conversation et les protagonistes.
 
-- SPIT (SPam over Internet Telephony) : Similaire aux tentatives de Phishing et autres spams dans les emails. Ces appels SPAM sont des attaques qui effectuent des appels automatiques et lancent un enregistrement lorsque le service concerné décroche.
+##### SPIT (SPam over Internet Telephony)
+Similaire aux tentatives de Phishing et autres spams dans les emails. Ces appels SPAM sont des attaques qui effectuent des appels automatiques et lancent un enregistrement lorsque le service concerné décroche.
 
-- Vishing (hameçonnage vocal) : L'usurpation d'identité basé sur la VoiP est un processus par lequel un pirate vous appelle en se faisant passer pour une source de confiance afin de soutirer des informations sensibles (mots de passe,, numéros de cartes de crédit...)
+##### Vishing (hameçonnage vocal)
+L'usurpation d'identité basé sur la VoiP est un processus par lequel un pirate vous appelle en se faisant passer pour une source de confiance afin de soutirer des informations sensibles (mots de passe,, numéros de cartes de crédit...)
 
-- Logiciels malveillants et virus : Tout comme n'importe quel application Internet, la VoiP est vulnérable aux vers, virus et autres malwares. Bon nombre de ces programmes malveillants peuvent créer des portes dérobées dans le système ce qui permet à leurs auteurs d'écouter les appels et de voler des informations importantes.
+##### Logiciels malveillants et virus
+Tout comme n'importe quel application Internet, la VoiP est vulnérable aux vers, virus et autres malwares. Bon nombre de ces programmes malveillants peuvent créer des portes dérobées dans le système ce qui permet à leurs auteurs d'écouter les appels et de voler des informations importantes.
 
-- Écoutes clandestines (eavesdropping): Un attaquant avec un accès au réseau VoiP peut sniffer le trafic et décoder la conversation vocale.
+##### Écoutes clandestines (eavesdropping)
+Un attaquant avec un accès au réseau VoiP peut sniffer le trafic et décoder la conversation vocale.
 
-- VOMIT (Voice Over Misconfigured Internet Telephones)
+##### VOMIT (Voice Over Misconfigured Internet Telephones)
 
-- Injection de paquets : les pirates tentent de perturber les appels en cours, soit en injectant des paquets de bruit ce qui rend la qualité instable, soit en retardant la livraison des paquets ce qui rend la communication inégale et instaure de longues périodes de silence.
+##### Injection de paquets
+Les pirates tentent de perturber les appels en cours, soit en injectant des paquets de bruit ce qui rend la qualité instable, soit en retardant la livraison des paquets ce qui rend la communication inégale et instaure de longues périodes de silence.
 
-- Phreaking : Les pirates pénètrent dans le système VoiP afin de passer des appels interurbains, de modifier les forfaits d'appels, d'ajouter plus de crédits de compte et de passer les appels téléphoniques supplémentaires qu'ils souhaitent, au frais de l'utilisateur.
+##### Phreaking
+Les pirates pénètrent dans le système VoiP afin de passer des appels interurbains, de modifier les forfaits d'appels, d'ajouter plus de crédits de compte et de passer les appels téléphoniques supplémentaires qu'ils souhaitent, au frais de l'utilisateur.
 
 
 ### Contre-mesures contrant les risques identifiés
 ##### DDos 
 Quelques mesures à mettre en place : 
 - Connexion internet distincte et dédiée uniquement à la VoiP
-
 
 ##### Attaques Man-in-the-Middle
 Les mesures à mettre en place : 
@@ -67,6 +75,9 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
 Utliser un fournisseur VoiP qui crypte les appels avant qu'ils ne soient envoyés
 
 * Choix des contre-mesures et justification.
+
+Fail2ban
+
 
 #### Identification des risques résiduels (non-couverts par des contre-mesures)
 
