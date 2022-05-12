@@ -7,15 +7,13 @@ Dès lors, le risque de sécurité de la VoIPl est lié à la probabilité de pe
 
 Le but d'une attaque de type DDos est de rendre indisponible un service afin d'empêcher les utilisateurs de l'utiliser. Dans ce cadre-ci, un réseau de botnets inonde les services VoiP de demandes de données ou de connexion, les rendant inopérants.
 
-- Détournement d'enregistrement
-
-- Falsification d'appels
-
 - Vishing
 L'usurpation d'identité basé sur la VoiP est un processus par lequel un pirate vous appelle en se faisant passer pour une source de confiance afin de soutirer des informations sensibles (mots de passe,, numéros de cartes de crédit...)
 
 - Attaques Man-in-the-Middle
-Quelqu'un de mal intentionné s'insère entre le réseau VoiP et la destination prévue de l'appel
+Quelqu'un de mal intentionné s'insère entre le réseau VoiP et la destination prévue de l'appel ce qui peut amener à différents cas de figure.
+     - Falsification d'appels
+     - Détournement d'enregistrement
 
 - Phreaking
 
@@ -45,6 +43,9 @@ vérification régulière des factures
      - Eviter de fournir des informations par téléphone à toute personne prétendant appartenir à un organisme sensible (Banque, Mutuelle, Sécurité Sociale...)
      - Rejoindre le registre des numéros de téléphone exclus
      - ne pas répondre aux invites vocales via des réponses vocales ou des tonalités
+- Attaques Man-in-the-Middle
+     - Eviter les réseaux Wifi publics et non sécurisés
+     - Cryptage WAP/WEP fort sur les points d'accès
 * Choix des contre-mesures et justification.
 
 #### Identification des risques résiduels (non-couverts par des contre-mesures)
