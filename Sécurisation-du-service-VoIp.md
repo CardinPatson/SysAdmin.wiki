@@ -32,6 +32,7 @@ Les pirates pénètrent dans le système VoiP afin de passer des appels interurb
 
 
 ## Contre-mesures contrant les risques identifiés
+
 Quelques contre-mesures générales peuvent être mises en place afin de garantir la sécurité du système VoiP.
 - Cryptage des données 
 - Des mots de passe forts et variés
@@ -73,7 +74,7 @@ En plus des contre-mesures décrites ci-dessus, il ne faut pas négliger l'insta
 #### Phreaking 
 Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaques, il faut garder à l'esprit les contre-mesures générales décrites plus haut ainsi que des vérifications régulières du trafic et bien sûr des factures
 
-* Choix des contre-mesures et justification.
+## Choix des contre-mesures et justification.
 
 - Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.`
      - Installation de fail2ban `sudo apt install fail2ban`
