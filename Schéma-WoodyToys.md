@@ -1,6 +1,6 @@
 # schéma WoodyToys global
 
-![schema](https://user-images.githubusercontent.com/74672498/160838360-90cecfbd-aba9-45a3-b435-af8c472b4d79.png)
+![schema](https://github.com/CardinPatson/SysAdmin/blob/master/schema.png)
 
 # Service implémenté 
 
