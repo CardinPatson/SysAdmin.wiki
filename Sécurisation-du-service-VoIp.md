@@ -3,7 +3,7 @@ Dès lors, le risque de sécurité de la VoIPl est lié à la probabilité de pe
 
 ## Identification des risques
 
-#### DDoS (Distributed Denial of Service)
+- DDoS (Distributed Denial of Service)
 Le but d'une attaque de type DDos est de rendre indisponible un service en submergeant toute la bande passante afin d'empêcher les utilisateurs de l'utiliser. Dans ce cadre-ci, un réseau de botnets inonde les services VoiP de demandes de données ou de connexion, les rendant inopérants.
 
 #### Attaques Man-in-the-middle
