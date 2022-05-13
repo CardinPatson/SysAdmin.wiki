@@ -52,11 +52,12 @@ En plus des contre-mesures décrites ci-dessus, il faut :
 #### SPIT
 En plus des contre-mesures décrites ci-dessus, il faut envisager l'implémentation d'un pare-feu. 
 #### Vishing
-     - Eviter de fournir des informations par téléphone à toute personne prétendant appartenir à un organisme sensible (Banque, Mutuelle, Sécurité Sociale...)
-     - Rejoindre le registre des numéros de téléphone exclus
-     - Ne pas répondre aux invites vocales via des réponses vocales ou des tonalités
+- Eviter de fournir des informations par téléphone à toute personne prétendant appartenir à un organisme sensible (Banque, Mutuelle, Sécurité Sociale...)
+- Rejoindre le registre des numéros de téléphone exclus
+- Ne pas répondre aux invites vocales via des réponses vocales ou des tonalités
 
 #### Logiciels malveillants et virus :
+En plus des contre-mesures décrites ci-dessus, il ne faut pas négliger l'installation d'un antivirus complet de nouvelle génération.
 
 #### Écoutes clandestines
 - Utilisation de SRTP afin que le protocole Voip soit crypté
@@ -75,13 +76,15 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
 * Choix des contre-mesures et justification.
 
 - Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.`
-Installation de fail2ban
-`systelctl start fail2ban`
-`systemctl enable fail2ban`
-`systemctl status fail2ban
+     - Installation de fail2ban `sudo apt install fail2ban`
+     - Lancement du service `sudo systemctl start fail2ban`
+     - Créer le démarrage automatique `sudo systemctl enable fail2ban`
+     - Contrôler la bonne installation `sudo systemctl status fail2ban`
 
 - TLS
-- SRTP
+
+- SRTP : Il s'agit de sécuriser le flux RTP (transport de media)
+     - Ajouter le support SRTP à Asterisk
 
 
 #### Identification des risques résiduels (non-couverts par des contre-mesures)
@@ -103,3 +106,5 @@ https://actualiteinformatique.fr/cybersecurite/definition-vishing-hameconnage-vo
 https://www.vskills.in/certification/tutorial/voip-attacks/
 
 https://www.voip-info.org/asterisk-security/
+
+https://pastel.archives-ouvertes.fr/pastel-00559130/document
