@@ -66,34 +66,44 @@ HRNGDEVICE=/dev/urandom
 RNGDOPTIONS="-W 80% -t 20"
 ```
 - Puis on lance le service :
-```
+```bash
 /etc/init.d/rng-tools start
 ```
 * On peut maintenant générer les clés très rapidement, déplacez-vous avant dans le répertoire /etc/bind/keys/
 * Générer la clé KSK :
-```
+```bash
 dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be
 ```
 * Générer la clé ZSK :
-```
+```bash
 dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be
 ```
 * Vérifier les permissions sur les clé privées .private `(chmod 600)` :
-```
+```bash
 ls -la /etc/bind/keys
 ```
 ### Importation des clés dans le fichier de zone
 
 - Assurer vous que les lignes suivantes se trouvent dans votre fichier de zone
-```
+```bash
 $INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.zsk.key" ;
 $INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.ksk.key" ;
 ```
 - Signer votre zone : Déplacer vous dans le dossier /etc/bind/keys
-```
-mkdir /etc/bind/keys
+```bash
 cd /etc/bind/keys
 dnssec-signzone -e20221020030000 -t -g -k ./m1-3.ephec-ti.be.ksk.key -o m1-3.ephec-ti.be ../db.m1-3.ephec-ti.be ./m1-3.ephec-ti.be.zsk.key
+```
+
+- Dans le fichier named.conf
+
+```bash
+nano /etc/bind/named.conf
+```
+- Vérifier que les lignes suivantes se trouve dans l'objet options{}
+```bash
+dnssec-enable yes;
+dnssec-validation yes;
 ```
 - Redémarrer le service bind
 ```
