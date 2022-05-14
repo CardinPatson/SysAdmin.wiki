@@ -76,7 +76,7 @@ dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be
 ```
 * Générer la clé ZSK :
 ```
-dnssec-keygen -a RSASHA256 -b 2048 -n ZONE hutit.fr
+dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be
 ```
 * Vérifier les permissions sur les clé privées .private `(chmod 600)` :
 ```
@@ -93,7 +93,7 @@ $INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.ksk.key" ;
 ```
 mkdir /etc/bind/keys
 cd /etc/bind/keys
-dnssec-signzone -e20221020030000 -t -g -k ./m1-3.ephec-ti.be.ksk.key -o m1-3.ephec-ti.be ./db.m1-3.ephec-ti.be ./m1-3.ephec-ti.be.zsk.key
+dnssec-signzone -e20221020030000 -t -g -k ./m1-3.ephec-ti.be.ksk.key -o m1-3.ephec-ti.be ../db.m1-3.ephec-ti.be ./m1-3.ephec-ti.be.zsk.key
 ```
 - Redémarrer le service bind
 ```
