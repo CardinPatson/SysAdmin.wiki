@@ -84,12 +84,12 @@ Il s'agit des fichiers __/etc/fail2ban/fail2ban.conf__ et __/etc/fail2ban/jail.c
 
 Par défaut, fail2ban autorise 5 tentatives de connexions (maxretry=5) toutes les 10 minutes (findtime=600s) et banni l'IP pour 10 minutes (bantime=600s).
 
-Il faut éditer le fichier __/etc/fail2ban/jail.local__
-     -
+Il faut éditer le fichier __/etc/fail2ban/jail.local__ : 
+     -ignoreip = 127.0.0.1/8 192.168.
 
-     - Lancement du service `sudo systemctl start fail2ban`
-     - Créer le démarrage automatique `sudo systemctl enable fail2ban`
-     - Contrôler la bonne installation `sudo systemctl status fail2ban`
+- Lancement du service `sudo systemctl start fail2ban`
+- Créer le démarrage automatique `sudo systemctl enable fail2ban`
+- Contrôler la bonne installation `sudo systemctl status fail2ban`
 - TLS : Il faut créer des certificats signés par l'autorité de certification.
      - Installation de openssl `sudo apt install openssl srtp-utils`
 Le paquet srtp-utils permet de configurer le chiffrement du flux associé au transport de la voix.
