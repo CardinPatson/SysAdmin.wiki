@@ -76,8 +76,11 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
 
 ## Choix des contre-mesures et justification.
 
-- Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.
-     - Installation de fail2ban `sudo apt install fail2ban`
+#### Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.
+- Installation de fail2ban `sudo apt install fail2ban`
+- Configuration de fail2ban : Les fichiers à configurer se trouvent dans le répertoire /etc/fail2ban
+
+Il s'agit 
      - Lancement du service `sudo systemctl start fail2ban`
      - Créer le démarrage automatique `sudo systemctl enable fail2ban`
      - Contrôler la bonne installation `sudo systemctl status fail2ban`
@@ -89,8 +92,7 @@ Le paquet srtp-utils permet de configurer le chiffrement du flux associé au tra
      transport = tls
      encryption = yes
      ```
-
-     - Création des certificats
+     - Création des certificats : L'activation de TLS permet l'utilisation du port 5061 via TCP.
 
 - SRTP : Il s'agit de sécuriser le flux RTP (transport de media)
      - Ajouter le support SRTP à Asterisk
