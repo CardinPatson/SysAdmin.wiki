@@ -136,8 +136,15 @@ SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? »
 ### Pour sécuriser les appels, il faut chiffrer le flux SIP et le flux RTP
 #### TLS : TLS nous permet de sécuriser le flux SIP.
 1. Installation de openssl `sudo apt install openssl srtp-utils`
-2. Il faut créer un certificat sur le serveur Asterisk.
+2. Il faut créer des clés pour le serveur Asterisk.
 - Création du dossier qui contiendra les clés `mkdir /etc/asterisk/keys`
+- Pour créer les clés, il faut aller dans le dossier suivant `cd /usr/src/asterisk-120.0/contrib/scripts/`
+- Exécuter le script `./ast_tls_cert -C asterisk.networklab.com -O "NetworkLab" -d /etc/asterisk/keys`
+- Les fichiers suivants sont créés
+```
+root@debian:/usr/src/asterisk/asterisk-12.0.0/contrib/scripts# ls /etc/asterisk/keys/
+asterisk.crt  asterisk.csr  asterisk.key  asterisk.pem  ca.cfg  ca.crt ca.key  tmp.cfg
+```
 
 3. Ajouter des paramètres de configuration dans le fichier sip.conf
 4. Configurer les clients pour utiliser TLS
