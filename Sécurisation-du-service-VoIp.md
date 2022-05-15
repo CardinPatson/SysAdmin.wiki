@@ -76,15 +76,16 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
 
 ## Choix des contre-mesures et justification.
 
-#### Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.
-- Installation de fail2ban `sudo apt install fail2ban`
-- Configuration de fail2ban : Les fichiers à configurer se trouvent dans le répertoire __/etc/fail2ban__.
+### Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.
+1. Installation de fail2ban `sudo apt install fail2ban`
+2. Démarrage de fail2ban `sudo systemctl start fail2ban`
+3. Configuration de fail2ban : Les fichiers à configurer se trouvent dans le répertoire __/etc/fail2ban__.
 
-Il s'agit des fichiers __/etc/fail2ban/fail2ban.conf__ et __/etc/fail2ban/jail.conf__. On crée respectivement __/etc/fail2ban.local__ et __/etc/fail2ban/jail.local__, ce qui permettra de protéger notre configuration en cas d'update, sans oublier les filtres dans le répertoire __/etc/fail2ban/filter.d__.
+Il s'agit des fichiers __/etc/fail2ban/fail2ban.conf__ et __/etc/fail2ban/jail.conf__. 
 
 Par défaut, fail2ban autorise 5 tentatives de connexions (maxretry=5) toutes les 10 minutes (findtime=600s) et banni l'IP pour 10 minutes (bantime=600s).
 
-Il faut éditer le fichier __/etc/fail2ban/jail.local__ : 
+Il faut éditer le fichier __/etc/fail2ban/jail.conf__ : 
 ```
 ignoreip = 127.0.0.1/8 192.168.0.0/16  #permet de ne pas bannir ces ranges d'adresse IPs
 findtime = 600  #permet de renseigner la période de temps d'examination des logs
@@ -129,11 +130,10 @@ SECURITY.* SecurityEvent= »ChallengeResponseFailed ».*RemoteAddress= ».+?/.+?
 SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? ».*
 ```
 
+4. Créer le démarrage automatique `sudo systemctl enable fail2ban`
+5. Contrôler la bonne installation `sudo systemctl status fail2ban`
 
-- Lancement du service `sudo systemctl start fail2ban`
-- Créer le démarrage automatique `sudo systemctl enable fail2ban`
-- Contrôler la bonne installation `sudo systemctl status fail2ban`
-- TLS : Il faut créer des certificats signés par l'autorité de certification.
+### TLS : Il faut créer des certificats signés par l'autorité de certification.
      - Installation de openssl `sudo apt install openssl srtp-utils`
 Le paquet srtp-utils permet de configurer le chiffrement du flux associé au transport de la voix.
      - Modification du fichier users.conf : ajouter les deux lignes suivantes pour chaque utilisateur
