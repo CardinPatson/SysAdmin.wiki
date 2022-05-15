@@ -51,11 +51,13 @@ En cours de configuration
 # Organisation du travail
 
 Description du mode de fonctionnement 
-Le projet a démarré avec 
+Nous avons décidé d'une réunion hebdomadaire minimum à planifier selon les disponibilités de chacun. Il n'a pas toujours été évident de régler ça compte tenu de tous les travaux parallèles mais en fin de compte, la nuit compte aussi.
+Le projet a démarré avec la rédaction des Ressources Records du service DNS. Une fois ça mis en place, nous en avons fait l'analyse, la configuration la documentation et la sécurisation dans la foulée.
+Ensuite, les vps ont été inaccessibles pendant un temps plus ou moins long selon le vps et donc nous sommes tous partis dans des directions différentes afin de compléter un maximum les différents points qui ne requerraient pas leur utilisation. Nous avons perdu pas mal de temps entre les nombreuses questions au sujet du cahier des charges et des différentes solutions à y apporter et les vps au point mort donc, nous n'avons pas vraiment eu le temps de nous pencher sur les compétences avancées. A une semaine de de la fin des cours, la priorité est de terminer nos compétences de base.
 
-## Bilan 1 au XX/XX 
+## Bilan 1 au 15/03 
 
-Qu'est ce qui fonctionne dans notre méthode de travail?  Qu'est ce qui ne fonctionne pas?  Que modifie-t'on pour la suite
+Le DNS 
 
 ## Bilan 2 au XX/XX 
 
