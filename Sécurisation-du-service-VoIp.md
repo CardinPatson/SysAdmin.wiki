@@ -82,7 +82,8 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
      - Créer le démarrage automatique `sudo systemctl enable fail2ban`
      - Contrôler la bonne installation `sudo systemctl status fail2ban`
 
-- TLS : 
+- TLS : Il faut créer des certificats signés par l'autorité de certification.
+     - 
 
 - SRTP : Il s'agit de sécuriser le flux RTP (transport de media)
      - Ajouter le support SRTP à Asterisk
