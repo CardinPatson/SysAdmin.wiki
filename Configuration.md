@@ -1,11 +1,10 @@
 # Conventions et bonnes pratiques pour le repository
 - La langue employée dans ce repository ainsi que les commentaires dans les codes sources est le français.
 - Les conventions d'usage pour lier les mots sont : 
-     - under_score
+     - snake_case et camelCase : variables et fonctions
      - kebab-case : fichiers pouvant se retrouver dans les URLs (ex: petite-patate.html)
-     - PascalCase : classes PHP
-     - camelCase : méthodes PHP
-     - ALL_CAPS : constantes
+     - PascalCase : classes PHP 
+     - SCREAMING_SNAKE : constantes
 - Les notes de modifications et améliorations sont : 
      - TODO : point restant à développer
      - FIXME : point nécessitant une modification ou une amélioration
