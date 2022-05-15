@@ -50,23 +50,21 @@ Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuv
 
 ## Service Réseau Interne : 
 - Analyse : Ok
-- Configuration : 
+- Configuration : En cours
 - Documentation : Ok
-- Sécurisation : 
-
-En cours de configuration
+- Sécurisation : En cours
 
 ## Service Mail :
-- Analyse : 
+- Analyse : En cours
 - Configuration : Ok
 - Documentation : Ok
-- Sécurisation :  
+- Sécurisation : En cours 
 
 ## Service VoiP :
-- Analyse : 
-- Configuration : 
-- Documentation : 
-- Sécurisation : 
+- Analyse : Ok
+- Configuration : En cours
+- Documentation : En cours
+- Sécurisation : En cours
 
 # Organisation du travail
 
@@ -79,9 +77,13 @@ Ensuite, les vps ont été inaccessibles pendant un temps plus ou moins long sel
 
 Le DNS est fonctionnel et les différentes tâches ont été partagées. La réunion hebdomadaire nous permet de partager nos questions au sujet des zones d'ombre du cahier des charges.
 
-## Bilan 2 au /XX 
+## Bilan 2 au 03/04 
+Presque tout le service DNS a été validé. Les vps sont out depuis 1 semaine donc on décide de compléter tout ce qui est complétable en attendant le retour des vps.
 
-Qu'est ce qui fonctionne?  Qu'est ce qui ne fonctionne pas?  Les mesures prises la dernière fois sont-elles efficaces?  Que modifie-t'on pour la suite
+## Bilan 3 au 17/04
+Les vps sont à nouveau opérationnels depuis 2 jours donc on essaie de se lancer les configurations. Il est difficile de distinguer ce qui est attendu par rapport au cahier des charges et donc, on perd du temps à discuter de la solution à adopter pour les services internes. Le service Mail est terminé et le service Web en passe de l'être aussi.
 
-Etc.  
+## Bilan 4 au 01/05
+On entame la VoiP, tous les autres services sont terminés à part la configuration des Services Internes mais le doute sur la solution adoptée, à savoir le gestionnaire de fichiers Samba, est enfin levé.
+
 
