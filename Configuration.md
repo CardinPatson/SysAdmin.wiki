@@ -32,21 +32,41 @@ Si toutes les conditions sont satisfaites et que le service est opérationnel, a
 
 # Etat d'avancement et de fonctionnement du prototype
 
-## Service DNS : 
+## Service DNS :
+- Analyse : Ok
+- Configuration : Ok
+- Documentation : Ok
+- Sécurisation : Ok
 
 Configuré et testé, documentation encore à faire
 
-## Service Web : 
+## Service Web :
+- Analyse : Ok
+- Configuration : Ok
+- Documentation : Ok
+- Sécurisation : Ok
 
 Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.  
 
 ## Service Réseau Interne : 
+- Analyse : Ok
+- Configuration : 
+- Documentation : Ok
+- Sécurisation : 
 
 En cours de configuration
 
-## Service Mail : 
+## Service Mail :
+- Analyse : 
+- Configuration : Ok
+- Documentation : Ok
+- Sécurisation :  
 
 ## Service VoiP :
+- Analyse : 
+- Configuration : 
+- Documentation : 
+- Sécurisation : 
 
 # Organisation du travail
 
@@ -57,9 +77,9 @@ Ensuite, les vps ont été inaccessibles pendant un temps plus ou moins long sel
 
 ## Bilan 1 au 15/03 
 
-Le DNS 
+Le DNS est fonctionnel et les différentes tâches ont été partagées. La réunion hebdomadaire nous permet de partager nos questions au sujet des zones d'ombre du cahier des charges.
 
-## Bilan 2 au XX/XX 
+## Bilan 2 au /XX 
 
 Qu'est ce qui fonctionne?  Qu'est ce qui ne fonctionne pas?  Les mesures prises la dernière fois sont-elles efficaces?  Que modifie-t'on pour la suite
 
