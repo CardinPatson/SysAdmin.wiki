@@ -1,4 +1,25 @@
 # Conventions et bonnes pratiques pour le repository
+- La langue employée dans ce repository ainsi que les commentaires dans les codes sources est le français.
+- Les conventions d'usage pour lier les mots sont : 
+     - under_score
+     - kebab-case : fichiers pouvant se retrouver dans les URLs (ex: petite-patate.html)
+     - PascalCase : classes PHP
+     - camelCase : méthodes PHP
+     - ALL_CAPS : 
+     - ...à checker pour mariadb et mysql...
+- Les notes de modifications et améliorations sont : 
+     - TODO : point de service restant à faire
+     - FIXME : point nécessitant une modification ou une amélioration
+- Les sources consultées dans le cadre des recherches nécessaires à la réalisation des différents services sont regroupées sous le titre "Sources" à la fin de chaque page correspondante.
+- Les commits sont réalisés avec, comme message, une description du changement.
+- Le wiki est divisé en plusieurs sections représentant un service avec ses propres pages : 
+     - Analyse     
+     - Configuration
+     - Documentation
+     - Sécurisation
+- L'arborescence des fichiers dans le repository est représentée telle que : 
+![]()
+
 
 Présentation et explication de vos conventions.  
 
