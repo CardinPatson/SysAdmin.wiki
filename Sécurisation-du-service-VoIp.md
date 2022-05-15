@@ -89,6 +89,7 @@ Le paquet srtp-utils permet de configurer le chiffrement du flux associé au tra
 transport = tls
 encryption = yes
 ```
+
      - Création des certificats
 
 - SRTP : Il s'agit de sécuriser le flux RTP (transport de media)
