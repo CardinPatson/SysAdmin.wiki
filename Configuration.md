@@ -16,9 +16,8 @@
      - Configuration
      - Documentation
      - Sécurisation
-- L'arborescence des fichiers dans le repository est représentée telle que : 
-![]()
-
+- L'arborescence des fichiers dans le repository est représentée ci-dessous : 
+![arborescence](https://github.com/CardinPatson/SysAdmin/blob/master/docs/arborescence.md)
 
 # Workflow de développement
 Après analyse du service, nous développons le DockerFile qui servira de base.
