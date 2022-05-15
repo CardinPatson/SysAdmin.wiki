@@ -102,8 +102,32 @@ maxretry = 3  #nombre de tentatives
 findtime = 21600  #par défaut
 bantime = 86400  #par défaut
 ```
-On définit le filtre Asterisk
-
+On définit le filtre Asterisk, en rajoutant les lignes suivantes dans le fichier __/etc/fail2ban/filter/asterisk.conf__. Ces lignes vont permettre de préciser les expressions que le programme doit retrouver dans les logs : 
+```
+[INCLUDE]
+[Definition]
+failregex = NOTICE.* .*: Registration from ‘.*’ failed for ‘:.*’ – Wrong password
+NOTICE.* .*: Registration from ‘.*’ failed for ‘:.*’ – No matching peer found
+NOTICE.* .*: Registration from ‘.*’ failed for ‘:.*’ – No matching peer found
+NOTICE.* .*: Registration from ‘.*’ failed for ‘:.*’ – Username/auth name mismatch
+NOTICE.* .*: Registration from ‘.*’ failed for ‘:.*’ – Device does not match ACL
+NOTICE.* .*: Registration from ‘.*’ failed for ‘:.*’ – Peer is not supposed to register
+NOTICE.* .*: Registration from ‘.*’ failed for ‘:.*’ – ACL error (permit/deny)
+NOTICE.* .*: Registration from ‘.*’ failed for ‘:.*’ – Device does not match ACL
+NOTICE.* .*: Registration from ‘\ ».*\ ».*’ failed for ‘:.*’ – No matching peer found
+NOTICE.* .*: Registration from ‘\ ».*\ ».*’ failed for ‘:.*’ – Wrong password
+NOTICE.* <HOST> failed to authenticate as ‘.*’$
+NOTICE.* .*: No registration for peer ‘.*’ \(from \)
+NOTICE.* .*: Host <HOST> failed MD5 authentication for ‘.*’ (.*)
+NOTICE.* .*: Failed to authenticate user .*@.*
+NOTICE.* .*: <HOST> failed to authenticate as ‘.*’
+NOTICE.* .*: <HOST> tried to authenticate with nonexistent user ‘.*’
+VERBOSE.*SIP/-.*Received incoming SIP connection from unknown peer
+SECURITY.* SecurityEvent= »FailedACL ».*RemoteAddress= ».+?/.+?//.+? ».*
+SECURITY.* SecurityEvent= »InvalidAccountID ».*RemoteAddress= ».+?/.+?//.+? ».*
+SECURITY.* SecurityEvent= »ChallengeResponseFailed ».*RemoteAddress= ».+?/.+?//.+? ».*
+SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? ».*
+```
 
 
 - Lancement du service `sudo systemctl start fail2ban`
