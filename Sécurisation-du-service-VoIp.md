@@ -140,14 +140,15 @@ SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? »
 - Création du dossier qui contiendra les clés `mkdir /etc/asterisk/keys`
 - Pour créer les clés, il faut aller dans le dossier suivant `cd /usr/src/asterisk-120.0/contrib/scripts/`
 - Exécuter le script `./ast_tls_cert -C asterisk.networklab.com -O "NetworkLab" -d /etc/asterisk/keys`
-- Les fichiers suivants sont créés
+- Les fichiers suivants sont créés : 
 ```
 root@debian:/usr/src/asterisk/asterisk-12.0.0/contrib/scripts# ls /etc/asterisk/keys/
 asterisk.crt  asterisk.csr  asterisk.key  asterisk.pem  ca.cfg  ca.crt ca.key  tmp.cfg
 ```
-
+3. Il faut faire de même pour les clients
+`./ast_tls_cert -m client -c /etc/asterisk/keys/ca.crt -k /etc/asterisk/keys/ca.key -C phone101.networklab.com -O "NetworkLab" -d /etc/asterisk/keys -o 101`
 3. Ajouter des paramètres de configuration dans le fichier sip.conf
-4. Configurer les clients pour utiliser TLS
+
 
 Le paquet srtp-utils permet de configurer le chiffrement du flux associé au transport de la voix.
      - Modification du fichier users.conf : ajouter les deux lignes suivantes pour chaque utilisateur
