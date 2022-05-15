@@ -63,10 +63,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - Configurer le FireWall pour rediriger les mails.
 
 
-
-
-
-Sources
+### Sources
 
 https://alternativeto.net/software/postfix/
 
