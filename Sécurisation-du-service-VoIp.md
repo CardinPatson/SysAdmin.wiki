@@ -133,8 +133,15 @@ SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? »
 4. Créer le démarrage automatique `sudo systemctl enable fail2ban`
 5. Contrôler la bonne installation `sudo systemctl status fail2ban`
 
-### TLS : Il faut créer des certificats signés par l'autorité de certification.
-     - Installation de openssl `sudo apt install openssl srtp-utils`
+### Pour sécuriser les appels, il faut chiffrer le flux SIP et le flux RTP
+#### TLS : TLS nous permet de sécuriser le flux SIP.
+1. Installation de openssl `sudo apt install openssl srtp-utils`
+2. Il faut créer un certificat sur le serveur Asterisk.
+- Création du dossier qui contiendra les clés `mkdir /etc/asterisk/keys`
+
+3. Ajouter des paramètres de configuration dans le fichier sip.conf
+4. Configurer les clients pour utiliser TLS
+
 Le paquet srtp-utils permet de configurer le chiffrement du flux associé au transport de la voix.
      - Modification du fichier users.conf : ajouter les deux lignes suivantes pour chaque utilisateur
      ```
@@ -143,7 +150,7 @@ Le paquet srtp-utils permet de configurer le chiffrement du flux associé au tra
      ```
      - Création des certificats : L'activation de TLS permet l'utilisation du port 5061 via TCP.
 
-- SRTP : Il s'agit de sécuriser le flux RTP (transport de media)
+### SRTP : Il s'agit de sécuriser le flux RTP (transport de media)
      - Ajouter le support SRTP à Asterisk
 
 
