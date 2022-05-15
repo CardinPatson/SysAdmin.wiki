@@ -5,8 +5,7 @@
      - kebab-case : fichiers pouvant se retrouver dans les URLs (ex: petite-patate.html)
      - PascalCase : classes PHP
      - camelCase : méthodes PHP
-     - ALL_CAPS : 
-     - ...à checker pour mariadb et mysql...
+     - ALL_CAPS : constantes
 - Les notes de modifications et améliorations sont : 
      - TODO : point restant à développer
      - FIXME : point nécessitant une modification ou une amélioration
@@ -38,15 +37,11 @@ Si toutes les conditions sont satisfaites et que le service est opérationnel, a
 - Documentation : Ok
 - Sécurisation : Ok
 
-Configuré et testé, documentation encore à faire
-
 ## Service Web :
 - Analyse : Ok
 - Configuration : Ok
 - Documentation : Ok
-- Sécurisation : Ok
-
-Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.  
+- Sécurisation : Ok 
 
 ## Service Réseau Interne : 
 - Analyse : Ok
