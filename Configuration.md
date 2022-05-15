@@ -8,7 +8,7 @@
      - ALL_CAPS : 
      - ...à checker pour mariadb et mysql...
 - Les notes de modifications et améliorations sont : 
-     - TODO : point de service restant à faire
+     - TODO : point restant à développer
      - FIXME : point nécessitant une modification ou une amélioration
 - Les sources consultées dans le cadre des recherches nécessaires à la réalisation des différents services sont regroupées sous le titre "Sources" à la fin de chaque page correspondante.
 - Les commits sont réalisés avec, comme message, une description du changement.
@@ -20,8 +20,6 @@
 - L'arborescence des fichiers dans le repository est représentée telle que : 
 ![]()
 
-
-Présentation et explication de vos conventions.  
 
 # Workflow de développement
 Après analyse du service, nous développons le DockerFile qui servira de base.
