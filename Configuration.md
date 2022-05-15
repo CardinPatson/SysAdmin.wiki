@@ -9,8 +9,7 @@ Quand les conditions de configuration semblent correctes, on peut se pencher sur
 Quand la documentation et la sécurisation semblent terminées, on contrôle si le service est opérationnel et que les conditions précitées sont toujours respectées sinon on procède à des ajustements.
 Si toutes les conditions sont satisfaites et que le service est opérationnel, alors on soumet le service pour sa validation.
  
-![Workflow](https://github.com/CardinPatson/SysAdmin/blob/master/docs/workflow_dev.png)
-Explication + schéma de toutes les étapes depuis l'édition d'un fichier de configuration en local jusqu'au déploiement dans un container sur un VPS.  
+![Workflow](https://github.com/CardinPatson/SysAdmin/blob/master/docs/workflow_dev.png) 
 
 # Etat d'avancement et de fonctionnement du prototype
 
