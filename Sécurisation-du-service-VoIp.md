@@ -76,7 +76,7 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
 
 ## Choix des contre-mesures et justification.
 
-- Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.`
+- Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.
      - Installation de fail2ban `sudo apt install fail2ban`
      - Lancement du service `sudo systemctl start fail2ban`
      - Créer le démarrage automatique `sudo systemctl enable fail2ban`
