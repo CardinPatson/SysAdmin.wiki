@@ -85,10 +85,10 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
      - Installation de openssl `sudo apt install openssl srtp-utils`
 Le paquet srtp-utils permet de configurer le chiffrement du flux associé au transport de la voix.
      - Modification du fichier users.conf : ajouter les deux lignes suivantes pour chaque utilisateur
-```
-transport = tls
-encryption = yes
-```
+     ```
+     transport = tls
+     encryption = yes
+     ```
 
      - Création des certificats
 
