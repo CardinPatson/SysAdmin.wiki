@@ -85,10 +85,11 @@ Il s'agit des fichiers __/etc/fail2ban/fail2ban.conf__ et __/etc/fail2ban/jail.c
 Par défaut, fail2ban autorise 5 tentatives de connexions (maxretry=5) toutes les 10 minutes (findtime=600s) et banni l'IP pour 10 minutes (bantime=600s).
 
 Il faut éditer le fichier __/etc/fail2ban/jail.local__ : 
-     - ignoreip = 127.0.0.1/8 192.168.0.0/16 -> permet de ne pas bannir ces ranges d'adresse IPs
-     - findtime = 600 -> permet de renseigner la période de temps d'examination des logs
-     - bantime = 3600 -> permet de renseigner la durée de bannissement
-
+```
+ignoreip = 127.0.0.1/8 192.168.0.0/16 -> permet de ne pas bannir ces ranges d'adresse IPs
+findtime = 600 # permet de renseigner la période de temps d'examination des logs
+bantime = 3600 # permet de renseigner la durée de bannissement
+```
 On rajoute une section pour le serveur Asterisk
 
 - Lancement du service `sudo systemctl start fail2ban`
