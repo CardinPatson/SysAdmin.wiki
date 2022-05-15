@@ -51,6 +51,7 @@ En cours de configuration
 # Organisation du travail
 
 Description du mode de fonctionnement 
+Le projet a démarré avec 
 
 ## Bilan 1 au XX/XX 
 
