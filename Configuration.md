@@ -23,8 +23,11 @@
 # Workflow de développement
 Après analyse du service, nous développons le DockerFile qui servira de base.
 Une fois le DockerFile opérationnel, on passe à la configuration du service. La configuration se base sur le cahier des charges et l'analyse qu'on en a retirée.
+
 Quand les conditions de configuration semblent correctes, on peut se pencher sur la documentation et la sécurisation du service. Comme les configurations ne sont pas toujours terminées en temps et en heure, il arrive que ces 2 points soient démarrés avant mais autant que possible en concertation avec les autres membres du groupe.
+
 Quand la documentation et la sécurisation semblent terminées, on contrôle si le service est opérationnel et que les conditions précitées sont toujours respectées sinon on procède à des ajustements.
+
 Si toutes les conditions sont satisfaites et que le service est opérationnel, alors on soumet le service pour sa validation.
  
 ![Workflow](https://github.com/CardinPatson/SysAdmin/blob/master/docs/workflow_dev.png) 
