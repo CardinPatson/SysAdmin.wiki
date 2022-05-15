@@ -86,11 +86,25 @@ Par défaut, fail2ban autorise 5 tentatives de connexions (maxretry=5) toutes le
 
 Il faut éditer le fichier __/etc/fail2ban/jail.local__ : 
 ```
-ignoreip = 127.0.0.1/8 192.168.0.0/16 -> permet de ne pas bannir ces ranges d'adresse IPs
-findtime = 600 # permet de renseigner la période de temps d'examination des logs
-bantime = 3600 # permet de renseigner la durée de bannissement
+ignoreip = 127.0.0.1/8 192.168.0.0/16  #permet de ne pas bannir ces ranges d'adresse IPs
+findtime = 600  #permet de renseigner la période de temps d'examination des logs
+bantime = 3600  #permet de renseigner la durée de bannissement
 ```
-On rajoute une section pour le serveur Asterisk
+On rajoute une section pour le serveur Asterisk : 
+```
+[asterisk-iptables]  #le nom de la prison
+enabled = true  #active/désactive un filtre
+filter = asterisk  #pointe vers le fichier filtre qui sera créé ci-dessous
+port = 5060  #spécifie le port qui sera bloqué
+action = iptables-allports[name=ASTERISK, protocol=all]  #définit l'action du filtre
+logpath = /var/log/asterisk/messages
+maxretry = 3  #nombre de tentatives
+findtime = 21600  #par défaut
+bantime = 86400  #par défaut
+```
+On définit le filtre Asterisk
+
+
 
 - Lancement du service `sudo systemctl start fail2ban`
 - Créer le démarrage automatique `sudo systemctl enable fail2ban`
