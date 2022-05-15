@@ -80,11 +80,12 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
 - Installation de fail2ban `sudo apt install fail2ban`
 - Configuration de fail2ban : Les fichiers à configurer se trouvent dans le répertoire /etc/fail2ban
 
-Il s'agit des fichiers /etc/fail2ban/fail2ban.conf et /etc/fail2ban/jail.conf. On crée respectivement /etc/fail2ban.local et /etc/fail2ban/jail.local, ce qui permettra de protéger notre configuration en cas d'update, sans oublier les filtres dans le répertoire /etc/fail2ban/filter.d.
+Il s'agit des fichiers __/etc/fail2ban/fail2ban.conf__ et /etc/fail2ban/jail.conf. On crée respectivement /etc/fail2ban.local et /etc/fail2ban/jail.local, ce qui permettra de protéger notre configuration en cas d'update, sans oublier les filtres dans le répertoire /etc/fail2ban/filter.d.
 
 Par défaut, fail2ban autorise 5 tentatives de connexions (maxretry=5) toutes les 10 minutes (findtime=600s) et banni l'IP pour 10 minutes (bantime=600s).
 
 Il faut éditer le fichier /etc/fail2ban/jail.local
+
      - Lancement du service `sudo systemctl start fail2ban`
      - Créer le démarrage automatique `sudo systemctl enable fail2ban`
      - Contrôler la bonne installation `sudo systemctl status fail2ban`
