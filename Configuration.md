@@ -13,19 +13,21 @@ Si toutes les conditions sont satisfaites et que le service est opérationnel, a
 
 # Etat d'avancement et de fonctionnement du prototype
 
-## Service 1 : 
+## Service DNS : 
 
 Configuré et testé, documentation encore à faire
 
-## Service 2 : 
+## Service Web : 
 
 Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.  
 
-## Service 3 : 
+## Service Réseau Interne : 
 
 En cours de configuration
 
-Etc. 
+## Service Mail : 
+
+## Service VoiP :
 
 # Organisation du travail
 
