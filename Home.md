@@ -19,14 +19,14 @@ Projet D'administration Système II.
 
 | Semaine  | A terminer  |
 |---|---|
-| S4  | Mise en place des outils  |
-| S5  | Configuration DNS   |
-| S6  |  |
-| S7  |   |
-| S8  |   |
-| S9  |   |
+| S4   | Mise en place des outils  |
+| S5   |  RR DNS  |
+| S6   |  Schéma Réseau |
+| S7   |  Analyse DNS + Configuration DNS + Sécurisation DNS |
+| S8   | Documentation DNS + Configuration Mail + Configuration Web|
+| S9   |   |
 | S10  |   |
-| S11  |   |
+| S11  | Analyse Voip et Services Internes + Documentation Services Internes et Mail  + Sécurisation Web |
 | S12  |   |
 | Examen  |   |
 
