@@ -1,161 +1,95 @@
 # Identification des risques
 
-Les serveurs mails sont exposés aux risques suivants:
+Le réseau interne est exposés aux risques suivants:
         
-* **Attaque man in the middle** : récupération du trafic ou redirection de celui-ci vers un autre réseau en s'interposant entre deux communicants . Cette attaque permet de récupérer les données utilisateurs.
-   
-* **Dénis de service DoS** : surcharge du serveur DNS ou Web en envoyant plusieurs requêtes pour les rendre hors services.
+* **Dénis de service DoS** : Si des employés se connectent sur des sites web contrôlés par des attaquants, l'adresse IP du routeur de l'entreprise sera entregitrée sur le serveur Web du pirate et peut être utilisée pour une attaque DDOS.
 
-* **Spoofing** : usurpation d'identité. L'attaque consite à se faire passer pour quelqu'un d'autre sur le réseau. 
-
-Le pirate peut récupérer le numéro d'identification du dns en:
-
-1. Sniffant le réseau
-2. Prédisant le numéro (faille présente sur les OS et les serveurs DNS)
-
-Une fois le numéro trouvé, le pirate peut répondre à la requête dns du client en falsifiant la réponse, avant l'arrivé de la réponse du serveur. Le client utilisera alors l'ip du pirate qu'il croira être celle du serveur primaire. On a donc un risque de vol de donnée et d'infection du système par malware
-
-* **DNS cache poisonning** : empoisonnement du cache dns.
-
-Le pirate ici utilise une vulnérabilité du serveur DNS qui est de transmettre des informations sans contrôle à celui ci.Il fait alors accepter au serveur DNS des informations incorrectes qu'il va stocker dans son cache.
-
-Lorsque le serveur dns repond à ses clients, il le fait avec des données incorrectes et redirige alors les clients vers la machine du pirate ou des faux site web pour un eventuel **phishing**. Avec un serveur DNS pollué, un attaquant redirige les clients vers bon lui semble.
-
+* **Phishing** : si un employé se connecte sur un serveur web d'un pirate, celui ci peut créer des attaques ciblés comme le phishing(rediriger les employés vers des sites malicieux)
 
 * **Injection SQL** : l'attaquant peut envoyer ou injecter des instructions SQL de manière malveillante pour accéder ou modifier les informations de la base de données.
 
+* **Accès aux fichiers ou dossiers confidentiels par des personnes non autorisés**: Les fichiers interne seront partagés sur un serveur SAMBA, un attaquant peux essayer d’accéder aux dossiers confidentiels 
 
-[Source](https://www.it-connect.fr/chapitres/dns-et-securite-quels-sont-les-risques/)
+[Source](https://www.proofpoint.com/fr/threat-reference/web-proxy-server)
 
 
 # Contre-mesures contrant les risques identifiés
 
-### 1. DNS cache poisonning (empoisonnement du cache dns)
+### 1. Proxy Web
 
-La meilleur façon de contrer les attaque par empoisonnement du cache est:
+Le proxy web permet d'assurer l'anonymat des adresses IP sortantes de l'entreprise vers les serveurs web externe.
+Il permet aussi de Bloquer le contenu provenant d'adresses ou de domaines spécifiques.
+L'adresse IP indiquée dans les logs des serveurs web distants est celle du proxy, donc un attaquant ne saurait pas l'IP sortante du routeur de l'entreprise. L'attaquant ne pourrait lancer une attaque DoS que contre le serveur proxy et non pas du routeur, ce qui est moins critique.
 
-* La Mise à jour régulière du programme
-* La réduction des temps TTL (Time To Live) durée de validité d'une requête DNS mise en cache
-* La suppression régulière des caches DNS des machines locales et des systèmes réseau
-* La mise en place d'un DNSSEC pour signer les noms de domaine.
+### 2. Contrôles d'accès au réseau
 
-### 2. Attaque par deni de service (DDoS)
-
-* Autoriser uniquement les ordinateurs locaux à accéder a votre server DNS
-* Mettre en place un serveur secondaire dans le cas ou le primaire tombe
+* Autoriser uniquement les serveurs web et mail à accéder au serveur DB
 * Mettre en place des mesures de sauvegarde afin de prévenir et de réduire les effets de l'attaque
-* Utilisation du protocole DNSSEC pour signer chaque requête DNS
-[source](https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/)
+* L'accès au réseau doit être limité au niveau minimum d'autorisations nécessaires.
 
-### 3. DNS Spoofing (Usurpation de dns)
+Ceci nécessite l'installation d'un Firewall
 
-L'utilisation d'un chiffrement est la meilleur façon de se protéger contre le DNS Spoofing:
-* Utilisation d'un chiffrement HTTPS sur votre navigateur pour protéger les connexions car l'hôte malveillant ne dispose pas d'un certificat de sécurité
-* Chiffre le trafic DNS ([DNSCrypt](https://www.dnscrypt.org/) , [DNSover](https://www.ionos.fr/digitalguide/serveur/know-how/dns-over-https/) [DNS over TLS(DoT)](https://www.ionos.fr/digitalguide/serveur/securite/dns-over-tls/)) qui offre une protection contre l'attaque de l'homme du milieu
+### 3. Sécurisation du serveur de fichiers SAMBA
 
-**NB** :  le serveur DNS doit également supporter la technologie de sécurité correspondante pour que le chiffrement du DNS fonctionne
-* Utilisation d'un résolveur DNS public
+Exiger que les clients fournissent un nom d'utilisateur et un mot de passe pour se connecter aux partages. Les dossiers et fichiers doivent avoir des permissions d'accès.  
 
-###  4. Sécuriser le site intranet avec HTTPS
 
-Le protocole HTTPS utilise le protocole SSL/TLS pour le cryptage et l'authentification.
-
-### 5. Sécurisation du réseau interne
-
-Installation d'un Firewall
 
 ## Choix des contre-mesures et justification.
 
-1. Utilisation d'un chiffrement pour signer les connexion DNS ([DNSSEC](https://www.icann.org/resources/pages/dnssec-what-is-it-why-important-2019-03-20-fr#:~:text=Les%20DNSSEC%20renforcent%20l'authentification,par%20le%20propri%C3%A9taire%20des%20donn%C3%A9es.))
+### Installation d'un Proxy web:
 
-### Mise en place 
-- Installer  rng-tools (Hardware Random Generator) 
-```bash 
-apt-get install rng-tools
-```
-- Editer le fichier `/etc/default/rng-tools` et ajouter ces deux lignes :
-```bash 
-HRNGDEVICE=/dev/urandom
-RNGDOPTIONS="-W 80% -t 20"
-```
-- Puis on lance le service :
-```
-/etc/init.d/rng-tools start
-```
-* On peut maintenant générer les clés très rapidement, déplacez-vous avant dans le répertoire /etc/bind/keys/
-* Générer la clé KSK :
-```
-dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be
-```
-* Générer la clé ZSK :
-```
-dnssec-keygen -a RSASHA256 -b 2048 -n ZONE hutit.fr
-```
-* Vérifier les permissions sur les clé privées .private `(chmod 600)` :
-```
-ls -la /etc/bind/keys
-```
-### Importation des clés dans le fichier de zone
+Préparation du dossier du container
 
-- Assurer vous que les lignes suivantes se trouvent dans votre fichier de zone
-```
-$INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.zsk.key" ;
-$INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.ksk.key" ;
-```
-- Signer votre zone : Déplacer vous dans le dossier /etc/bind/keys
-```
-mkdir /etc/bind/keys
-cd /etc/bind/keys
-dnssec-signzone -e20221020030000 -t -g -k ./m1-3.ephec-ti.be.ksk.key -o m1-3.ephec-ti.be ./db.m1-3.ephec-ti.be ./m1-3.ephec-ti.be.zsk.key
-```
-- Redémarrer le service bind
-```
-systemctl restart bind9.service
-```
--Tester le dnssec
-```
-dig +short DNSKEY m1-3.ephec-ti.be
-```
-### Configurer le SSL/TLS
+`mkdir ProxyWeb`
 
-`ssl_protocols TLSv1.2 TLSv1.3;`
+`configuration de l'image:`
 
-La configuration par défaut de ngnix permet d'utiliser les anciennes versions non sécurisées du protocole TLS. Pour éviter des attaques telles que BEAST, il est recommandé de modifier la configuration afin de ne prendre en charge que les versions plus récentes et sécurisées.
+`version: "3"`
 
-À éditer dans le fichier /etc/nginx/default.conf
+`services:`
 
-### Désactiver les server_token nginx
+  `proxy:`
 
-`server_tokens off`
+    `image: datadog/squid`
 
-À éditer dans le fichier /etc/nginx/default.conf
+    `ports:`
 
-### Définir les limites de la taille de la mémoire tampon
+      `- "8080:3128"`
 
-`client_body_buffer_size` : spécifie la taille du tampon d'en-tête
+    `volumes:`
 
-`client_max_body_size` : spécifie la taille de corps maximale acceptée
+      `- ./squid.conf:/etc/squid/squid.conf`
 
-`large_client_header_buffers` : spécifie le nombre et la taille maximum de tampons à utiliser pour les requêtes clients volumineux
+    `restart: always`
 
-À éditer dans le fichier /etc/nginx/default.conf
+	
 
-### Etablir une politique de mot de passe
+Récupérer la configuration de Squid du github
 
-Authentification à deux facteurs, mots de passe complexes, date d'expiration, générateur de mot de passe...
+Lancer le contenaire.
 
-### Mettre à jour le serveur régulièrement
+Configurer tous les browser client pour utiliser le Proxy
 
-Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité.
+Bloquer grâce a IPtables tous accès vers internet, autoriser seulement l'adresse IP du Proxy web
 
-### Sécuriser le serveur contre les attaques par force brute
+	
+Désactivez la mise en cache et évitez de générer automatiquement le dossier de journal par défaut :
 
-Un logiciel comme fail2ban analyse les logs à la recherche de tentatives répétées de connexions afin de bannir l'adresse ip de la source responsable de ces tentatives.
+`cache_log /dev/null`
 
-### Installer un pare-feu
+`cache deny all`
 
-De type WAF (Web Application Firewall), il analyse spécifiquement le trafic Web et bloque toute tentative d'exploitation de vulnérabilités. Il
-fonctionne comme un antivirus et un antimalware.
+Désactiver le journal d'accès
+
+`access_log none`
+
+
+Autoriser la connexion depuis n'importe où (peut varier selon la configuration de votre prod)
+
+`http_access allow all`
+
+`ACL Squid`
 
 ### Configuration d'un Firewall:
 
@@ -184,19 +118,50 @@ L’accès à la base de données est autorisé uniquement au serveur web et au 
 L'accès est bloqué à l'aide du firewall iptables.
 
 
+### Reconfigurer le serveur de fichiers SAMBA de façon à imposer une identification:
+
+Installez le package libpam-winbind qui synchronisera les utilisateurs du système avec la base de données des utilisateurs de Samba
+
+`sudo apt install libpam-winbind`
+
+Modifiez la section [share] du fichier /etc/samba/smb.conf :
+
+`guest ok = no`
+
+Pour terminer, redémarrez Samba afin que les nouveaux paramètres soient pris en compte :
+
+`sudo systemctl restart smbd.service nmbd.service`
+
+Il faut fournir un nom d'utilisateur et un mot de passe pour se connecter à un dossier
+
+### Sécurité des Partages
+
+Les permissions sur les fichiers définissent les droits d'un utilisateur sur un dossier particulier, un fichier ou un groupe de fichiers. Ces permissions peuvent être définies dans le fichier /etc/samba/smb.conf et en précisant les permissions sur un dossier partagé.
+
+modifier le fichier /etc/samba/smb.conf et ajouter les lignes suivantes dans la section [share] :
+
+`read list = @testRead`
+
+`write list = @sys, testWrite`
+
+### Mettre à jour le serveur régulièrement
+
+Les nouvelles mises à jour contiennent souvent des correctifs pour les vulnérabilités identifiées dans les versions précédentes ainsi que des nouvelles fonctionnalités et améliorations de sécurité.
+
+### Sécuriser les serveurs contre les attaques par force brute
+
+Un logiciel comme fail2ban analyse les logs à la recherche de tentatives répétées de connexions afin de bannir l'adresse ip de la source responsable de ces tentatives.
+
+
 ## Sources
 
-https://info.iweb.com/blog/understanding-distributed-denial-of-service-ddos-attacks
+https://guide.ubuntu-fr.org/server/samba-fileprint-security.html
 
-https://info.iweb.com/blog/founders-reading-list-5-security-gaps-in-startups
-
-https://developer.mozilla.org/fr/docs/Learn/Server-side/First_steps/Website_security
-
-https://en.wikipedia.org/wiki/DNS_hijacking
+proofpoint.com/fr/threat-reference/web-proxy-server
 
 https://en.wikipedia.org/wiki/SQL_injection
 
-https://www.oracle.com/fr/security/defacement-attaque-site.html
+
 
 
 
