@@ -140,7 +140,7 @@ SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? »
 1. Installation de openssl `sudo apt install openssl srtp-utils`
 2. Création des clés pour le serveur Asterisk.
 - Création du dossier qui contiendra les clés `mkdir /etc/asterisk/keys`
-- Pour créer les clés, il faut aller dans le dossier suivant `cd /usr/src/asterisk-18.12.0/contrib/scripts/`
+- Pour créer les clés, il faut le script suivant
 - Exécuter le script `./ast_tls_cert -C asterisk.networklab.com -O "NetworkLab" -d /etc/asterisk/keys`
 - Les fichiers suivants sont créés : 
 ```
