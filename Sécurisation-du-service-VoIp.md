@@ -164,7 +164,7 @@ tlsclientmethod=tlsv1
 5. Configurer les postes. Ils doivent avoir 2 fichiers `ca.crt` et `client.pem`. Dans l'application client, ajouter l'adresse du serveur Asterisk comme Proxy, spécifier le port 5061 et forcer le TLS. Terminer en renseignant les chemins des fichiers `__client.pem__` et `__ca.crt__` .
 
 
-### SRTP : Il s'agit de sécuriser le flux RTP ce qui permettra de chiffrer la voix.
+#### SRTP : Il s'agit de sécuriser le flux RTP ce qui permettra de chiffrer la voix.
 1. Ajouter le support SRTP à Asterisk
 Télécharger la librairie SRTP à installer
 ```
@@ -189,6 +189,7 @@ module load res_srtp.so
 4. Forcer l'utilisation de SRTP sur les postes visés en ajoutant la ligne `encryption=yes` dans `__users.conf__`
 5. Relancer Asterisk
 6. Configurer les postes dans l'application client pour qu'ils utilisent SRTP .
+
 Sources
 
 https://aircall.io/fr/blog/best-practices-fr/les-bonnes-pratiques-en-matiere-de-risques-lies-a-la-securite-de-la-voip/
