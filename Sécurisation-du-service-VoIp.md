@@ -140,7 +140,7 @@ SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? »
 1. Installation de openssl `sudo apt install openssl srtp-utils`
 2. Création des clés pour le serveur Asterisk.
 - Création du dossier qui contiendra les clés `mkdir /etc/asterisk/keys`
-- Pour créer les clés, il faut le script suivant
+- Pour créer les clés, il faut le script suivant[script](https://github.com/asterisk/asterisk/blob/master/contrib/scripts/ast_tls_cert)
 - Exécuter le script `./ast_tls_cert -C asterisk.networklab.com -O "NetworkLab" -d /etc/asterisk/keys`
 - Les fichiers suivants sont créés : 
 ```
@@ -164,7 +164,6 @@ tlsclientmethod=tlsv1
 ```
 5. Autoriser les postes à utiliser TLS, cela se fait dans le fichier users.conf et rajouter la ligne``transport=tls`pour les postes amenés à utiliser le service VoiP.
 6. Configurer les postes. Ils doivent avoir 2 fichiers `ca.crt` et `client.pem`. Dans l'application client, ajouter l'adresse du serveur Asterisk comme Proxy, spécifier le port 5061 et forcer le TLS. Terminer en renseignant les chemins des fichiers `__client.pem__` et `__ca.crt__` .
-
 
 #### SRTP : Il s'agit de sécuriser le flux RTP ce qui permettra de chiffrer la voix.
 1. Ajouter le support SRTP à Asterisk
