@@ -76,7 +76,9 @@ Il est difficile de repérer l'intrusion d'un phreaker. Pour prévenir ces attaq
 
 ## Choix des contre-mesures et justification.
 
-### Fail2ban : Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.
+### Fail2ban : 
+
+Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de connexions dans les logs des divers services et procède à un bannissement en ajoutant une règle au pare-feu.
 1. Installation de fail2ban `sudo apt install fail2ban`
 2. Démarrage de fail2ban `sudo systemctl start fail2ban`
 3. Configuration de fail2ban : Les fichiers à configurer se trouvent dans le répertoire __/etc/fail2ban__.
@@ -150,7 +152,7 @@ asterisk.crt  asterisk.csr  asterisk.key  asterisk.pem  ca.cfg  ca.crt ca.key  t
 ./ast_tls_cert -m client -c /etc/asterisk/keys/ca.crt -k /etc/asterisk/keys/ca.key -C phone101.networklab.com -O "NetworkLab" -d /etc/asterisk/keys -o 101
 ```
 Répéter l'opération pour tous les postes de l'entreprise
-3. Configurer Asterisk pour autoriser l'utilisation de TLS, cela se fait dans le fichier sip.conf : 
+4. Configurer Asterisk pour autoriser l'utilisation de TLS, cela se fait dans le fichier sip.conf : 
 ```
 [general]
 tlsenable=yes
@@ -160,8 +162,8 @@ tlscafile=/etc/asterisk/keys/ca.crt
 tlscipher=ALL
 tlsclientmethod=tlsv1
 ```
-4. Autoriser les postes à utiliser TLS, cela se fait dans le fichier users.conf et rajouter la ligne``transport=tls`pour les postes amenés à utiliser le service VoiP.
-5. Configurer les postes. Ils doivent avoir 2 fichiers `ca.crt` et `client.pem`. Dans l'application client, ajouter l'adresse du serveur Asterisk comme Proxy, spécifier le port 5061 et forcer le TLS. Terminer en renseignant les chemins des fichiers `__client.pem__` et `__ca.crt__` .
+5. Autoriser les postes à utiliser TLS, cela se fait dans le fichier users.conf et rajouter la ligne``transport=tls`pour les postes amenés à utiliser le service VoiP.
+6. Configurer les postes. Ils doivent avoir 2 fichiers `ca.crt` et `client.pem`. Dans l'application client, ajouter l'adresse du serveur Asterisk comme Proxy, spécifier le port 5061 et forcer le TLS. Terminer en renseignant les chemins des fichiers `__client.pem__` et `__ca.crt__` .
 
 
 #### SRTP : Il s'agit de sécuriser le flux RTP ce qui permettra de chiffrer la voix.
