@@ -140,11 +140,11 @@ SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? »
 1. Installation de openssl `sudo apt install openssl srtp-utils`
 2. Création des clés pour le serveur Asterisk.
 - Création du dossier qui contiendra les clés `mkdir /etc/asterisk/keys`
-- Pour créer les clés, il faut aller dans le dossier suivant `cd /usr/src/asterisk-120.0/contrib/scripts/`
+- Pour créer les clés, il faut aller dans le dossier suivant `cd /usr/src/asterisk-18.12.0/contrib/scripts/`
 - Exécuter le script `./ast_tls_cert -C asterisk.networklab.com -O "NetworkLab" -d /etc/asterisk/keys`
 - Les fichiers suivants sont créés : 
 ```
-root@debian:/usr/src/asterisk/asterisk-12.0.0/contrib/scripts# ls /etc/asterisk/keys/
+root@debian:/usr/src/asterisk/asterisk-18.12.0/contrib/scripts# ls /etc/asterisk/keys/
 asterisk.crt  asterisk.csr  asterisk.key  asterisk.pem  ca.cfg  ca.crt ca.key  tmp.cfg
 ```
 3. Il faut faire de même pour les clients
@@ -177,7 +177,7 @@ make install
 ```
 2. Relancer Asterisk pour qu'il prenne en charge SRTP
 ```
-cd /usr/src/asterisk/asterisk-12.0.0/
+cd /usr/src/asterisk/asterisk-18.12.0/
 make clean 
 ./configure
 make
