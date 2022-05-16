@@ -51,7 +51,7 @@ Préparation du dossier du container
 
   `proxy:`
 
-    `image: datadog/squid`
+    `image: ubuntu/squid`
 
     `ports:`
 
