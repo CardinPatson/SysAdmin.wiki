@@ -8,7 +8,7 @@ Le réseau interne est exposés aux risques suivants:
 
 * **Injection SQL** : l'attaquant peut envoyer ou injecter des instructions SQL de manière malveillante pour accéder ou modifier les informations de la base de données.
 
-* **Accès aux fichiers ou dossiers confidentiels par des personnes non autorisés**: Les fichiers interne seront partagés sur un serveur SAMBA, un attaquant peux essayer d’accéder aux dossiers confidentiels 
+* **Accès aux fichiers ou dossiers confidentiels par des personnes non autorisées**: Les fichiers interne seront partagés sur un serveur SAMBA, un attaquant peux essayer d’accéder aux dossiers confidentiels 
 
 [Source](https://www.proofpoint.com/fr/threat-reference/web-proxy-server)
 
