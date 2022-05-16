@@ -95,15 +95,15 @@ bantime = 3600  #permet de renseigner la durée de bannissement
 ```
 On rajoute une section pour le serveur Asterisk : 
 ```
-[asterisk-iptables]  #le nom de la prison
-enabled = true  #active/désactive un filtre
-filter = asterisk  #pointe vers le fichier filtre qui sera créé ci-dessous
-port = 5060  #spécifie le port qui sera bloqué
+[asterisk-iptables]                                      #le nom de la prison
+enabled = true                                           #active/désactive un filtre
+filter = asterisk                                        #pointe vers le fichier filtre qui sera créé ci-dessous
+port = 5060                                              #spécifie le port qui sera bloqué
 action = iptables-allports[name=ASTERISK, protocol=all]  #définit l'action du filtre
 logpath = /var/log/asterisk/messages
-maxretry = 3  #nombre de tentatives
-findtime = 21600  #par défaut
-bantime = 86400  #par défaut
+maxretry = 3                                             #nombre de tentatives
+findtime = 21600                                         #par défaut
+bantime = 86400                                          #par défaut
 ```
 On définit le filtre Asterisk, en rajoutant les lignes suivantes dans le fichier __/etc/fail2ban/filter/asterisk.conf__. Ces lignes vont permettre de préciser les expressions que le programme doit retrouver dans les logs : 
 ```
