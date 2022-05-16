@@ -136,7 +136,7 @@ SECURITY.* SecurityEvent= »InvalidPassword ».*RemoteAddress= ».+?/.+?//.+? »
 ### Pour sécuriser les appels, il faut chiffrer le flux SIP et le flux RTP
 #### TLS : TLS nous permet de sécuriser le flux SIP.
 1. Installation de openssl `sudo apt install openssl srtp-utils`
-2. Il faut créer des clés pour le serveur Asterisk.
+2. Création des clés pour le serveur Asterisk.
 - Création du dossier qui contiendra les clés `mkdir /etc/asterisk/keys`
 - Pour créer les clés, il faut aller dans le dossier suivant `cd /usr/src/asterisk-120.0/contrib/scripts/`
 - Exécuter le script `./ast_tls_cert -C asterisk.networklab.com -O "NetworkLab" -d /etc/asterisk/keys`
@@ -146,24 +146,49 @@ root@debian:/usr/src/asterisk/asterisk-12.0.0/contrib/scripts# ls /etc/asterisk/
 asterisk.crt  asterisk.csr  asterisk.key  asterisk.pem  ca.cfg  ca.crt ca.key  tmp.cfg
 ```
 3. Il faut faire de même pour les clients
-`./ast_tls_cert -m client -c /etc/asterisk/keys/ca.crt -k /etc/asterisk/keys/ca.key -C phone101.networklab.com -O "NetworkLab" -d /etc/asterisk/keys -o 101`
-3. Ajouter des paramètres de configuration dans le fichier sip.conf
+``` 
+./ast_tls_cert -m client -c /etc/asterisk/keys/ca.crt -k /etc/asterisk/keys/ca.key -C phone101.networklab.com -O "NetworkLab" -d /etc/asterisk/keys -o 101
+```
+Répéter l'opération pour tous les postes de l'entreprise
+3. Configurer Asterisk pour autoriser l'utilisation de TLS, cela se fait dans le fichier sip.conf : 
+```
+[general]
+tlsenable=yes
+tlsbindaddr=0.0.0.0
+tlscertfile=/etc/asterisk/keys/asterisk.pem
+tlscafile=/etc/asterisk/keys/ca.crt
+tlscipher=ALL
+tlsclientmethod=tlsv1
+```
+4. Autoriser les postes à utiliser TLS, cela se fait dans le fichier users.conf et rajouter la ligne``transport=tls`pour les postes amenés à utiliser le service VoiP.
+5. Configurer les postes. Ils doivent avoir 2 fichiers `ca.crt` et `client.pem`. Dans l'application client, ajouter l'adresse du serveur Asterisk comme Proxy, spécifier le port 5061 et forcer le TLS. Terminer en renseignant les chemins des fichiers `__client.pem__` et `__ca.crt__` .
 
 
-Le paquet srtp-utils permet de configurer le chiffrement du flux associé au transport de la voix.
-     - Modification du fichier users.conf : ajouter les deux lignes suivantes pour chaque utilisateur
-     ```
-     transport = tls
-     encryption = yes
-     ```
-     - Création des certificats : L'activation de TLS permet l'utilisation du port 5061 via TCP.
-
-### SRTP : Il s'agit de sécuriser le flux RTP (transport de media)
-     - Ajouter le support SRTP à Asterisk
-
-
-#### Identification des risques résiduels (non-couverts par des contre-mesures)
-
+### SRTP : Il s'agit de sécuriser le flux RTP ce qui permettra de chiffrer la voix.
+1. Ajouter le support SRTP à Asterisk
+Télécharger la librairie SRTP à installer
+```
+cd srtp 
+./configure CFLAGS=-fPIC --prefix=/usr 
+make 
+make install
+```
+2. Relancer Asterisk pour qu'il prenne en charge SRTP
+```
+cd /usr/src/asterisk/asterisk-12.0.0/
+make clean 
+./configure
+make
+make install
+```
+3. Ensuite charger le module SRTP
+```
+asterisk –rv
+module load res_srtp.so
+```
+4. Forcer l'utilisation de SRTP sur les postes visés en ajoutant la ligne `encryption=yes` dans `__users.conf__`
+5. Relancer Asterisk
+6. Configurer les postes dans l'application client pour qu'ils utilisent SRTP .
 Sources
 
 https://aircall.io/fr/blog/best-practices-fr/les-bonnes-pratiques-en-matiere-de-risques-lies-a-la-securite-de-la-voip/
@@ -185,3 +210,5 @@ https://www.voip-info.org/asterisk-security/
 https://pastel.archives-ouvertes.fr/pastel-00559130/document
 
 https://blog.malandra.be/comment-configurer-fail2ban-pour-votre-serveur-asterisk/
+
+https://www.networklab.fr/chiffrement-des-appels/#comments
