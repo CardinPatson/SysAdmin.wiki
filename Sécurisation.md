@@ -106,23 +106,35 @@ Liste des contre-mesures réellement mises en place sur les VPS et leur configur
 Nous avons mis en place sur chacun des VPS un accès en ssh et la connexion par mot de passe désactivé. 
 
 - sur votre machine générer des clés ssh
-```
+```bash
 ssh-keygen
 ```
 
 - copiez la sur votre vps
-```
+```bash
 ssh-copy-id -i ~/.ssh/id_rsa.pub <user>@<ip user>
 ```
 
 - connectez vous en ssh sur votre vps 
-```
+```bash
 ssh <user>@<ip>
 ```
 ## Fail2Ban
 Afin d'éviter les tentative de connexion multiple, le service Fail2Ban peut aussi être mis en place afin de blacklister les ip qui tente de se connecte plusieurs fois en un court lap de temps.
 
-- Installer le service fail2ban
+- Installer le service fail2ban sur votre machine
+```bash
+sudo apt install fail2ban
+service start fail2ban
+```
+
+
 ## ParFeu
 
 Afin de filtrer le traffic on a dû installer sur chacun des VPS un parefeu via le service ufw
+- Installer le service permettant d'activer le parefeu
+
+```bash
+sudo apt install ufw
+service ufw start
+```
