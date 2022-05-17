@@ -141,7 +141,7 @@ Si toutes les conditions sont satisfaites et que le service est opérationnel, a
 - Sécurisation : En cours
 
 ## Service Mail :
-- Analyse : En cours
+- Analyse : Ok
 - Configuration : Ok
 - Documentation : Ok
 - Sécurisation : En cours 
@@ -150,7 +150,13 @@ Si toutes les conditions sont satisfaites et que le service est opérationnel, a
 - Analyse : Ok
 - Configuration : En cours
 - Documentation : En cours
-- Sécurisation : En cours
+- Sécurisation : Ok
+
+## Prototype : 
+- Analyse : En cours
+- Configuration : En cours
+- Documentation : Ok
+- Sécurisation : Ok
 
 # Organisation du travail
 
