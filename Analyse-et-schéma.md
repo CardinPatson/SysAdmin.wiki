@@ -40,7 +40,7 @@ On trouve dans cette zone:
 1.	Le résolveur qui permettra aux employer d’accéder a internet, en effectuant des requêtes DNS récursives.
 2.	Le SOA Interne : responsable de toutes les informations concernant la zone locale.
 3.	Le serveur de fichiers partagés interne accessible uniquement à partir du réseau interne.
-4.      Proxy web permet d'assurer l'anonymat des adresses IP sortantes de l'entreprise vers les serveurs web externe.
+4.	Proxy web permet d'assurer l'anonymat des adresses IP sortantes de l'entreprise vers les serveurs web externe.
 
 ## DMZ
 
