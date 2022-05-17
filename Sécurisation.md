@@ -102,3 +102,12 @@ Afin d'éliminer le trafic indésirable lorsqu'une attaque DDoS est détectée, 
 
 Liste des contre-mesures réellement mises en place sur les VPS et leur configuration (Fail2Ban, Firewall etc.) + état des lieux de leur fonctionnement.  
 
+## SSH
+Nous avons mis en place sur chacun des VPS un accès en ssh et la connexion par mot de passe désactivé. 
+
+## Fail2Ban
+Afin d'éviter les tentative de connexion multiple, le service Fail2Ban peut aussi être mis en place afin de blacklister les ip qui tente de se connecte plusieurs fois en un court lap de temps.
+
+## ParFeu
+
+Afin de filtrer le traffic on a dû installer sur chacun des VPS un parefeu via le service ufw
