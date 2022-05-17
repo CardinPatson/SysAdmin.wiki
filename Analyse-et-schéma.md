@@ -59,6 +59,7 @@ C’est le réseau interne pour les différent employés de woodytoys. Ce résea
 3.	Commerciaux avec IP : 192.168.3.0
 5.  Comptabilité avec IP : 192.168.2.0
 4.	Hangar et Atelier avec IP : 192.168.1.0
+
 Ce réseau a été découpé pour permettre une meilleure gestion d'accès au différents départements, demandé par la direction de Woodytoys. 
 
 
