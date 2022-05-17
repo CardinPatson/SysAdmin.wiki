@@ -15,7 +15,8 @@ VPS1: 176.96.231.202
 
 Destiné aux services internes et aux PCs des employés.
 
-![image](https://user-images.githubusercontent.com/71373221/168481707-f66df8ca-56f6-41aa-a13a-3249f3949f45.png)
+![image](https://user-images.githubusercontent.com/71373221/168805907-ec3c0bac-f249-4aa3-9558-71ad9f5684f8.png)
+
 
 VPS2: 176.96.231.203
 
@@ -39,6 +40,7 @@ On trouve dans cette zone:
 1.	Le résolveur qui permettra aux employer d’accéder a internet, en effectuant des requêtes DNS récursives.
 2.	Le SOA Interne : responsable de toutes les informations concernant la zone locale.
 3.	Le serveur de fichiers partagés interne accessible uniquement à partir du réseau interne.
+4.      Proxy web permet d'assurer l'anonymat des adresses IP sortantes de l'entreprise vers les serveurs web externe.
 
 ## DMZ
 
