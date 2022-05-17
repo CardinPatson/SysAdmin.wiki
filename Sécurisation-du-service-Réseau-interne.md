@@ -91,6 +91,8 @@ Autoriser la connexion depuis n'importe où (peut varier selon la configuration 
 
 `ACL Squid`
 
+[web proxy config](https://github.com/CardinPatson/SysAdmin/tree/master/webproxy)
+
 ### Configuration d'un Firewall:
 
 Le firewall « iptables » a été configuré sur nos VPS selon les besoins et les services qui étaient présents sur ceux-ci.
