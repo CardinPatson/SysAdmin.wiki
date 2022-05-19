@@ -119,6 +119,18 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub <user>@<ip user>
 ```bash
 ssh <user>@<ip>
 ```
+
+- Désactiver l'authentification par mot de passe sur votre vps
+```bash
+sudo nano /etc/ssh/sshd_config
+#changer la ligne ci-dessous
+PasswordAuthentication no
+```
+
+- Redémarrer le service
+```bash
+sudo service sshd restart
+```
 ## Fail2Ban
 Afin d'éviter les tentative de connexion multiple, le service Fail2Ban peut aussi être mis en place afin de blacklister les ip qui tente de se connecte plusieurs fois en un court lap de temps.
 
