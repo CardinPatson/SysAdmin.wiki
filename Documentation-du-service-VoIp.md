@@ -1,20 +1,46 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service VoIP se trouvent ici: [Lien vers les fichiers de configuration](https://github.com/CardinPatson/SysAdmin/tree/master/VoIP/config). 
 
-Ils ont organisés de la manière suivante : 
+Ils sont organisés de la manière suivante : 
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+#### user.conf : 
+
+Contient la configuration de la liste des utilisateurs. Nous avons utilisé un Template communs qui sera appliqué à tous les utilisateurs, ce qui facilite l'ajout de nouveaux utilisateurs
+
+#### extensions.conf : 
+Contient la configuration du Dial Plan qui permet le routage des appels à travers le serveur.
+l'exemple ci-dessous illustre le routage des appels vers le directeur 
+
+
+#### voicemail.conf : 
+contient la configuration de la messagerie des utilisateurs pour laisser un message s'ils ne sont pas disponibles:
+
+#### asterisk.conf:
+
+Contient la configuration globale de Asterik:
+
 
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-<Liste des commandes avec explication de chaque étape>
+Télécharger la dernière version d'Asterisk
 
+```
+cd /usr/src
+wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-11-current.tar.gz
+tar -zxvf asterisk-11-current.tar.gz
+cd asterisk-11.14.1
+```
+
+Mise à jour de Asterisk:
+```
+./configure
+make menuselect
+make
+make install
+```
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
 <Liste des commandes avec explication de chaque étape>
