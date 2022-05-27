@@ -25,12 +25,12 @@ Contient la configuration globale de Asterik:
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-Télécharger la dernière version d'Asterisk
+Télécharger la dernière version d'Asterisk puis la décompresser:
 
 ```
 cd /usr/src
-wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-11-current.tar.gz
-tar -zxvf asterisk-11-current.tar.gz
+wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-19-current.tar.gz
+tar -zxvf asterisk-19-current.tar.gz
 cd asterisk-11.14.1
 ```
 
@@ -43,16 +43,67 @@ make install
 ```
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
-<Liste des commandes avec explication de chaque étape>
+Choisir un numéro de téléphone puis ajouter une entrée comme ci-dessous dans user.conf, 
+```
+[400]
+type=peer
+fullname = Service Comptabilite 
+username = servicecomptabilite
+secret = password
+context = Compta
+```
+
+Ajouter le routage nécessaire dans extensions.conf:
+
+```
+[Compta]
+
+exten => 200,1,Answer()
+exten => 200,n,Queue(Compta_q)
+exten => 200,n,Voicemail(${EXTEN}@Compta_vm)
+exten => 200,n,Hangup()
+
+exten => _2[0-8]X,1,Dial(SIP/${EXTEN},40)
+exten => _2[0-8]X,2,Voicemail(${EXTEN}@Compta_vm)
+
+exten => 299,1,Answer()
+exten => 299,2,VoiceMailMain(${CALLERID(num)}@Compta_vm)
+
+exten => _4XX,1,Goto(Direction,401,1)
+exten => _1XX,1,Goto(Ouvrier,${EXTEN},1)
+exten => _3XX,1,Goto(Commercial,${EXTEN},1)
+
+```
+Ajouter la configuration de la boite vocale dans voicemail.conf comme ci-dessous:
+
+```
+[comptablesvm]
+250 => [mdp], comptapostecommun
+251 => [mdp], comptabiliteposte1
+252 => [mdp], comptabiliteposte2
+```
+
+Il faut relancer le service asterisk pour que les changements soient pris en compte, utiliser les commandes ci-dessous:
+
+```
+asterisk –rv
+reload
+```
 
 ## Procédure en cas de départ d'un employé
 
-<Liste des commandes avec explication de chaque étape>
+Supprimer les du numéro de l'employé du fichier user.conf
 
-## Procédure en cas d'ajout d'une nouvelle page web
+Supprimer les lignes de configuration de extensions.conf
 
-<Liste des commandes avec explication de chaque étape>
+Supprimer la configuration de la boite vocale de voicemail.conf
 
+Il faut relancer le service asterisk pour que les changements soient pris en compte, utiliser les commandes ci-dessous:
+
+```
+asterisk –rv
+reload
+```
 # Troubleshooting
 
 ## Procédures et collecte d'information
