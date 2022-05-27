@@ -38,7 +38,7 @@ qualify=yes                        ; Permet le monitoring
 threewaycalling=yes
 ```
 
-Création des utilisateurs: exemple de création du Directeur
+Création des utilisateurs: exemple de création du téléphone du Directeur
 
 ```
 [550]                          ; Numéro SIP et Template utilisé
