@@ -35,6 +35,7 @@ cd asterisk-11.14.1
 ```
 
 Mise à jour de Asterisk:
+
 ```
 ./configure
 make menuselect
@@ -110,15 +111,27 @@ reload
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+- Logs : Les logs d'Asterisk se trouvent dans le répertoire /var/log/asterisk. Il existe une variété de différents types de fichiers journaux, généralement un fichier remontant à un certain nombre de jours.
+
+- Démarrer Asterisk dans un mode console. Dans ce mode, Asterisk ne s’exécute pas en tant que service ou démon d’arrière-plan, mais s’exécute directement dans la console, ce qui permet de voir les erreurs en temps réel. Utiliser la commande suivante:
+
+`# asterisk -vvvc`
+
+- Pour rester connecté à la console, afin d'exécuter des commandes, utiliser la commande suivante:
+
+`# asterisk -r`
+
+- Pour avoir des logs en mode verbose il faut ajouter des v:
+
+`# asterisk -rvvvvvvvv`
+
+- Verifier l'etat du service asterisk
+
+`# service asterisk status` 
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+- Le problème le plus courant rencontré est l’échec de se connecter au service Asterisk s’exécutant en arrière-plan. Il vaut le démarrer en mode console pour trouver la cause de ce problème. 
 
 
 
