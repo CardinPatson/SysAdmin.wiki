@@ -90,6 +90,17 @@ review=no           ; Permet à l'appelant de réécouter son message avant de l
 saycid=no           ; Dicte le numéro de l'appelant avant de jouer le message qu'il a laissé
 ```
 
+### SOA externe:
+
+Pour permettre la connexion des utilisateurs via un nom de domaine, il faut ajouter les RR suivants:
+
+```
+; asterisk 
+sip.m1-3.ephec-ti.be.	IN	A	151.80.119.127
+_sip._udp.m1-3.ephec-ti.be.	IN	SRV	0 0 5060 sip.m1-3.ephec-ti.be.
+_sip._tcp.m1-3.ephec-ti.be.	IN	SRV	0 1 5060 sip.m1-3.ephec-ti.be.
+```
+
 ## Installation:
 
 Création d'un dockerfile pour la création de l'image docker
