@@ -46,42 +46,27 @@ make install
 
 Choisir un numéro de téléphone puis ajouter une entrée comme ci-dessous dans user.conf, 
 ```
-[400]
-type=peer
-fullname = Service Comptabilite 
-username = servicecomptabilite
-secret = password
-context = Compta
+[<numéro>](default_template)
+fullname = Exemple
+username = exemple
+secret= <mot de passe>
+context = <context>
 ```
 
 Ajouter le routage nécessaire dans extensions.conf:
 
 ```
-[Compta]
-
-exten => 200,1,Answer()
-exten => 200,n,Queue(Compta_q)
-exten => 200,n,Voicemail(${EXTEN}@Compta_vm)
-exten => 200,n,Hangup()
-
-exten => _2[0-8]X,1,Dial(SIP/${EXTEN},40)
-exten => _2[0-8]X,2,Voicemail(${EXTEN}@Compta_vm)
-
-exten => 299,1,Answer()
-exten => 299,2,VoiceMailMain(${CALLERID(num)}@Compta_vm)
-
-exten => _4XX,1,Goto(Direction,401,1)
-exten => _1XX,1,Goto(Ouvrier,${EXTEN},1)
-exten => _3XX,1,Goto(Commercial,${EXTEN},1)
-
+[<nom du contexte>]
+exten => _6XXX,1,Dial(SIP/${EXTEN},20)
+exten => _6XXX,2,Hangup()
 ```
 Ajouter la configuration de la boite vocale dans voicemail.conf comme ci-dessous:
 
 ```
-[comptablesvm]
-250 => [mdp], comptapostecommun
-251 => [mdp], comptabiliteposte1
-252 => [mdp], comptabiliteposte2
+[<nom de la boite vocale>]
+numéro=> [mdp], exemple
+numéro1=> [mdp], exemple1
+numéro2=> [mdp], exemple2
 ```
 
 Il faut relancer le service asterisk pour que les changements soient pris en compte, utiliser les commandes ci-dessous:
