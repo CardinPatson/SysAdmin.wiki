@@ -31,7 +31,7 @@ Télécharger la dernière version d'Asterisk puis la décompresser:
 cd /usr/src
 wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-19-current.tar.gz
 tar -zxvf asterisk-19-current.tar.gz
-cd asterisk-11.14.1
+cd asterisk-19
 ```
 
 Mise à jour de Asterisk:
