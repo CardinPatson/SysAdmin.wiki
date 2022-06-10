@@ -83,7 +83,7 @@ Fail2ban est un utilitaire gratuit qui cherche les tentatives répétées de con
 2. Démarrage de fail2ban `sudo systemctl start fail2ban`
 3. Configuration de fail2ban : Les fichiers à configurer se trouvent dans le répertoire __/etc/fail2ban__.
 
-Il s'agit des fichiers __/etc/fail2ban/fail2ban.conf__ et __/etc/fail2ban/jail.conf__. 
+Il s'agit des fichiers __/etc/fail2ban/fichier.d/asterisk.conf__ et __/etc/fail2ban/jail.conf__. 
 
 Par défaut, fail2ban autorise 5 tentatives de connexions (maxretry=5) toutes les 10 minutes (findtime=600s) et banni l'IP pour 10 minutes (bantime=600s).
 
@@ -105,7 +105,7 @@ maxretry = 3                                             #nombre de tentatives
 findtime = 21600                                         #par défaut
 bantime = 86400                                          #par défaut
 ```
-On définit le filtre Asterisk, en rajoutant les lignes suivantes dans le fichier __/etc/fail2ban/filter/asterisk.conf__. Ces lignes vont permettre de préciser les expressions que le programme doit retrouver dans les logs : 
+On définit le filtre Asterisk, en rajoutant les lignes suivantes dans le fichier __/etc/fail2ban/filter.d/asterisk.conf__. Ces lignes vont permettre de préciser les expressions que le programme doit retrouver dans les logs : 
 ```
 [INCLUDE]
 [Definition]
