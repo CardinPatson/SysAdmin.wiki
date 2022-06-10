@@ -161,6 +161,7 @@ Si toutes les conditions sont satisfaites et que le service est opérationnel, a
 # Organisation du travail
 
 Description du mode de fonctionnement 
+
 Nous avons décidé d'une réunion hebdomadaire minimum à planifier selon les disponibilités de chacun. Il n'a pas toujours été évident de régler ça compte tenu de tous les travaux parallèles mais en fin de compte, la nuit compte aussi.
 
 Le projet a démarré avec la rédaction des Ressources Records du service DNS. Une fois ça mis en place, nous en avons fait l'analyse, la configuration la documentation et la sécurisation dans la foulée.
