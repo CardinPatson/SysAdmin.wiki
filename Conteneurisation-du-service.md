@@ -1,7 +1,8 @@
 # Utilisation de Docker pour le service
 Comme pour les autres services, nous avons utilisé un conteneur Docker. L'avantage d'un conteneur Docker est qu'il possède son propre environnement d'exécution et donc ses propres répertoires.
 À noter qu'il faut être en ROOT pour utiliser Docker.
-Chaque conteneur est créé à partir d'une image, créée elle-même à partir d'instructions listées dans un Dockerfile
+Chaque conteneur est créé à partir d'une image, créée elle-même à partir d'instructions listées dans un Dockerfile.
+Grâce à docker-compose, il est possible de lister l'ensemble des conteneurs à déployer. C'est un fichier écrit au format yml.
 
 # Le Dockerfile
 Chaque ligne est une instruction : 
@@ -13,30 +14,51 @@ Chaque ligne est une instruction :
 - EXPOSE : permet d'exposer un port vers l'extérieur du conteneur
 
 # Obtenir une image
-On peut récupérer une image via le DockerHub qui est un répertoire en ligne qui met à disposition des millions d'images Docker.
+On peut récupérer une image via le DockerHub qui est un répertoire en ligne qui met à disposition des millions d'images Docker.µ
+
 `docker pull <nom_image>`
+
 On peut également récupérer une image en compilant un Dockerfile avec la commande suivante
+
 `docker build -t nom_image`
 
-### Liste des images installées
+#### Liste des images installées
 `docker images`
 
-# Supprimer une image
+## Supprimer une image
 `docker rmi <id_image>
 
-# Démarrer un conteneur
+# Le conteneur
+## Démarrer un conteneur
 `docker run <nom_image>` permet de créer et de démarrer le conteneur à partir de l'image 
 
 ### Liste des conteneurs Docker lancés
 `docker ps`
 `docker ps -a` affiche la liste de tous les conteneurs même ceux éteints.
 
-# Arrêter un conteneur
+## Arrêter un conteneur
 `docker stop <id_conteneur>`
 
-# Redémarrer un conteneur
+## Redémarrer un conteneur
 `docker restart <id_conteneur>`
 
-# Supprimer un conteneur
-`doncker rm <id_conteneur>`
+## Supprimer un conteneur
+`docker rm <id_conteneur>`
 
+# Le docker-compose
+L'ensemble des conteneurs qui doivent être lancés se trouve dans **service**. 
+On peut détailler certaines propriétés dans la déclaration d'un conteneur au sein d'un docker-compose telles que : 
+- ports : permet de faire du mappage
+- volumes : permet de persister les données grâce à un répertoire virtuel
+- build : permet de renseigner le Dockerfile pour builder l'image qui va être utilisée par le conteneur
+
+## Lancer un docker-compose
+`docker-compose up`
+
+## Arrêter un docker-compose 
+`docker-compose down`
+
+## Sources
+https://www.axopen.com/blog/2021/03/docker-presentation-concepts-cles/
+
+https://www.axopen.com/blog/2021/03/docker-tuto-deployer-conteneurs/
