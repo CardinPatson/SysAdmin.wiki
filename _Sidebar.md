@@ -17,6 +17,7 @@
 * [[Etat des configurations du service Réseau interne]]
 * [[Documentation du service Réseau interne]]
 * [[Sécurisation du service Réseau interne]]
+* [[Conteneurisation du service]]
 
 # Service Mail
 * [[Analyse service Mail]]
@@ -37,6 +38,3 @@
 * [[Documentation]]
 * [[Sécurisation]]
 * [[Monitoring (ex. de comp. avancée)]]
-
-# Compétences avancées
-* [[Conteneurisation d'un service]]
