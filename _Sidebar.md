@@ -37,3 +37,6 @@
 * [[Documentation]]
 * [[Sécurisation]]
 * [[Monitoring (ex. de comp. avancée)]]
+
+# Compétences avancées
+* [[Conteneurisation d'un service]]
