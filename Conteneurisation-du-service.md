@@ -62,3 +62,5 @@ On peut détailler certaines propriétés dans la déclaration d'un conteneur au
 https://www.axopen.com/blog/2021/03/docker-presentation-concepts-cles/
 
 https://www.axopen.com/blog/2021/03/docker-tuto-deployer-conteneurs/
+
+https://www.youtube.com/watch?v=fqMOX6JJhGo
