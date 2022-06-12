@@ -30,13 +30,13 @@ On peut récupérer une image via le DockerHub qui est un répertoire en ligne q
 
 On peut également récupérer une image en compilant un Dockerfile avec la commande suivante
 
-`docker build -t nom_image`
+`docker build -t <nom_image>`
 
 #### Liste des images installées
 `docker images`
 
 ## Supprimer une image
-`docker rmi <id_image>
+`docker rmi <id_image>`
 
 # Le conteneur
 ## Démarrer un conteneur
@@ -59,12 +59,19 @@ On peut également récupérer une image en compilant un Dockerfile avec la comm
 `docker rm <id_conteneur>`
 
 # Le docker-compose
+Avantages du docker-compose : 
+- portabilité : DC permet de créer ou de supprimer un environnement de développement complet avec une seule commande.
+- test : permet de reproduire un environnement identique aux circonstances de production. 
+- plusieurs environnements isolés sur un seul hôte : plusieurs copies sur une seule machine, aucune interférence.
+
 Un fichier docker-compose au format YAML définit la version, les services, les images, les noms, les réseaux, les volumes, les ports, les liens...
+
 On peut détailler certaines propriétés dans la déclaration d'un conteneur au sein d'un docker-compose telles que : 
 - build : permet de renseigner le Dockerfile à partir duquel on va construire l'image utilisée par le conteneur
-- ports : permet le mappage
 - volumes : permet de persister les données grâce à un répertoire virtuel
 - container_name : permet de donner un nom au conteneur
+- networks : permet d'identifier le réseau sur lequel se connecter
+- ports : permet le mappage
 - ...
 
 [Docker-compose des services internes](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/docker-compose.yml)
