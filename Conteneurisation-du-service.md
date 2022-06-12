@@ -9,9 +9,11 @@ Le Dockerfile est un fichier où chaque ligne est une instruction :
 - FROM : première ligne obligatoire, c'est l'image sur laquelle on se base.
 - RUN : spécifie une commande à exécuter lors du build de l'image.
 - COPY : copie les fichiers qu'on veut utiliser.
-- CMD : spécifie une commande qui ser exécutée lors du lancement du conteneur.
-- WORKDIR : permet de changer de répertoire
-- EXPOSE : permet d'exposer un port vers l'extérieur du conteneur
+- CMD : spécifie une commande qui sera exécutée lors du lancement du conteneur.
+- ENV : définit les variables d'environnement.
+- WORKDIR : permet de changer de répertoire.
+- EXPOSE : permet d'exposer un port vers l'extérieur du conteneur.
+- ...
 
 [Dockerfile resolver](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/resolver/Dockerfile) 
 
@@ -60,7 +62,7 @@ On peut détailler certaines propriétés dans la déclaration d'un conteneur au
 - ports : permet le mappage
 - volumes : permet de persister les données grâce à un répertoire virtuel
 - container_name : permet de donner un nom au conteneur
-
+- ...
 
 [Docker-compose des services internes](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/docker-compose.yml)
 
