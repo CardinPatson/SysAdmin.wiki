@@ -1,7 +1,7 @@
 # Conteneurisation du service
 
 # Utilisation de Docker pour le service
-Comme pour les autres services, nous avons utilisé un conteneur Docker. L'avantage d'un conteneur Docker est qu'il possède son propre environnement d'exécution et donc ses propres répertoires. À noter qu'il faut être en ROOT pour utiliser Docker. Chaque conteneur est créé à partir d'une image, créée elle-même à partir d'instructions listées dans un Dockerfile. Grâce à docker-compose, un fichier écrit au format yml, il est possible de lister l'ensemble des conteneurs à déployer.
+Comme pour les autres services, nous avons utilisé des conteneurs Docker. L'avantage d'un conteneur Docker est qu'il possède son propre environnement d'exécution et donc ses propres répertoires. À noter qu'il faut être en ROOT pour utiliser Docker. Chaque conteneur est créé à partir d'une image, créée elle-même à partir d'instructions listées dans un Dockerfile.
 
 # Le Dockerfile
 Le Dockerfile est un fichier où chaque ligne est une instruction :
