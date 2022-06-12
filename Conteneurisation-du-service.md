@@ -54,11 +54,13 @@ On peut également récupérer une image en compilant un Dockerfile avec la comm
 `docker rm <id_conteneur>`
 
 # Le docker-compose
-L'ensemble des conteneurs qui doivent être lancés se trouve dans **service**. 
+Un fichier docker-compose au format YAML définit la version, les services, les images, les noms, les réseaux, les volumes, les ports, les liens...
 On peut détailler certaines propriétés dans la déclaration d'un conteneur au sein d'un docker-compose telles que : 
-- ports : permet de faire du mappage
+- build : permet de renseigner le Dockerfile à partir duquel on va construire l'image utilisée par le conteneur
+- ports : permet le mappage
 - volumes : permet de persister les données grâce à un répertoire virtuel
-- build : permet de renseigner le Dockerfile pour builder l'image qui va être utilisée par le conteneur
+- container_name : permet de donner un nom au conteneur
+
 
 [Docker-compose des services internes](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/docker-compose.yml)
 
@@ -74,3 +76,5 @@ https://www.axopen.com/blog/2021/03/docker-presentation-concepts-cles/
 https://www.axopen.com/blog/2021/03/docker-tuto-deployer-conteneurs/
 
 https://www.youtube.com/watch?v=fqMOX6JJhGo
+
+https://docs.docker.com/compose/
