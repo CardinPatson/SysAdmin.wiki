@@ -4,7 +4,7 @@ Grâce à [docker-compose](https://github.com/CardinPatson/SysAdmin/blob/master/
 
 # Dockerfile
 
-Dans le Dockerfile du mail on a les instruction suivante
+Dans le Dockerfile du mail on a les instructions suivantes
 
 
 | Commande | Exemple | Explication |
