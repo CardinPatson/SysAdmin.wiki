@@ -17,7 +17,8 @@
 * [[Etat des configurations du service Réseau interne]]
 * [[Documentation du service Réseau interne]]
 * [[Sécurisation du service Réseau interne]]
-* [[Conteneurisation du service]]
+* [[Conteneurisation du service Réseau interne]]
+* [[Déploiement du service Réseau interne]]
 
 # Service Mail
 * [[Analyse service Mail]]
