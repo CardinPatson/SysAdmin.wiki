@@ -74,7 +74,7 @@ On peut détailler certaines propriétés dans la déclaration d'un conteneur au
 - ports : permet le mappage
 - ...
 
-[Docker-compose des services internes](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/docker-compose.yml)
+Dans le [Docker-compose des services internes](https://github.com/CardinPatson/SysAdmin/blob/master/services_internes/docker-compose.yml), on peut retrouver la structure du fichier commentée.
 
 ## Lancer un docker-compose
 `docker-compose up`
