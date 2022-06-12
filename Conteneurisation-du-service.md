@@ -40,11 +40,14 @@ On peut également récupérer une image en compilant un Dockerfile avec la comm
 
 # Le conteneur
 ## Démarrer un conteneur
-`docker run -dp <nom_image>` permet de créer et de démarrer le conteneur à partir de l'image 
+`docker run -dp 53:53 --name <nom_image>` permet de créer et de démarrer le conteneur à partir de l'image 
 
 ### Liste des conteneurs Docker lancés
 `docker ps`
 `docker ps -a` affiche la liste de tous les conteneurs même ceux éteints.
+
+## Exécuter une commande dans un conteneur
+`docker exec -it <nom_conteneur> <nom_commande>`
 
 ## Arrêter un conteneur
 `docker stop <id_conteneur>`
