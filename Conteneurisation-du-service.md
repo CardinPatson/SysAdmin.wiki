@@ -13,6 +13,11 @@ Le Dockerfile est un fichier où chaque ligne est une instruction :
 - WORKDIR : permet de changer de répertoire
 - EXPOSE : permet d'exposer un port vers l'extérieur du conteneur
 
+Dockerfile resolver 
+Dockerfile SOA interne
+Dockerfile intranet
+Dockerfile Samba
+
 # Obtenir une image
 On peut récupérer une image via le DockerHub qui est un répertoire en ligne qui met à disposition des millions d'images Docker.µ
 
