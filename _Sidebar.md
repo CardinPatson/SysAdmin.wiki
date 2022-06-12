@@ -25,6 +25,8 @@
 * [[Etat des configurations du service Mail - 2]]
 * [[Documentation du service Mail]]
 * [[Sécurisation du service Mail]]
+* [[Conteneurisation du service Mail]]
+* [[Déploiement du service Mail]]
 
 # Service VoIp
 * [[Analyse service VoIp]]
